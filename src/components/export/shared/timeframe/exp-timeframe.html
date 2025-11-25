@@ -1,0 +1,14 @@
+<div class="row">
+  <div class="col-sm-7">
+    <select id="timeframe-start-quarter" class="form-control"
+      ng-model="$ctrl.selected.quarter"
+      ng-change="$ctrl.quarterChanged()"
+      ng-options="q.id as q.label for q in $ctrl.yearQuarters"></select>
+  </div>
+  <div class="col-sm-5">
+    <select id="timeframe-start-year" class="form-control"
+      ng-model="$ctrl.selected.year"
+      ng-options="tf.year as tf.year for tf in $ctrl.timeframe"
+      ng-change="::$ctrl.yearChanged($ctrl.selected.year, true)"></select>
+  </div>
+</div>

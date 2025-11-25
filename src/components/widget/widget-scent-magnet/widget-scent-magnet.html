@@ -1,0 +1,59 @@
+<div class="row magnet-height">
+  <div class="widget-scent-parent col-md-12 magnet-height">
+    <div id="widget-scent" class="col-md-11 animate widget-scent magnet-widget-scent magnet-height" ng-class="{'show-scent' : showScent }">
+      <div ng-show="!vm.magnetNsatSoiPanel.hideChevron" class="chevron-column magnet-height" id="chevron-column" ng-clickz="vm.toggleExpand()" ng-click="showScent=!showScent">
+        <span ng-show="showScent" class="chevron magnet-chevron"><i class="material-icons magnet-chevron1">keyboard_arrow_left</i></span>
+        <span ng-show="!showScent" class="chevron magnet-chevron"><i class="material-icons magnet-chevron1">keyboard_arrow_right</i></span>
+      </div>
+
+      <div ng-if="vm.npsWidgetTypeId == 6"
+           px-unit-perf-scent 
+           nps-widget-id="{{vm.npsWidgetId}}"
+           nps-widget-type-id="{{vm.npsWidgetTypeId}}" 
+           widget-detail="vm.widgetDetail">
+      </div> 
+      <div ng-if="vm.npsWidgetTypeId == 7"
+           px-radial-scent
+           nps-widget-id="{{vm.npsWidgetId}}"
+           nps-widget-type-id="{{vm.npsWidgetTypeId}}" 
+           widget-detail="vm.widgetDetail">
+      </div> 
+      <div ng-if="vm.npsWidgetTypeId == 8"
+           nsci-unit-perf-scent
+           nps-widget-id="{{vm.npsWidgetId}}" 
+           nps-widget-type-id="{{vm.npsWidgetTypeId}}"
+           widget-detail="vm.widgetDetail">        
+        </div>
+      <div ng-if="vm.npsWidgetTypeId == 9"
+           nsci-radial-scent   
+           nps-widget-id="{{vm.npsWidgetId}}"
+           nps-widget-type-id="{{vm.npsWidgetTypeId}}" 
+           widget-detail="vm.widgetDetail">
+      </div> 
+      <div ng-if="vm.npsWidgetTypeId == 10"
+           nurse-satisfaction-unit-perf-scent
+           nps-widget-id="{{vm.npsWidgetId}}" 
+           nps-widget-type-id="{{vm.npsWidgetTypeId}}"
+           widget-detail="vm.widgetDetail">        
+      </div>     
+      <div ng-if="vm.npsWidgetTypeId == 11"
+           nurse-satisfaction-radial-scent
+           nps-widget-id="{{vm.npsWidgetId}}" 
+           nps-widget-type-id="{{vm.npsWidgetTypeId}}"
+           widget-detail="vm.widgetDetail">       
+      </div>
+      <div ng-if="vm.npsWidgetTypeId == 12"
+           nsat-engagement-unit-perf-scent
+           nps-widget-id="{{vm.npsWidgetId}}" 
+           nps-widget-type-id="{{vm.npsWidgetTypeId}}"
+           widget-detail="vm.widgetDetail">        
+      </div>
+      <div ng-if="vm.npsWidgetTypeId == 13"
+           nsat-engagement-radial-scent
+           nps-widget-id="{{vm.npsWidgetId}}" 
+           nps-widget-type-id="{{vm.npsWidgetTypeId}}"
+           widget-detail="vm.widgetDetail">       
+      </div>
+    </div>   
+  </div>
+</div>

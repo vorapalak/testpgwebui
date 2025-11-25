@@ -1,0 +1,71 @@
+header.navbar-default {
+    border: 0px;
+    background-color: $globalHeaderBackground;
+    color: #00253B;
+    margin-bottom: 0px;
+    border-radius: 0;
+
+    .navbar-header {
+        background-color: $globalHeaderBackground;
+        display: table;
+    }
+
+
+    ul.navbar-nav {
+        font-size: 12px;
+
+        > li {
+            > a {
+                color: #00253b;
+                font-weight: 600;
+
+                &:hover, &:focus {
+                    color: #3f3f3f;
+                }
+            }
+
+            &.open {
+                > a, > a:hover, > a:focus {
+                    color: #3f3f3f;
+                }
+            }
+
+            &.btn-help > a {
+                padding: 10px;
+            }
+
+            &.account-select {
+                margin-top: 9px;
+                margin-right: 9px;
+            }
+        }
+    }
+
+    a.navbar-brand {
+        height: 50px;
+        background-color: $globalHeaderBackground;
+        display: table-cell;
+        vertical-align: middle;
+        text-align: center;
+        padding: 12px 15px;
+
+        img {
+            width: 100%;
+            height: auto;
+            max-height: 100%;
+        }
+    }
+
+    .dropdown-menu > li > a {
+        color: #3f3f3f;
+    }
+
+    .dropdown-menu > li > a:hover {
+        background-color: #fff;
+        opacity: 0.8;
+    }
+
+    .dropdown-menu {
+        background-color: #fff;
+    }
+}

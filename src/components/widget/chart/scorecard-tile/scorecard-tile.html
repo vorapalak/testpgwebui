@@ -1,0 +1,116 @@
+<div class="row-fluid">
+  <div id="widget-container-wrapper" class="widget-container-wrapper">
+    <widget-scent widget-detail="vm.widgetDetail" result-data="vm.resultData" benchmark-period="vm.benchmarkPeriod" class="col-md-8"></widget-scent>
+    <div id="chart-meta-wrapper" class="col-md-12 chart-meta-wrapper widget-scent-sibling">
+      <div class="row">
+        <div class="col-md-12">
+          <div id="chart-meta" class="sc-tile-meta">
+            <div class="row">
+              <div class="col-md-6 sc-div">
+                <div class="" ng-if='vm.serviceName'>
+                  <div class="widget-label">Service</div>
+                  <div class="widget-data label-large-text-wrap">{{vm.serviceName | characters:23:false}}</div>
+                </div>
+              </div>
+              <div class="col-md-6 sc-div">
+                <div>
+                  <div class="widget-label">Received Date</div>
+                  <div class="widget-data">{{vm.timeFrameLabel}}</div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-6 sc-div">
+                <div class="">
+                  <!--show questions -->
+                  <div class="widget-label label-large-text-wrap">{{vm.surveyItemType}}</div>
+                  <div class="widget-data label-large-text-wrap" ng-attr-title="{{vm.surveyItemName}}">{{vm.surveyItemName | characters:23:false}}</div>
+                </div>
+              </div>
+              <div class="col-md-6 sc-div">
+                <div class="">
+                  <div class="widget-label">Site(s)</div>
+                  <div class="widget-data" ng-attr-title="{{vm.siteLabel}}">{{vm.siteLabel | characters:23:false}}</div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <hr />
+              <span class="col-xs-12 no-data-message" ng-if="vm.errorMessage"><strong>{{ vm.errorMessage }}</strong></span>
+              <div ng-show="!vm.errorMessage">
+                <div class="row topBoxRankContainer" ng-show="vm.showRank">
+                  <div class="col-md-6">
+                    <div class="row">
+                      <div class='col-md-12'>
+                        <div class="row"><span class='rankLabel'>{{vm.metric.name | titleCase}}</span></div>
+                        <div class="row">
+                          <highchart id="chart" config="vm.scorecardTileConfig"></highchart>
+                        </div>
+                      </div>
+                      <div class="row">
+                        <div class='col-md-12 n-value-rank'><strong>n = {{vm.nValue ? vm.nValue : 'N/A'}}</strong></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="topBoxRankMeta" ng-if="!vm.isCustomDate">
+                      <div class="" >
+                        <span>Change</span>
+                        <span ng-show="!vm.curDataMissing && !vm.prevDataMissing" ng-class="{ 'green' : vm.rankDelta>0, 'red': vm.rankDelta<0 }">
+                          <strong>{{::vm.rankChangeSign}}{{vm.rankDelta | number:0}}</strong>
+                        </span>
+                        <span ng-show="vm.curDataMissing || vm.prevDataMissing">
+                          <strong>N/A</strong>
+                        </span>
+                        <i ng-if="vm.rankDelta>0" class="material-icons md-24 remove-margin-left green">arrow_drop_up</i>
+                        <i ng-if="vm.rankDelta<0" class="material-icons md-24 remove-margin-left red">arrow_drop_down</i>
+                      </div>
+                      <div class="">
+                        <span>Previous</span>
+                        <span ng-show="vm.prevDataMissing"><strong>N/A</strong></span>
+                        <span ng-show="!vm.prevDataMissing"><strong>{{vm.previousRank}}</strong></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="row topBoxContainer" ng-show="vm.showScore">
+                  <div class="col-md-6">
+                    <div class="topBoxLabel" class="row">{{vm.metric.name | titleCase}}</div>
+                    <span ng-show="!vm.curDataMissing" class="topBoxNumber" ng-class="{
+                                red      : vm.currentScore > 0,
+                                yellow   : vm.currentScore >= 50,
+                                green    : vm.currentScore >= 75
+                              }">
+                              <strong>{{vm.currentScore | number:vm.numberOfDecimals | metricValue:vm.metric}}</strong></span>
+                    <span ng-show="vm.curDataMissing" class="topBoxNumber"><strong>N/A</strong></span>
+                    <div class="n-value-score"><strong>n = {{vm.nValue ? vm.nValue : 'N/A'}}</strong></div>
+                  </div>
+                  <div ng-if="!vm.isCustomDate" class="col-md-6">
+                    <div class="topBoxMeta">
+                      <div class="">
+                        <span>Change</span>
+                        <span ng-show="!vm.curDataMissing && !vm.prevDataMissing" ng-class="{ 'green' : vm.scoreDelta>0, 'red': vm.scoreDelta<0 }">
+                          <strong>
+                            {{::vm.scoreChangeSign}}{{vm.scoreDelta | number:vm.numberOfDecimals}}
+                          </strong>
+                        </span>
+                        <span ng-show="vm.curDataMissing || vm.prevDataMissing"><strong>N/A</strong></span>
+                        <i ng-if="vm.scoreDelta>0" class="material-icons md-24 remove-margin-left green">arrow_drop_up</i>
+                        <i ng-if="vm.scoreDelta<0" class="material-icons md-24 remove-margin-left red">arrow_drop_down</i>
+                      </div>
+                      <div class="">
+                        <span>Previous</span>
+                        <span ng-show="vm.prevDataMissing"><strong>N/A</strong></span>
+                        <span ng-show="!vm.prevDataMissing"><strong>{{vm.previousScore | metricValue:vm.metric}}</strong></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

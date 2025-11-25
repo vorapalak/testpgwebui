@@ -1,0 +1,68 @@
+<div class="category-title">{{vm.radialCategoryName}}</div>
+
+<!-- Loading Spinner during resolving promise from api -->
+<div class="radial-spinner" ng-show="vm.chartLoading">
+  <div class="spinner"></div>
+</div>
+
+<!--Single radial unit with chart and category dropdown for PxChart-->
+<div ng-if="vm.dashboardType == 2" ng-show="vm.chartDataLoaded">
+  <highchart config="vm.defaultRadialOptions" ng-show="vm.showRadialChart"
+    ng-click="vm.openRadilaUnitsDialog()" uib-popover="Click to view details" popover-trigger="'mouseenter'" popover-placement="left"
+    ng-style="style" ng-mouseover="style={'cursor':'pointer'}" ng-mouseleave="style={}">
+	</highchart>
+  <!--Category Dropdown-->
+  <div class="show-dropdown" align="center" ng-show="vm.showDropdowns" >
+    <select
+    	class="single-select"
+    	ng-options="cat.id as cat.name for cat in vm.radialCategory.surveyItems" 
+    	id="singleSelect"
+    	ng-model="vm.selectedCategory"
+    	ng-change="vm.updateRadialData()">
+    </select>
+    <br/>
+  </div>
+</div>
+
+<!--Single radial unit with chart for NsatChart-->
+<!--Radial chart view -->
+<div ng-if="vm.dashboardType == 3" ng-show="vm.chartDataLoaded">
+  <highchart config="vm.defaultRadialOptions" ng-click="vm.unitCount > 0 && vm.openRadilaUnitsDialog()" popover-enable="vm.unitCount > 0" uib-popover="Click to view details" popover-trigger="'mouseenter'" popover-placement="left" ng-style="vm.unitCount > 0 && style" ng-mouseover="style={'cursor':'pointer'}" ng-mouseleave="style={}">
+  </highchart>
+  <!--Category Dropdown-->
+  <div class="radial-select show-dropdown" ng-show="vm.showDropdowns">
+    <!-- Shows dropdowns for radialId 211 & 445 -->
+    <div ng-if="vm.radialId == 211 || vm.radialId == 445" align="center">
+    <select
+      class="single-select"
+      name="singleSelect"
+      ng-options="cat.id as cat.name for cat in vm.radialCategory.subscales"
+      ng-model="vm.selectedCategory"
+      ng-change="vm.updateRadialData()"
+      ng-init="vm.selectedCategory = vm.radialCategory.subscales[0].id">
+    </select>
+
+  </div>
+  </div>
+</div>
+
+<!--Single radial unit with chart for NssciChart-->
+<!--Radial chart view -->
+<div ng-if="vm.dashboardType == 4" ng-show="vm.chartDataLoaded">
+  <highchart config="vm.defaultRadialOptions" ng-click="vm.openRadilaUnitsDialog()" uib-popover="Click to view details" popover-trigger="'mouseenter'"
+    popover-placement="left" ng-style="style" ng-mouseover="style={'cursor':'pointer'}" ng-mouseleave="style={}">>
+  </highchart>
+</div>
+
+<!--Single radial unit with chart for NsatEngagementChart-->
+<!--Radial chart view -->
+<div ng-if="vm.dashboardType == 5" ng-show="vm.chartDataLoaded">
+  <highchart config="vm.defaultRadialOptions" ng-show="vm.showRadialChart" ng-click="vm.openRadilaUnitsDialog()" uib-popover="Click to view details" popover-trigger="'mouseenter'" popover-placement="left"
+  ng-style="style" ng-mouseover="style={'cursor':'pointer'}" ng-mouseleave="style={}">
+  </highchart>
+</div>
+
+<!-- Error mesage for radial charts -->
+<div ng-show="vm.errorMessage" class="radial-error">
+        <strong>{{vm.noDataMessage}}</strong>
+</div>

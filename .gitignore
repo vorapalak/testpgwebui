@@ -1,0 +1,36 @@
+# Dependency directory
+node_modules
+bower_components
+dist
+public
+bin/
+obj/
+packages/
+deployment/
+src/vendor
+src/css/app.css
+src/main/css/app.css
+*.swp
+*.swo
+*.suo
+*.swn
+*.swm
+*.swl
+*.user
+src/main/config-do-not-delete.js
+coverage
+*.orig
+.idea/
+*.log
+testResults/
+.vs/
+.vscode/
+coverage/
+src/main/config.local.js
+
+#Selenium Dependency
+Selenium_PGO_Test_Project/build
+Selenium_PGO_Test_Project/.settings
+Selenium_PGO_Test_Project/bin
+Selenium_PGO_Test_Project/chromedriver
+Selenium_PGO_Test_Project/IEDriverServer

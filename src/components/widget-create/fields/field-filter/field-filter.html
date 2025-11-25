@@ -1,0 +1,46 @@
+<div class="col-sm-6">
+  <div class="wizard-label">Filter by</div>
+  <div class="pull-right">
+    <a ng-click="(fieldVm.filterSelected = '')">Clear all</a>
+  </div>
+  <select 
+    size="5"
+    class="form-control control-box-scroll"
+    ng-model="fieldVm.filterSelected"
+    ng-change="fieldVm.updateFilterValue()"
+    ng-options="(filter.name)
+                for filter in fieldVm.filterList">
+    <option selected disabled hidden value=''></option>
+    <!-- (filter.name + ' (' + filter.values.length + ') selected') -->
+  </select>
+</div>
+
+<div class="col-sm-6">
+  <div class="wizard-label">Search or select filters</div>
+  <div class="pull-right">
+    <a ng-click="fieldVm.selectAllCta()">Select all</a> |
+    <a ng-click="fieldVm.deSelectAllCta()">Clear all</a>
+  </div>
+  <input class="form-control" ng-model="filterValueSearch">
+
+  <div class="tree-list-control control-box-scroll"
+    ivh-treeview="fieldVm.filterSelected.values"
+    ivh-treeview-filter="filterValueSearch"
+    ivh-treeview-label-attribute="'name'">
+
+      <script type="text/ng-template">
+        <div title="{{trvw.label(node)}}" class="list">
+          <div class="info control-option">
+            <span ivh-treeview-toggle>
+              <span ivh-treeview-twistie></span>
+            </span>
+            <span ng-if="trvw.useCheckboxes()" ivh-treeview-checkbox></span>
+            <span class="ivh-treeview-node-label" ivh-treeview-toggle>
+              {{trvw.label(node)}}
+            </span>
+          </div>
+          <div ivh-treeview-children class="children"></div>
+        </div>
+      </script>
+  </div>
+</div>

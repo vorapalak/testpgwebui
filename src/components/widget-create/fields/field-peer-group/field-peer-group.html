@@ -1,0 +1,6 @@
+<div class="wizard-label">Peer Groups</div>
+<select class="form-control control-box-scroll"
+        ng-model="fieldVm.peerGroupSelected"
+        ng-change="fieldVm.savePeerGroup()"
+        ng-disabled="!fieldVm.isEnabled"
+        ng-options="peerGroup.label for peerGroup in fieldVm.peerGroupList"></select>

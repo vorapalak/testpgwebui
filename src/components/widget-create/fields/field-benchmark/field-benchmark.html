@@ -1,0 +1,6 @@
+<div class="wizard-label">Benchmark by</div>
+<select class="form-control control-box-scroll"
+        disabled="disabled" 
+        ng-model="fieldVm.benchmarkSelected"
+        ng-change="fieldVm.saveBenchmark()"
+        ng-options="benchmark.benchmarkBy for benchmark in fieldVm.benchmarkList"></select>

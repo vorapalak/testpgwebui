@@ -1,0 +1,179 @@
+{
+  "status": {
+    "internalStatusCode": 200,
+    "message": "Success"
+  },
+"response": [
+                {
+                    "surveyItems": [
+                        {
+                            "id": 9,
+                            "name": "I get the tools and resources I need to provide the best care/service for our clients/patients."
+                        },
+                        {
+                            "id": 640,
+                            "name": "I have sufficient time to provide the best care/service for our clients/patients."
+                        },
+                        {
+                            "id": 119,
+                            "name": "My work unit is adequately staffed."
+                        }
+                    ],
+                    "id": 1,
+                    "name": "Adequacy of Resources & Staffing"
+                },
+                {
+                    "surveyItems": [
+                        {
+                            "id": 46,
+                            "name": "I am involved in decisions that affect my work."
+                        },
+                        {
+                            "id": 2670,
+                            "name": "I have the opportunity to influence nursing practice in this organization."
+                        },
+                        {
+                            "id": 61,
+                            "name": "When appropriate, I can act on my own without asking for approval."
+                        },
+                        {
+                            "id": 5265,
+                            "name": "Within my scope of nursing practice, I have the freedom to act on what I know is in the best interest of the patient."
+                        }
+                    ],
+                    "id": 2,
+                    "name": "Autonomy"
+                },
+                {
+                    "surveyItems": [
+                        {
+                            "id": 3949,
+                            "name": "I am involved in quality improvement activities."
+                        },
+                        {
+                            "id": 5447,
+                            "name": "My work unit demonstrates a commitment to patient- and family-centered care."
+                        },
+                        {
+                            "id": 2785,
+                            "name": "My work unit uses evidence-based practice in providing patient care."
+                        },
+                        {
+                            "id": 6468,
+                            "name": "Nurse leaders share a clear vision for how nursing should be practiced in this organization."
+                        },
+                        {
+                            "id": 6467,
+                            "name": "Our organizational values are reflected in our Nursing Professional Practice Model."
+                        },
+                        {
+                            "id": 1312,
+                            "name": "Overall, I am satisfied with the expertise of the nursing staff."
+                        },
+                        {
+                            "id": 937,
+                            "name": "Patient safety is a priority in this organization."
+                        },
+                        {
+                            "id": 1054,
+                            "name": "This organization makes every effort to deliver safe, error-free care to patients."
+                        }
+                    ],
+                    "id": 3,
+                    "name": "Fundamentals of Quality Nursing Care"
+                },
+                {
+                    "surveyItems": [
+                        {
+                            "id": 749,
+                            "name": "Communication between physicians, nurses, and other medical personnel is good at Texas Children's.   DO NOT USE"
+                        },
+                        {
+                            "id": 10137,
+                            "name": "Communication between physicians, nurses, and other medical personnel is good in this organization."
+                        },
+                        {
+                            "id": 23,
+                            "name": "Different work units work well together in this organization."
+                        },
+                        {
+                            "id": 5489,
+                            "name": "There is good collaboration between nursing and the different ancillary services, e.g., pharmacy, lab, radiology, nutrition, behavioral health, etc."
+                        },
+                        {
+                            "id": 6480,
+                            "name": "We effectively use cross functional (interprofessional) teams in this organization."
+                        }
+                    ],
+                    "id": 4,
+                    "name": "Interprofessional Relationships"
+                },
+                {
+                    "surveyItems": [
+                        {
+                            "id": 2783,
+                            "name": "Nurse leaders are accessible in this organization."
+                        },
+                        {
+                            "id": 6198,
+                            "name": "Senior nursing leadership is responsive to my feedback."
+                        },
+                        {
+                            "id": 10189,
+                            "name": "The person I report to is responsive when I raise an issue."
+                        },
+                        {
+                            "id": 47,
+                            "name": "The person I report to supports free exchanges of opinions and ideas."
+                        }
+                    ],
+                    "id": 5,
+                    "name": "Leadership Access and Responsiveness"
+                },
+                {
+                    "surveyItems": [
+                        {
+                            "id": 1086,
+                            "name": "I get the training I need to do a good job."
+                        },
+                        {
+                            "id": 125,
+                            "name": "I have opportunities to learn and grow in this organization."
+                        },
+                        {
+                            "id": 592,
+                            "name": "The person I report to uses the performance process to coach me on my professional development."
+                        },
+                        {
+                            "id": 18,
+                            "name": "This organization provides career development opportunities."
+                        }
+                    ],
+                    "id": 6,
+                    "name": "Professional Development"
+                },
+                {
+                    "surveyItems": [
+                        {
+                            "id": 51,
+                            "name": "My work unit works well together."
+                        },
+                        {
+                            "id": 6470,
+                            "name": "Nurses in my work unit help others even when it's not part of their job."
+                        },
+                        {
+                            "id": 6469,
+                            "name": "Nurses in my work unit help others to accomplish their work."
+                        },
+                        {
+                            "id": 40,
+                            "name": "The person I report to encourages teamwork."
+                        }
+                    ],
+                    "id": 7,
+                    "name": "RN to RN Teamwork & Collaboration"
+                }
+            ],
+    "links": null
+}

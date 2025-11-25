@@ -1,0 +1,37 @@
+<div class="form-horizontal">
+  <div class="col-sm-5">
+    <div class="checkbox">
+      <label>
+      <input type="checkbox"
+        ng-model="$ctrl.allItems"
+        ng-change="::$ctrl.handleSelectAll($ctrl.allItems)"/>
+      {{::$ctrl.selectAll}}
+    </label>
+    </div>
+  </div>
+  <div class="col-sm-7" ng-style="::$ctrl.filterStyle">
+    <div class="form-group">
+      <label for="item-filter" class="col-sm-4 control-label">{{::$ctrl.filter}}</label>
+      <div class="col-sm-8">
+        <input id="item-filter" type="text" class="form-control" ng-model="$ctrl.filterValue">
+      </div>
+    </div>
+  </div>
+</div>
+<div class="tree-list-control control-box-scroll col-sm-12" ivh-treeview="$ctrl.items" ivh-treeview-filter="{label: $ctrl.filterValue}"
+  ivh-treeview-on-cb-change="$ctrl.handleSelect(ivhNode, $ctrl.ivhIsSelected, ivhTree)">
+  <script type="text/ng-template">
+    <div title="{{::trvw.label(node)}}" class="list">
+      <div class="info control-option">
+        <span ivh-treeview-toggle>
+        <span ivh-treeview-twistie></span>
+        </span>
+        <span ng-if="::trvw.useCheckboxes()" ivh-treeview-checkbox></span>
+        <span class="ivh-treeview-node-label" ivh-treeview-toggle>
+        {{::trvw.label(node)}}
+      </span>
+      </div>
+      <div ivh-treeview-children class="children"></div>
+    </div>
+  </script>
+</div>

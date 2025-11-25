@@ -1,0 +1,9 @@
+<div class="wizard-label">Widget Name</div>
+<input type="text" class="form-control"
+  maxlength="40" 
+  ng-model="fieldVm.widgetNameSelected"
+  ng-change="fieldVm.widgetNameChanged(fieldVm.widgetNameSelected)">
+
+<div class="alert alert-danger" ng-if="fieldVm.errorMessage.duplicateName">
+  A widget in this dashboard already has this name. Please select another name.
+</div>

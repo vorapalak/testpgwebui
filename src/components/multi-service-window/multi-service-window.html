@@ -1,0 +1,67 @@
+<div class="multi-service">
+  <div class="ms-table">
+    <div class="ms-heading widget-scent-magnet-clear-all label-box">
+      <div class="ms-cell">
+        Service: &nbsp;&nbsp;<a class="btn-link-clear clear-all smaller-font"  ng-click="ClearAll()">Clear all</a> | <a class="btn-link-clear clear-all smaller-font"  ng-click="SelectAll()">Select all</a>
+      </div>
+      <div class="ms-cell">
+        Breakdown:
+      </div>
+      <div class="ms-cell" style="padding-bottom: 5px">
+        Benchmark:
+      </div>
+    </div>
+    <div ng-repeat="service in vm.serviceSelections" class="ms-row" ng-class="{'service-unchecked' : !service.checked}">
+      <div class="ms-cell">
+        <input type="checkbox" id="service{{service.serviceId}}" name="service{{service.serviceId}}"
+          ng-checked="service.checked" ng-model="service.checked" ng-change="ControlValueChanged(service)" />
+        <label for="service">{{service.serviceName}}</label>
+      </div>
+      <div class="ms-cell">
+        <div class="ms-tooltip" data-toggle="tooltip" data-placement="right" tooltip
+          ng-if="service.disableUnit && !service.disableSite"
+          title="When there is no unit-level data&#10;available for a service, the “unit” &#10;selection will be disabled.">
+          <input type="radio" name="breakoutType{{service.serviceId}}" value="Unit" ng-checked="service.unitChecked"
+            ng-disabled="IsUnitDisabled(service)" class="no-disabled-pointer" ng-model="service.breakoutType" ng-change="ControlValueChanged()" />
+          <label ng-class="{'service-unchecked' : service.disableUnit}" >Unit</label>
+        </div>
+        <div ng-if="!service.disableUnit" class="ms-tooltip">
+          <input type="radio" name="breakoutType{{service.serviceId}}" value="Unit" ng-checked="service.unitChecked"
+            ng-disabled="IsUnitDisabled(service)" class="no-disabled-pointer" ng-model="service.breakoutType" ng-change="ControlValueChanged()" />
+          <label ng-class="{'service-unchecked' : service.disableUnit}" >Unit</label>
+        </div>
+        <div class="ms-tooltip" data-toggle="tooltip" data-placement="right" tooltip
+          ng-if="service.disableSite && !service.disableUnit"
+          title="When there is no site-level data&#10;available for a service, the “site” &#10;selection will be disabled.">
+          <input type="radio" name="breakoutType{{service.serviceId}}" value="Site" ng-checked="service.siteChecked"
+            ng-disabled="IsSiteDisabled(service)" class="no-disabled-pointer" ng-model="service.breakoutType" ng-change="ControlValueChanged()" />
+          <label ng-class="{'service-unchecked' : service.disableSite}" >Site</label>
+        </div>
+        <div ng-if="!service.disableSite" class="ms-tooltip">
+          <input type="radio" name="breakoutType{{service.serviceId}}" value="Site" ng-checked="service.siteChecked"
+            ng-disabled="IsSiteDisabled(service)" class="no-disabled-pointer" ng-model="service.breakoutType" ng-change="ControlValueChanged()" />
+          <label ng-class="{'service-unchecked' : service.disableSite}" >Site</label>
+        </div>
+        <div class="ms-tooltip" data-toggle="tooltip" data-placement="right" tooltip
+          ng-if="service.disableUnit && service.disableSite"
+          title="There is no site or unit level data &#10;available for this service.">
+          <input type="radio" name="breakoutType{{service.serviceId}}" value="Unit" ng-checked="service.unitChecked"
+            ng-disabled="IsUnitDisabled(service)" class="no-disabled-pointer" ng-model="service.breakoutType" ng-change="ControlValueChanged()" />
+          <label ng-class="{'service-unchecked' : service.disableUnit}" >Unit</label>
+          <div class="ms-tooltip-spacing">
+            <input type="radio" name="breakoutType{{service.serviceId}}" value="Site" ng-checked="service.siteChecked"
+              ng-disabled="IsSiteDisabled(service)" class="no-disabled-pointer" ng-model="service.breakoutType" ng-change="ControlValueChanged()" />
+            <label ng-class="{'service-unchecked' : service.disableSite}" >Site</label>
+          </div>
+        </div>
+      </div>
+      <div class="ms-cell">
+        <select class="peergroup-select" name="peerGroup{{service.serviceId}}" ng-model="service.selectedPeergroup"
+          id="peerGroup{{service.serviceId}}"
+          ng-options="peerGroup as peerGroup.name for peerGroup in service.peerGroups track by peerGroup.peerGroupId"
+          value="peerGroup.Id" ng-disabled="IsBenchmarkDisabled(service)" ng-change="ControlValueChanged()">
+        </select>
+      </div>
+    </div>
+  </div>
+</div>

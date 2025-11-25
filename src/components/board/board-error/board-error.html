@@ -1,0 +1,59 @@
+<header class="navbar navbar-default navbar-top">
+    <div class="container-fluid">
+        <div class="row">
+
+            <div class="col-md-2 navbar-header text-center">
+                <a class="navbar-brand text-center"><img class="text-center" src="/img/logo-white.png"></a>
+            </div>
+            <div class="col-md-10">
+                <div id="navbar">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="dropdown">
+                            <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                                aria-expanded="false">
+                                <i class="material-icons md-14">person</i>
+                                Welcome
+                                <i class="material-icons md-14">keyboard_arrow_down</i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a>User Settings</a></li>
+                                <li><a>Admin Settings</a></li>
+                                <li role="separator" class="divider"></li>
+                                <li><a ng-click="logoutCta()">Log out</a></li>
+                            </ul>
+                        </li>
+                        <li class="dropdown btn-help">
+                            <a class="dropdown-toggle" role="button" aria-haspopup="true" aria-expanded="false">
+                                <i class="material-icons md-18-h24">info_outline</i>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a>Support Center</a></li>
+                                <li><a>Training &amp; Tutorials</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+<div class="container-fluid">
+    <div class="row board-body-container">
+        <div class="NoAccessError" style="font-size: 20px; text-align: center; margin-top: 13%;">
+            <div class="NoAccessHeader" style="color: rgb(192,0,0)">
+                <b> Contact Your Administrator <br> </b>
+            </div>
+            <div class="NoAccessMessage" style="color: #5C5C5C">
+                You have requested a resource that <br>
+                you are not authorized to access. If you <br>
+                feel you have received this in error, please <br>
+                contact your facility administrator.
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<pgo-footer></pgo-footer>

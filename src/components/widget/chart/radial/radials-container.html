@@ -1,0 +1,95 @@
+<!--NSAT Radial groups (dashboardType 2)-->
+<div class="radials-container" ng-if="vm.dashboardType == 2">
+  <div class="row">
+    <div ng-repeat="magnetCategory in vm.widgetDetail.magnetCategories">
+    	<div class="radials-height" ng-class="{ 'col-sm-2 col-sm-offset-1' : ($index === 0 || $index === 5), 'col-sm-2': ($index > 0) }">
+    		<div 
+    			radial 
+    			radial-id="magnetCategory.id" 
+    			radial-category="magnetCategory" 
+          radial-category-id="{{magnetCategory.id}}"
+    			dashboard-type="{{vm.dashboardType}}"
+          widget-peergroup="vm.widgetPeergroup">
+    		</div>
+    	</div>
+    </div>
+    <div class="col-sm-2 px-legend-label">
+      <div class="submain-div-for-label">
+        <div class="blue-box"> </div>
+        <div class="right-pane">Total Units Outperforming Benchmark</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--NSAT Radial groups (dashboardType 3)-->
+<div class="radials-container" ng-if="vm.dashboardType == 3">
+  	<div class="row">
+  		<div ng-repeat="nsCategory in vm.widgetDetail.nsCategories">
+        <div class="radials-height" ng-class="{'col-sm-2 col-sm-offset-2' : ($index === 0 || $index === 4), 'col-sm-2': ($index > 0) }">
+     	 		<div 	
+     	 			radial 
+      			radial-id="nsCategory.subscales[0].id" 
+      			radial-category="nsCategory"
+            radial-category-id="{{nsCategory.id}}"
+      			dashboard-type="{{vm.dashboardType}}"
+            widget-peergroup="vm.widgetPeergroup">
+         	</div>
+      	</div>
+   	</div>
+   	<div class="col-sm-2 nsat-legend-label">
+      	<div class="submain-div-for-label">
+         	<div class="blue-box"> </div>
+            <div class="right-pane">Total Units Outperforming Benchmark</div>
+         </div>
+      </div>
+   </div>
+</div>
+
+<!--NCSI Radial groups (dashboardType 4)-->
+<div class="radials-container-nsci" ng-if="vm.dashboardType == 4">
+   <div class="row">
+      <div ng-repeat="nsciCategory in vm.widgetDetail.nsciCategories">
+         <div class="radials-height" ng-class="{ 'col-sm-2 col-sm-offset-1' : ($index === 0 || $index === 5), 'col-sm-2': ($index > 0) }">
+            <div 
+             	  radial 
+              	radial-id="nsciCategory.id" 
+              	radial-category="nsciCategory" 
+                radial-category-id="{{nsciCategory.id}}"
+              	dashboard-type="{{vm.dashboardType}}"
+                widget-peergroup="vm.widgetPeergroup">
+      		</div>
+    		</div>
+    	</div>
+   <div class="col-sm-2 nsci-legend-label">
+   	<div class="submain-div-for-label">
+      	<div class="blue-box"> </div>
+        	<div class="right-pane">Total Units Outperforming Benchmark</div>
+      </div>
+    </div>
+    </div>
+</div>
+
+<!--NSAT Engagement Radial groups (dashboardType 5)-->
+<div class="radials-container" ng-if="vm.dashboardType == 5">
+    <div class="row">
+      <div ng-repeat="nsEngCategory in vm.widgetDetail.nsEngCategories">
+        <div class="radials-height" ng-class="{'col-sm-2 col-sm-offset-2' : ($index === 0 || $index === 4), 'col-sm-2': ($index > 0) }">
+          <div  
+            radial 
+            radial-id="nsEngCategory.id" 
+            radial-category="nsEngCategory"
+            radial-category-id="{{nsEngCategory.id}}"
+            dashboard-type="{{vm.dashboardType}}"
+            widget-peergroup="vm.widgetPeergroup">
+          </div>
+        </div>
+    </div>
+    <div class="col-sm-2 nsat-legend-label">
+        <div class="submain-div-for-label">
+          <div class="blue-box"> </div>
+            <div class="right-pane">Total Units Outperforming Benchmark</div>
+         </div>
+      </div>
+   </div>
+</div>

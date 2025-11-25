@@ -1,0 +1,201 @@
+<div header-feature></div>
+
+<div class="container-fluid px-export-form">
+  <div class="row board-body-container">
+    <div left-bar-feature></div>
+    <div id="board-area" class="col-md-10">
+      <div class="widget-container static-widget-container">
+        <div class="widget-head clearfix" style="height: 50px !important;" >
+          <span class="title" style="font-size: 22px !important;margin-bottom: -10px !important;margin-top: -10px !important;">Patient Experience Export</span>
+        </div>
+        <div class="widget-body">
+          <form class="col-sm-6" name="form" ng-submit="pxExport.submit()">
+            <fieldset ng-disabled="!pxExport.ready()">
+              <exp-field>
+                <exp-field-title>Select a service from the list below:</exp-field-title>
+                <exp-field-body>
+                  <exp-select exp-id="service"
+                    exp-style="form-control"
+                    exp-model="pxExport.selectedService"
+                    exp-list="::pxExport.services"
+                    exp-text="label"
+                    exp-value="id"
+                    exp-required></exp-select>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-title>Select Breakdown:</exp-field-title>
+                <exp-field-body>
+                    <breakout-type vertical="true"></breakout-type>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-title>Select Date Type:</exp-field-title>
+                  <exp-field-body>
+                  <exp-radio-group-date>
+                             <exp-radio-date class="exp-radio-not-inline"
+                                   ng-repeat="dateType in pxExport.dateTypes"
+                                   ng-model="pxExport.selectedDateType"
+                                   exp-value="dateType.id">
+                            {{dateType.label}}
+                        </exp-radio-date>
+                    </exp-radio-group-date>
+                </exp-field-body>
+            </exp-field>
+            
+              <exp-field>
+                <exp-field-title>Select units/sites from the list below:</exp-field-title>
+                <exp-field-body>
+                  <exp-field-message
+                  ng-if="pxExport.isEmpty(pxExport.units)">
+                  <div ng-if="pxExport.breakoutType == 'Unit'">
+                    No unit-level results available. Please select ‘Site’ from Select Breakdown menu or a different Service.
+                  </div>
+                  <div ng-if="pxExport.breakoutType == 'Site'">
+                    No site-level results available. Please select ‘Unit’ from Select Breakdown menu or a different Service.
+                  </div>
+                  <div ng-if="pxExport.breakoutType == null">
+                    No results available. Please select another Service.  
+                  </div>
+                  </exp-field-message>
+                  <exp-validation
+                    exp-for="form.units"
+                    exp-when="form.$submitted"
+                    ng-show="!pxExport.isEmpty(pxExport.units)">
+                    <exp-validation-body>
+                        <exp-multiselect id="units"
+                          name="units"
+                          ng-model-options="{allowInvalid: true}"
+                          ng-model="pxExport.units"
+                          select-all="Select all units/sites"
+                          filter="Filter"
+                          exp-required-multi-select>
+                        </exp-multiselect>
+                    </exp-validation-body>
+                    <exp-validation-message exp-for="expRequiredMultiSelect">
+                      Please select at least one Unit/Site
+                    </exp-validation-message>
+                  </exp-validation>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                  <exp-field-title>Select number of units/sites per graph:</exp-field-title>
+                  <exp-field-body>
+                    <exp-number-units name="number"                                                 exp-model="pxExport.selectedNumber" 
+                                      exp-list="pxExport.numbers" 
+                                      exp-text="label">
+                    </exp-number-units>
+                  </exp-field-body>
+                </exp-field>
+
+              <exp-field>
+                <exp-field-title>Select categories from the list below:</exp-field-title>
+                <exp-field-body>
+                  <exp-field-message
+                    ng-if="pxExport.isEmpty(pxExport.categories)">No results available for this category. Please select another category from the list above.</exp-field-message>
+                  <exp-validation
+                    exp-for="form.categories"
+                    exp-when="form.$submitted"
+                    ng-show="!pxExport.isEmpty(pxExport.categories)">
+                    <exp-validation-body>
+                      <exp-multiselect
+                        name="categories"
+                        ng-model-options="{allowInvalid: true}"
+                        ng-model="pxExport.categories"
+                        select-all="Select all categories"
+                        exp-required-multi-select>
+                      </exp-multiselect>
+                    </exp-validation-body>
+                    <exp-validation-message exp-for="expRequiredMultiSelect">
+                      Please select at least one Category
+                    </exp-validation-message>
+                  </exp-validation>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-title>Select questions from the list below:</exp-field-title>
+                <exp-field-body>
+                  <exp-field-message
+                    ng-if="pxExport.isEmpty(pxExport.questions)">No results. Please try another category.</exp-field-message>
+                  <exp-validation
+                    exp-for="form.questions"
+                    exp-when="form.$submitted"
+                    ng-show="!pxExport.isEmpty(pxExport.questions)">
+                    <exp-validation-body>
+                      <exp-multiselect
+                        name="questions"
+                        ng-model-options="{allowInvalid: true}"
+                        ng-model="pxExport.questions"
+                        select-all="Select all questions"
+                        exp-required-multi-select>
+                      </exp-multiselect>
+                    </exp-validation-body>
+                    <exp-validation-message exp-for="expRequiredMultiSelect">
+                      Please select at least one Question
+                    </exp-validation-message>
+                  </exp-validation>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-title>Benchmark:</exp-field-title>
+                <exp-field-body>
+                  <exp-select exp-id="peergroup"
+                    exp-style="form-control"
+                    exp-model="pxExport.selectedPeergroup"
+                    exp-list="pxExport.peergroups"
+                    exp-text="label"
+                    exp-required="true"></exp-select>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-title>Select starting and ending quarters:</exp-field-title>
+                <exp-field-body>
+                  <exp-validation
+                    exp-for="form.timeframeEnd"
+                    exp-when="form.$submitted">
+                    <exp-validation-body>
+                      <exp-field-group>
+                        <label>Starting quarter and year</label>
+                        <exp-timeframe
+                          ng-model="pxExport.selectedTimeframeStart"
+                          timeframe="::pxExport.timeframe"></exp-timeframe>
+                      </exp-field-group>
+                      <exp-field-group>
+                        <label>Ending quarter and year</label>
+                        <exp-timeframe name="timeframeEnd"
+                          ng-model="pxExport.selectedTimeframeEnd"
+                          ng-model-options="::{allowInvalid: true}"
+                          timeframe="::pxExport.timeframe"
+                          exp-timeframe-after="{{pxExport.selectedTimeframeStart}}"
+                          exp-timeframe-quarters="{{pxExport.selectedTimeframeStart}}"></exp-timeframe>
+                      </exp-field-group>
+                    </exp-validation-body>
+                    <exp-validation-message exp-for="expTimeframeAfter">Please choose an ending quarter on or after the starting quarter</exp-validation-message>
+                    <exp-validation-message exp-for="expTimeframeQuarters">Please update your selections to no more than 9 quarters</exp-validation-message>
+                  </exp-validation>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-body>
+                  <exp-button exp-type="submit" exp-style="exportmodalprimary">Export</exp-button>                
+                  <!-- <exp-button exp-style="link" ng-click="::pxExport.cancel()">Cancel</exp-button> -->
+                  <exp-button exp-style="btn btn-link" ng-click="::pxExport.cancel()">Cancel</exp-button>
+                </exp-field-body>
+              </exp-field>
+
+            </fieldset>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div footer-feature></div>

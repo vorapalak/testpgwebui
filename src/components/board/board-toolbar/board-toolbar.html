@@ -1,0 +1,45 @@
+<div id="board-toolbar" class="pull-right
+                                col-md-6
+                                col-lg-5">
+
+<!-- 
+  <a class="pull-right btn btn-white"
+    ng-click="(boardVm.boardNameEditable = !boardVm.boardNameEditable)"
+    ng-disabled="!boardVm.toolbar">
+    <i class="material-icons">&#xE3C9;</i>
+    <span>Edit</span>
+  </a> -->
+  
+  <div class="pull-right dropdown">
+    <button class="board-actionbar btn btn-white dropdown-toggle" ng-disabled="!boardVm.toolbar" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+      <i class="material-icons md-24">edit</i>
+      <br>Edit
+      <i class="material-icons pull-right">keyboard_arrow_down</i>
+      <!-- <span class="caret"></span> -->
+    </button>
+    <ul class="board-actionbar dropdown-menu" aria-labelledby="dropdownMenu1">
+      <li><a ng-click="boardVm.deleteConfirmCta()">Delete Dashboard</a></li>
+    </ul>
+  </div>
+
+
+  <button class="board-actionbar pull-right btn btn-white" ng-disabled="!boardVm.toolbar">
+    <i class="material-icons md-24">share</i>
+    <br>Share
+  </button>
+
+
+  <button class="board-actionbar pull-right btn btn-white" ng-disabled="!boardVm.toolbar">
+    <i class="material-icons md-24">open_in_new</i>
+    <br>Export
+  </button>
+
+
+  <button class="board-actionbar pull-right btn btn-white"
+      ng-disabled="!boardVm.toolbar || boardVm.widgetCreateShow"
+      ng-click="boardVm.widgetCreateToggleView()">
+    <i class="material-icons md-24">view_module</i>
+    <br>+ Widget
+  </button>
+
+</div>

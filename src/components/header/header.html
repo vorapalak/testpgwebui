@@ -1,0 +1,62 @@
+<header class="navbar navbar-default navbar-top">
+  <div class="container-fluid">
+    <div class="row" style="background-color: white; box-shadow: 0 0 1rem #3f3f3f; position: relative; z-index: 1000;">
+
+
+      <div class="col-md-2 navbar-header text-center">
+          <a class="navbar-brand text-center"><img class="text-center" src="/img/logo_char_h_25px.png"></a>
+      </div>
+      <div style="top: 10px; padding-bottom: 5px; padding-top: 5px; font-size: 18px; border-left: 1px solid #7B868C" class="col-md-3">
+          Nursing Excellence Solution
+      </div>
+      <div class="col-md-7">
+        <div id="navbar">
+          <ul class="nav navbar-nav navbar-right">
+            <li>
+              <a role="button" ng-click="hVm.openAccountSelectModal()">
+                {{hVm.accountSelected.accountName + ' (' + hVm.accountSelected.clientId + ')'}}
+                <i class="material-icons md-14">keyboard_arrow_down</i>
+              </a>
+            </li>
+
+
+            <li class="dropdown">
+              <a class="dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                <i class="material-icons md-14">person</i>
+                Welcome {{::hVm.username}}
+                <i class="material-icons md-14">keyboard_arrow_down</i>
+                <!-- <span class="caret"></span> -->
+              </a>
+              <ul class="dropdown-menu">
+                <li><a ng-click="hVm.pxUnitAdmin()">PX Unit Admin</a></li>
+                <li role="separator" class="divider"></li>
+                <li><a ng-click="hVm.logoutCta()">Log out</a></li>
+              </ul>
+            </li>
+            <li class="dropdown btn-help">
+              <a class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+                <i class="material-icons md-18-h24">info_outline</i>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a>Support Center</a></li>
+                <li><a>Training &amp; Tutorials</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div><!--/.nav-collapse -->
+      </div>
+    </div>
+  </div>
+
+</header>
+
+
+<script>
+  (function(apiKey){
+      (function(p,e,n,d,o){var v,w,x,y,z;o=p[d]=p[d]||{};o._q=[];
+        v=['initialize','identify','updateOptions','pageLoad'];for(w=0,x=v.length;w<x;++w)(function(m){
+          o[m]=o[m]||function(){o._q[m===v[0]?'unshift':'push']([m].concat([].slice.call(arguments,0)));};})(v[w]);
+          y=e.createElement(n);y.async=!0;y.src='https://cdn.pendo.io/agent/static/'+apiKey+'/pendo.js';
+          z=e.getElementsByTagName(n)[0];z.parentNode.insertBefore(y,z);})(window,document,'script','pendo');
+    })('dd7764da-ca5c-40b7-471f-3fb2352b32cc');
+  </script>

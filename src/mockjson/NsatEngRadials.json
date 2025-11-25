@@ -1,0 +1,34 @@
+    {"response":{
+        "subscaleMeasureResponse":{ "peerGroupDescription": "All U.S. Facilites" },
+        "nsEngCategories": [
+            {
+                
+                "id":1,"unitCount":20,"unitCountAboveThreshold":12,"percentage":63
+                        
+            },
+            {
+                "id":2,"unitCount":30,"unitCountAboveThreshold":21,"percentage":45
+                        
+            },
+            {
+                "id":3, "unitCount":40,"unitCountAboveThreshold":34,"percentage":90
+                        
+            },
+            {
+                "id":4,"unitCount":50,"unitCountAboveThreshold":25,"percentage":50
+                        
+            },
+            {
+                "id":5,"surveyItemId":16,"unitCount":15,"unitCountAboveThreshold":5,"percentage":33
+                          
+            },
+            {
+                "id":6, "surveyItemId":19,"unitCount":23,"unitCountAboveThreshold":11,"percentage":47
+                        
+            },
+            {
+                "id":7,"unitCount":50,"unitCountAboveThreshold":25,"percentage":50 
+            }
+            ]
+        }
+    }

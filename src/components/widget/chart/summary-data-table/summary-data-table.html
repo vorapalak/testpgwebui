@@ -1,0 +1,72 @@
+<div class="row-fluid">
+   <div  id="widget-container-wrapper" style="overflow-x: hidden;" class="widget-container-wrapper">
+      <div id="summary-data-table-wrapper" class="summary-data-table-wrapper">
+        <div ng-if="!vm.requestTimeout" class="summary-data-table-header">
+          <span ng-if="vm.serviceName"><strong>{{vm.serviceName | uppercase}}</strong> |</span>
+          <span ng-if="vm.siteLabel"><strong>{{vm.siteLabel}}</strong> |</span>
+          <span >
+            <strong>
+              Received Date:
+              {{vm.timeFrameLabel}} 
+            </strong>
+          </span>
+          <span class="resort-button" ng-click="vm.resetAllSorting()" uib-tooltip="Reset Sorting" tooltip-trigger tooltip-placement="right" ng-attr-title="Reset Sorting"><i class="material-icons">loop</i></span>
+        </div>
+
+        <div ng-if="vm.errorMessage" style="margin-top: 25px;margin-left: 10px;line-height: 142%;margin-bottom: 35px;">
+          <span class="no-data-message"><strong>{{vm.errorMessage}}</strong></span>
+        </div>
+
+        <div ng-show="vm.cahpsGridOptions.data.length && !vm.errorMessage">
+          <div 
+            ui-grid-tree-view
+            ng-show="vm.cahpsGridOptions.data.length"
+            ui-grid-auto-resize
+            ui-grid-resize-columns
+            ui-grid="vm.cahpsGridOptions"
+            class="grid"
+            ng-style="{ 'height' : vm.customTableHeightCahpsSet }">
+          </div>
+          <div ng-if="vm.showExpandingCahpsCta"
+            class="sdt-table-show-hide text-center">
+            <a class="btn btn-primary  btn-font-md"
+              ng-click="vm.changeTableRowCount('cahps', 'full')"
+              ng-hide="vm.isFullParentRowCahps">
+                Show remaining CAHPS rows
+            </a>
+            <a class="btn btn-primary  btn-font-md"
+              ng-click="vm.changeTableRowCount('cahps', 'minimum')"
+              ng-show="vm.isFullParentRowCahps">
+                Hide remaining CAHPS rows
+            </a>
+          </div>
+        </div>
+
+        <div ng-show="vm.pgGridOptions.data.length && !vm.errorMessage">
+          <div 
+            ng-show="vm.pgGridOptions.data.length"
+            ui-grid-tree-view
+            ui-grid-auto-resize
+            ui-grid-resize-columns
+            ui-grid="vm.pgGridOptions"
+            class="grid"
+            ng-style = "{ 'height' : vm.customTableHeightPgSet }">
+          </div>
+          <div ng-if="vm.showExpandingPgCta"
+            class="sdt-table-show-hide text-center">
+            <a class="btn btn-primary  btn-font-md"
+              ng-click="vm.changeTableRowCount('pg', 'full')"
+              ng-hide="vm.isFullParentRowPg">
+                Show remaining Press Ganey rows
+            </a>
+            <a class="btn btn-primary  btn-font-md"
+              ng-click="vm.changeTableRowCount('pg', 'minimum')"
+              ng-show="vm.isFullParentRowPg">
+                Hide remaining Press Ganey rows
+            </a>
+          </div>
+        </div>
+         
+      </div>
+   </div>
+</div>

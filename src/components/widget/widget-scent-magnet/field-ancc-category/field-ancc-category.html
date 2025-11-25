@@ -1,0 +1,24 @@
+<div class="col-xs-12 label-box">
+  <div class="pull-left" style="margin-left: 3px; margin-right: 7px;">
+    <input type="checkbox" id="chkCategoryAll" ng-click="fieldVm.selectDeselectAllCheckChanged()" />
+  </div>
+  <span class="widget-scent-magnet-label">All Categories</span>
+
+  <div class="widget-data" style="font-size: 13px;">
+    <div  class="tree-list-control control-box-scroll-chkbox-magnet"    
+          ivh-treeview="fieldVm.anccCategories"
+          ivh-treeview-label-attribute="'name'"
+          ivh-treeview-on-cb-change="fieldVm.checkChanged()">
+              <script type="text/ng-template">
+              <div title="{{trvw.label(node)}}" class="list">
+                <div class="info control-option-magnet">                  
+                  <span ng-if="trvw.useCheckboxes()" ivh-treeview-checkbox></span>
+                  <span class="ivh-treeview-node-label" ivh-treeview-toggle>
+                    {{trvw.label(node)}}
+                  </span>
+                </div>                
+              </div>
+          </script>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,86 @@
+<div class="widget-container static-widget-container">
+  <div class="widget-head clearfix">
+    <div ng-init="staticWidgetVm.peergroup = ''"
+         static-widget-header
+         nps-widget-type-id="{{ staticWidgetVm.npsWidgetTypeId }}"
+         widget-name="staticWidgetVm.widgetName"
+         widget-benchmark="staticWidgetVm.benchmark"
+         widget-peergroup="staticWidgetVm.peergroup"
+         widget-date="staticWidgetVm.dateLabel"
+         widget-role ="staticWidgetVm.nurserole">
+    </div>
+    <div class="pull-right">
+      <span class="title">{{staticWidgetVm.timeframe}}</span>
+    </div>
+  </div>
+  <div class="widget-body static-widget-body static-body-position clearfix">
+   <div id="widget-container-wrapper" class="widget-container-wrapper widget-container-position magnet-height">
+       <div ng-if="staticWidgetVm.npsWidgetTypeId == 6
+                || staticWidgetVm.npsWidgetTypeId == 8
+                || staticWidgetVm.npsWidgetTypeId == 10
+                || staticWidgetVm.npsWidgetTypeId == 12"
+          widget-scent-magnet
+          magnet-nsat-soi-panel = "staticWidgetVm.nsatSoiPanel" 
+          nps-widget-id="{{ staticWidgetVm.npsWidgetId }}"
+          nps-widget-type-id="{{ staticWidgetVm.npsWidgetTypeId }}"
+          widget-detail="staticWidgetVm.widgetDetail"
+          ng-class="{ 'col-md-10 magnet-height' : staticWidgetVm.npsWidgetTypeId == '6' 
+          || staticWidgetVm.npsWidgetTypeId == '8' 
+          || staticWidgetVm.npsWidgetTypeId == '10' 
+          || staticWidgetVm.npsWidgetTypeId == '12' }">
+       </div>
+       <div ng-if="staticWidgetVm.npsWidgetTypeId == 7
+                || staticWidgetVm.npsWidgetTypeId == 9
+                || staticWidgetVm.npsWidgetTypeId == 11
+                || staticWidgetVm.npsWidgetTypeId == 13"
+          widget-scent-magnet
+          nps-widget-id="{{ staticWidgetVm.npsWidgetId }}"
+          nps-widget-type-id="{{ staticWidgetVm.npsWidgetTypeId }}"
+          widget-detail="staticWidgetVm.widgetDetail" 
+          ng-class="{ 'col-md-12 magnet-height' : staticWidgetVm.npsWidgetTypeId == '7',
+          'col-md-4 magnet-height' : staticWidgetVm.npsWidgetTypeId == '9' 
+          || staticWidgetVm.npsWidgetTypeId == '11' 
+          || staticWidgetVm.npsWidgetTypeId == '13' }">
+       </div>
+    </div>
+    <div class="row" >
+      <div class="col-md-12 static-chart-body">
+        <div ng-if="staticWidgetVm.npsWidgetTypeId == 6"
+             chart-unit-performance-px
+             widget-id="{{ staticWidgetVm.npsWidgetId }}"
+             widget-detail="staticWidgetVm.widgetDetail"
+             dashboard-type="{{staticWidgetVm.npsDashboardTypeId}}">
+        </div>
+        <div ng-if="staticWidgetVm.npsWidgetTypeId == 8"
+             chart-unit-performance-nsci
+             widget-id="{{ staticWidgetVm.npsWidgetId }}"
+             widget-peergroup="staticWidgetVm.peergroup">
+        </div>
+        <div ng-if="staticWidgetVm.npsWidgetTypeId == 10"
+             chart-unit-performance-nsat  
+             chart-nsat-soi-panel = "staticWidgetVm.nsatSoiPanel"           
+             widget-id="{{ staticWidgetVm.npsWidgetId }}" 
+             widget-detail="staticWidgetVm.widgetDetail" 
+             dashboard-type="Nurse Satisfaction"
+             widget-peergroup="staticWidgetVm.peergroup">
+        </div>
+        <div ng-if="staticWidgetVm.npsWidgetTypeId == 12"
+             chart-unit-performance-nsat-engagement  
+             chart-nsat-soi-panel = "staticWidgetVm.nsatSoiPanel" 
+             widget-id="{{ staticWidgetVm.npsWidgetId }}">
+        </div>
+        <div ng-if="staticWidgetVm.npsWidgetTypeId  == 7
+                  || staticWidgetVm.npsWidgetTypeId == 9
+                  || staticWidgetVm.npsWidgetTypeId == 11
+                  || staticWidgetVm.npsWidgetTypeId == 13"
+             radials-container
+             widget-id="{{ staticWidgetVm.npsWidgetId }}"
+             widget-detail="staticWidgetVm.widgetDetail"
+             dashboard-type="{{staticWidgetVm.npsDashboardTypeId}}"
+             widget-peergroup="staticWidgetVm.peergroup">
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>

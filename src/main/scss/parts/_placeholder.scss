@@ -1,0 +1,26 @@
+/*--- FORMS ---*/
+/*
+This is the bit you need.
+*/
+input,
+textarea{
+  font:inherit;
+  resize:none;
+}
+
+
+
+
+
+/*--- THE MAGIC ---*/
+/*
+This is the best bit!
+*/
+[placeholder]{
+  cursor:pointer;
+}
+[placeholder]:active,
+[placeholder]:focus{
+  cursor:text;
+  
+}

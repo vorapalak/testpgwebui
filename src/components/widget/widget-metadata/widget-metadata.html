@@ -1,0 +1,20 @@
+<div id="widget-metadata" class="container-fluid widget-metadata">
+   <div class="row">
+      <div class=" col-md-4">
+         <div>Service</div>
+      <div ng-show="vm.widgetDetail.services.length==1"><strong>{{vm.widgetDetail.services[0].serviceName}}</strong></div>
+         <div ng-show="vm.widgetDetail.services.length>=2"><strong>Multiple Sites</strong></div>
+         <div ng-show="vm.widgetDetail.allSitesselected==true"><strong>All Sites</strong></div>
+      </div>
+      <div class="col-md-4">
+         <div>{{vm.widgetDetail.dateType.name | titleCase}}</div>
+         <div><strong>{{vm.widgetDetail.widgetTypeTimeframe.name | titleCase}}</strong></div>
+      </div>
+      <div class="col-md-4">
+         <div>Site(s)</div>
+         <div ng-show="vm.widgetDetail.sites.length==1"><strong>{{vm.widgetDetail.sites[0].name}}</strong></div>
+         <div ng-show="vm.widgetDetail.sites.length>=2"><strong>Multiple Sites</strong></div>
+         <div ng-show="vm.widgetDetail.allSitesselected==true"><strong>All Sites</strong></div>
+      </div>
+   </div>
+</div>

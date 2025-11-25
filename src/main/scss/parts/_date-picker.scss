@@ -1,0 +1,162 @@
+.datepickerContainer {
+  font-family: 'Roboto';
+  table.datepickerViewDays {
+    // width: 260px !important;
+  }
+}
+
+
+/* Datepicker border styling */
+
+div.datepicker {
+
+  background-color: transparent;
+  border: 0px;
+  border-radius: 0px;
+  padding: 0px;
+  margin-top:-15px;
+  width: 100% !important;
+  height: 196px !important;
+}
+
+
+/* Grey background behind Month Name row, and blue text */
+
+div.datepicker th {
+  margin-top:-10px;
+  background-color: #fff;
+  color: #555;
+  font-weight: normal;
+  a.datepickerMonth {
+    color: #555;
+    font-weight: 400;
+    font-size: 150%;
+  }
+  a.datepickerGoNext{
+  width:10px;
+  }
+}
+
+
+/* Container for unified calendar & apply/cancel components */
+
+.datepicker-container{
+  margin-top:-5px;
+  position:relative;
+  z-index:999;
+  background-color:#ffffff;
+  width:800px;
+  height:252px;
+  float:right;
+}
+
+/* grey underline beneath day of week row */
+
+div.datepicker table thead tr.datepickerDoW th {
+  border-bottom: 1px solid #CCCCCC;
+}
+
+
+/* Black text, white background, and grey borders around day cells */
+
+div.datepicker a,
+div.datepicker a:hover {
+  color: #555;
+}
+
+div.datepicker table td.datepickerSpace{
+  padding: 0px 10px;
+}
+
+div.datepicker table tbody.datepickerDays td {
+  border: 0px;
+  padding: 1px 0px;
+}
+
+
+/* blue cell color for selected days */
+
+tbody.datepickerDays {
+  a {
+    width: 32px;
+    line-height: 27px;
+    height: 27px;
+    margin-right: 2px;
+  }
+  td.datepickerSelected {
+    &.datepickerNotInMonth {
+      a {
+        background-color: transparent;
+      }
+    }
+    background-color: #FFF;
+    a {
+      background-color: #000;
+    }
+  }
+}
+
+
+/* yellow cell background on hover */
+
+div.datepicker tbody.datepickerDays td {
+    &.datepickerSelected:hover {
+        a {
+            background-color: #000;
+        }
+    }
+    &.datepickerDisabled:hover{
+        a {
+            cursor: not-allowed;
+            color: #555;
+            background-color: transparent;
+        }
+    }
+    &.datepickerDisabled.datepickerNotInMonth:hover,
+    &.datepickerDisabled.datepickerNotInMonth.datepickerFuture:hover {
+        a {
+            cursor: not-allowed;
+            color: #DDD;
+            background-color: transparent;
+        }
+    }
+    &.datepickerDisabled.datepickerFuture:hover {
+        a {
+            cursor: not-allowed;
+            color: #DDD;
+            background-color: transparent;
+        }
+    }
+
+    &:hover {
+        background-color: #fff;
+        a {
+            background-color: #fff;
+            color: #00253b;
+        }
+    }
+}
+
+
+/* Bold today's date */
+
+div.datepicker td.datepickerToday a {
+  font-weight: bold;
+}
+
+
+/* cells are wider in the clean style */
+
+.datepickerYears a,
+.datepickerMonths a {
+  width: 42px;
+}
+
+.datepickerMonths td:first-child a,
+.datepickerYears td:first-child a {
+  width: 39px;
+}
+
+div.datepicker th a.datepickerMonth {
+  width: 205px;
+}

@@ -1,0 +1,89 @@
+@font-face {
+  font-family: 'ui-grid';
+  font-weight: normal;
+  font-style: normal;
+  src: url(../fonts/angular-ui-grid/ui-grid.eot);
+  src:  url(../fonts/angular-ui-grid/ui-grid.eot#iefix) format('../fonts/angular-ui-grid/embedded-opentype'),
+        url(../fonts/angular-ui-grid/ui-grid.woff) format('woff'),
+        url(../fonts/angular-ui-grid/ui-grid.svg?#ui-grid) format('svg'),
+        url(../fonts/angular-ui-grid/ui-grid.ttf) format('truetype');
+
+}
+
+@font-face {
+  font-family: 'Material Icons';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../fonts/material-icons/MaterialIcons-Regular.eot); /* For IE6-8 */
+  src: local('Material Icons'),
+       local('MaterialIcons-Regular'),
+       url(../fonts/material-icons/MaterialIcons-Regular.woff2) format('woff2'),
+       url(../fonts/material-icons/MaterialIcons-Regular.woff) format('woff'),
+       url(../fonts/material-icons/MaterialIcons-Regular.ttf) format('truetype');
+}
+
+.test {
+  font-family: 'ui-grid';
+}
+
+.material-icons {
+  font-family: 'Material Icons';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 18px;  /* Preferred icon size */
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+
+  /* Support for all WebKit browsers. */
+  -webkit-font-smoothing: antialiased;
+  /* Support for Safari and Chrome. */
+  text-rendering: optimizeLegibility;
+
+  /* Support for Firefox. */
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Support for IE. */
+  font-feature-settings: 'liga';
+
+  position: relative;
+  top: 3px;
+
+
+  &.remove-margin-left{
+    margin-left: -8px;
+  }
+}
+
+
+
+// Rules for sizing the icon.
+.material-icons.md-14 { font-size: 14px; top: 2px;}
+.material-icons.md-16 { font-size: 16px; top: 3px;}
+.material-icons.md-18 { font-size: 18px; top: 3px;}
+.material-icons.md-18-h24 { font-size: 18px; line-height: 28px; top: 0px; }
+.material-icons.md-24 { font-size: 24px; top: 4px;}
+.material-icons.md-36 { font-size: 36px; }
+.material-icons.md-48 { font-size: 48px; }
+
+// Rules for using icons as black on a light background.
+.material-icons.md-dark { color: rgba(0, 0, 0, 0.54); }
+.material-icons.md-dark.md-inactive { color: rgba(0, 0, 0, 0.26); }
+
+// Rules for using icons as white on a dark background.
+.material-icons.md-light { color: rgba(255, 255, 255, 1); }
+.material-icons.md-light.md-inactive { color: rgba(255, 255, 255, 0.3); }
+
+
+
+// Dark & Inactive Icons
+.material-icons.md-dark { color: rgba(0, 0, 0, 0.54); }
+.material-icons.md-dark.md-inactive { color: rgba(0, 0, 0, 0.26); }
+
+.material-icons.md-light { color: rgba(255, 255, 255, 1); }
+.material-icons.md-light.md-inactive { color: rgba(255, 255, 255, 0.3); }
+

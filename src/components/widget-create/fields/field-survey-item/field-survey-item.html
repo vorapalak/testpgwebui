@@ -1,0 +1,70 @@
+<div class="col-sm-6">
+  <div ng-if="fieldVm.surveyItemListPg.length">
+    <span class="wizard-label">Press Ganey Survey Items</span>
+    <div class="pull-right">
+      <span ng-if="!fieldVm.singleSelect">
+        <a ng-click="fieldVm.selectAllCta(fieldVm.surveyItemListPg, 'pg')">Select all</a>
+        |
+      </span>
+      <a ng-click="fieldVm.deSelectAllCta(fieldVm.surveyItemListPg, 'pg')" ng-class="{'disabled': !fieldVm.pgActionsEnabled}">Clear all</a>
+    </div>
+    <div class="tree-list-control control-box-scroll"
+      ivh-treeview="fieldVm.surveyItemListPg"
+      ivh-treeview-label-attribute="'itemName'"
+      ivh-treeview-children-attribute="'surveyItems'"
+      ivh-treeview-on-cb-change="fieldVm.checkChanged(ivhNode, ivhIsSelected, ivhTree, 'pg')">
+
+        <script type="text/ng-template">
+          <div title="{{trvw.label(node)}}" class="list">
+            <div class="info control-option">
+              <span ivh-treeview-toggle ng-hide="trvw.label(node) === 'Overall'">
+                <span ivh-treeview-twistie></span>
+              </span>
+              <span ng-if="trvw.useCheckboxes()" ivh-treeview-checkbox></span>
+              <span class="ivh-treeview-node-label" ivh-treeview-toggle>
+                {{trvw.label(node)}}
+              </span>
+            </div>
+            <div ivh-treeview-children class="children" ng-hide="trvw.label(node) === 'Overall'"></div>
+          </div>
+        </script>
+
+    </div>
+  </div>
+</div>
+
+
+<div class="col-sm-6">
+  <div ng-if="fieldVm.surveyItemListCahps.length">
+    <span class="wizard-label">CAHPS Survey Items</span>
+    <div class="pull-right">
+      <span ng-if="!fieldVm.singleSelect">
+        <a ng-click="fieldVm.selectAllCta(fieldVm.surveyItemListCahps, 'cahps')">Select all</a>
+        |
+      </span>
+      <a ng-click="fieldVm.deSelectAllCta(fieldVm.surveyItemListCahps, 'cahps')" ng-class="{'disabled': !fieldVm.cahpsActionsEnabled}">Clear all</a>
+    </div>
+    <div class="tree-list-control control-box-scroll"
+      ivh-treeview="fieldVm.surveyItemListCahps"
+      ivh-treeview-label-attribute="'itemName'"
+      ivh-treeview-children-attribute="'surveyItems'"
+      ivh-treeview-on-cb-change="fieldVm.checkChanged(ivhNode, ivhIsSelected, ivhTree, 'cahps')">
+
+        <script type="text/ng-template">
+          <div title="{{trvw.label(node)}}" class="list">
+            <div class="info control-option">
+              <span ivh-treeview-toggle>
+                <span ivh-treeview-twistie></span>
+              </span>
+              <span ng-if="trvw.useCheckboxes()" ivh-treeview-checkbox></span>
+              <span class="ivh-treeview-node-label" ivh-treeview-toggle>
+                {{trvw.label(node)}}
+              </span>
+            </div>
+            <div ivh-treeview-children class="children"></div>
+          </div>
+        </script>
+
+    </div>
+  </div>
+</div>

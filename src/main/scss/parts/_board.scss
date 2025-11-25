@@ -1,0 +1,68 @@
+::-webkit-validation-bubble-message { display: none; }
+
+.board-body-container{
+  background-color: #F9F9F9; //$almostWhiteColor;
+  // overflow: hidden;
+}
+
+#board-area{
+  margin-bottom: 40px;
+  min-height: 100vh;
+
+  #board-header{
+    background-color: #fff;
+
+    // UX Pattern Definition
+    h1.board-title{
+      font-size: 24px;
+      font-weight: normal;
+      color: #3f3f3f;
+      // padding: 0px;
+      // margin: 0px;
+      // margin-top: 10px;
+
+      span{
+        white-space: pre;
+      }
+    }
+    #board-name{
+
+      form#board-form{
+        .input-group{
+          margin-top: 3px;
+        }
+        .help-block{
+          margin-bottom: 0px;
+        }
+      }
+    }
+    #board-toolbar{
+      .btn{
+        white-space: normal;
+      }
+
+      // UX Pattern
+      .board-actionbar{
+        font-size: 12px;
+        color: #555555;
+
+        &:hover {
+          color: #000;
+        }
+        &.dropdown-menu{
+          margin-top: 0px;
+        }
+      }
+
+    }
+
+  }
+
+  #board-body{
+    background-color: #F9F9F9; //$almostWhiteColor;
+    &.gridster{
+      margin: 0px -15px;
+    }
+  }
+
+}

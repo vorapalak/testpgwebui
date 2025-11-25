@@ -1,0 +1,141 @@
+<div class="row timeframe-label-container">
+  <div class="col-md-6"><span class="wizard-label">Select Time Frame</span></div>
+  <div class="col-md-6"><span class="wizard-label">Select Date Range</span></div>
+</div>
+  <div class="row">
+    <div class="col-md-5">
+    <!---TIMEFRAME-->
+      <select 
+        name="mySelect" class="form-control"
+        width="200"
+        id="mySelect"
+        ng-model="fieldVm.timeFrame" 
+        ng-options="timeFrame.name for timeFrame in fieldVm.timeFrames | filter:!fieldVm.customTimeframeFilter"
+        ng-change="fieldVm.applyTimeframe();">
+          <option value="">Select</option>
+       </select>
+    </div>
+    <div class="col-md-1"><span class="or-thing">OR</span></div>
+    <div ng-init="fieldVm.dateFormat='MM/dd/yyyy'"></div>
+
+    <div ng-if="!fieldVm.isCustomDateRange">
+      <div class="col-md-3 range-seperator-marker">
+        <input 
+          field-date-mask="mm/dd/yyyy"
+          field-date-placeholder="MM/DD/YYYY"
+          type="text" class="form-control"
+          ng-model="fieldVm.startDateLabel"
+          ng-focus="fieldVm.setCustomAndResetDateRange(fieldVm.startDateLabel, fieldVm.endDateLabel);fieldVm.openCalendar();"
+           ng-click="fieldVm.setCustomAndResetDateRange(fieldVm.startDateLabel, fieldVm.endDateLabel); fieldVm.openCalendar();"
+          ng-change="fieldVm.setCustomAndResetDateRange(fieldVm.startDateLabel, fieldVm.endDateLabel)"
+          ng-disabled="fieldVm.disableCustomTimeframe">
+      </div>
+
+      <div class="col-md-3">
+        <input 
+          field-date-mask="mm/dd/yyyy"
+          field-date-placeholder="MM/DD/YYYY"
+          type="text" class="form-control"
+          ng-model="fieldVm.endDateLabel"
+          ng-focus="fieldVm.setCustomAndResetDateRange(fieldVm.startDateLabel, fieldVm.endDateLabel);fieldVm.openCalendar();"
+          ng-click="fieldVm.setCustomAndResetDateRange(fieldVm.startDateLabel, fieldVm.endDateLabel);fieldVm.openCalendar();"
+          ng-change="fieldVm.setCustomAndResetDateRange(fieldVm.startDateLabel, fieldVm.endDateLabel)"
+          ng-disabled="fieldVm.disableCustomTimeframe">
+      </div>
+    </div>
+     <!---CUSTOM DATE RANGE FROM-->
+    <div ng-if="fieldVm.isCustomDateRange">
+      <div class="col-md-3 range-seperator-marker">
+        <input 
+          field-date-mask="mm/dd/yyyy"
+          field-date-placeholder="MM/DD/YYYY"
+          type="text" class="form-control"
+          name="customStartDate"
+          ng-model="fieldVm.customDateObj.dateRange.startDate"
+          ng-focus="fieldVm.fieldFocus();fieldVm.openCalendar();"
+          ng-click = "fieldVm.setCustomAndResetDateRange();fieldVm.openCalendar();"
+          ng-change="fieldVm.checkDateRangeValidity(fieldVm.customDateObj.dateRange.startDate, fieldVm.customDateObj.dateRange.endDate)"
+          ng-blur="fieldVm.resetDateIfOutOfRange(fieldVm.customDateObj.dateRange.startDate)">
+            <div >
+      </div>
+     
+      </div>
+      <div class="col-md-3">
+         <!---CUSTOM DATE RANGE TO -->
+        <!-- Disabled State -->
+        <input
+          type="text" class="form-control"
+          name="customEndDate"
+          ng-if="fieldVm.isToDate"
+          ng-disabled="fieldVm.isToDate"
+          placeholder="To Date">
+ <!---CUSTOM DATE RANGE TO -->
+        <!-- Active state -->
+        <input 
+          field-date-mask="mm/dd/yyyy"
+          field-date-placeholder="MM/DD/YYYY"
+          type="text" class="form-control"
+          name="customEndDate"
+          ng-model="fieldVm.customDateObj.dateRange.endDate"
+          ng-focus="fieldVm.fieldFocus();fieldVm.openCalendar();"
+          ng-click = "fieldVm.setCustomAndResetDateRange();fieldVm.openCalendar();"
+          ng-change="fieldVm.checkDateRangeValidity(fieldVm.customDateObj.dateRange.startDate, fieldVm.customDateObj.dateRange.endDate)"
+          ng-if="!fieldVm.isToDate"
+          ng-disabled="fieldVm.isToDate">
+           <label ng-disabled="fieldVm.disableCustomTimeframe">
+          <input type="checkbox"
+            ng-model="fieldVm.isToDate"
+            ng-change="fieldVm.changeisToDate()"
+            ng-disabled="fieldVm.disableCustomTimeframe">
+          To Date
+        </label>
+      </div>
+    </div>
+
+    <div class="row" ng-show="fieldVm.isCustomDateRange && !fieldVm.hideCustomCalendar">
+     <div class="col-md-offset-6 col-md-6" ng-if="fieldVm.dateErrorMessage">
+        <span class="no-data-message"><strong>{{fieldVm.dateErrorMessage}}</strong></span>
+      </div>
+    </div>
+  </div>
+
+<!--Timeframe Calendar-->
+<div class = "container datepicker-container"  ng-hide="fieldVm.hideCustomCalendar">
+  <div class="row" >
+    <div class="col-md-12">
+      <!-- UnClickable DatePicker -->
+      <div date-picker
+          ng-model="fieldVm.calendarSpecificDateRange"
+          ng-show="fieldVm.disableCustomTimeframe"
+          click-disabled="true">
+      </div>
+      <!-- ToDate Always Today -->
+      <div date-picker
+          ng-model="fieldVm.calendarSpecificDateRange"
+          ng-show="!fieldVm.disableCustomTimeframe && fieldVm.isToDate"
+          static-to-date="fieldVm.todaysDate">
+      </div>
+      <!-- Standard DatePicker -->
+      <div date-picker
+          ng-model="fieldVm.calendarSpecificDateRange"
+          ng-show="!fieldVm.disableCustomTimeframe &&  !fieldVm.isToDate">
+      </div>
+    </div>
+  </div>
+  <!--timeframe save-->
+  <div class="row " ng-hide="fieldVm.hideCustomCalendar">
+    <div class="col-xs-12">
+      <div class="pull-right">
+        <button type="button" class="btn btn-default" ng-click="fieldVm.cancelCustomSelection();
+        fieldVm.clear(); 
+        (fieldVm.hideCustomCalendar = 'true'); ">Cancel</button>
+
+        <button type="button" class="btn btn-success"
+            ng-disabled="fieldVm.applyIsDisabled();"
+            ng-click="fieldVm.applyTimeframe(); ">
+            Apply
+        </button> 
+    </div>
+  </div>
+  </div>
+</div>

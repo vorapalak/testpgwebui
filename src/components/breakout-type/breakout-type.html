@@ -1,0 +1,17 @@
+<div class="radio-not-inline">
+	<div ng-if="vm.vertical=='true'" ng-repeat="type in vm.breakoutTypes">
+		<input type="radio" name="breakout" ng-model="vm.selectedType" value="{{type.id}}"
+			ng-change="vm.handleBreakoutChange(vm.selectedType)" ng-disabled="type.id == 1 ? vm.disableUnit : vm.disableSite" 
+			class="no-disabled-pointer"/>
+			
+		<label>{{type.label}}</label>
+	</div>
+</div>
+<div class="radio-not-inline" style="padding-left: 0px;">
+	<div ng-if="vm.vertical=='false'">
+		<label ng-repeat="type in vm.breakoutTypes">
+			<input type="radio" name="breakout" ng-model="vm.selectedType" value="{{type.id}}"
+				ng-change="vm.handleBreakoutChange(vm.selectedType)" ng-disabled="type.id == 1 ? vm.disableUnit : vm.disableSite" class="no-disabled-pointer" />
+			{{type.label}}&nbsp;&nbsp;&nbsp;</label>
+	</div>
+</div>

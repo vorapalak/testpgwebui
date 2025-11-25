@@ -1,0 +1,30 @@
+'use strict'
+
+var chartsModule = angular.module('chartsModule', [
+  'chart.breakoutComparison',
+  'chart.scorecardTile',
+  'chart.summaryDataTable',
+  'chart.surveyItemComparison',
+  'chart.surveyItemTrend',
+  'chartApiModule',
+  'chartConfigurationApiModule',
+  'chartDataApiModule',
+  'chartNpsDataApiModule',
+  'chartTreeviewDataApiModule',
+  'chartTypeApiModule',
+  'chartUnitPerformanceNsatEngagementModule',
+  'chartUnitPerformanceNsatModule',
+  'chartUnitPerformanceNsciModule',
+  'chartUnitPerformancePxModule',
+  'gidModule',
+  'highcharts-ng',
+  'radialModule',
+  'radialUnitsModule',
+  'radialsContainerModule',
+  'widgetChartModule',
+  'widgetCustomLegendModule',
+  'widgetMetadataModule',
+  'widgetScentMagnetModule',
+  'widgetScentModule',
+  'widgetTypeApiModule'
+])

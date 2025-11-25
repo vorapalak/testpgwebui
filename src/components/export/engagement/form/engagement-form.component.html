@@ -1,0 +1,85 @@
+<div header-feature></div>
+
+<div class="container-fluid">
+  <div class="row board-body-container">
+    <div left-bar-feature></div>
+    <div id="board-area" class="col-md-10">
+      <div class="widget-container static-widget-container">
+        <div class="widget-head clearfix" style="height: 50px !important;">
+         <span class="title" style="font-size: 22px !important;margin-bottom: -10px !important;margin-top: -10px !important;">Nurse Satisfaction Export</span>
+        </div>
+        <div class="widget-body">
+          <form class="col-sm-6" name="form" ng-submit="$ctrl.submit()">
+            <fieldset>
+
+
+              <exp-field ng-show="$ctrl.showRolesDropdown()">
+                <exp-field-title>Roles:</exp-field-title>
+                <exp-field-body>
+                    <div nurse-roles is-Export="true"></div>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-title>Select units from the list below:</exp-field-title>
+                <exp-field-body>
+                  <exp-validation exp-for="form.units" exp-when="form.$submitted" ng-show="!$ctrl.isEmpty($ctrl.allunits)">
+                    <exp-validation-body>
+                      <exp-multiselect id="units" name="units" ng-model-options="{allowInvalid: true}" ng-model="$ctrl.units" select-all="Select all units" filter="Filter"
+                        exp-required-multi-select>
+                      </exp-multiselect>
+                    </exp-validation-body>
+                    <exp-validation-message exp-for="expRequiredMultiSelect">
+                      Please select at least one unit.
+                    </exp-validation-message>
+                  </exp-validation>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-title>Select number of units per graph:</exp-field-title>
+                <exp-field-body>
+                  <exp-number-units name="number" exp-model="$ctrl.selectedNumber" exp-list="$ctrl.numbers" exp-text="label"></exp-number-units>
+                </exp-field-body>
+              </exp-field>
+              
+              <exp-field>
+                <exp-field-title>Select categories from the list below:</exp-field-title>
+                <exp-field-body>
+                  <exp-validation exp-for="form.category" exp-when="form.$submitted" ng-show="!$ctrl.isEmpty($ctrl.category)">
+                    <exp-validation-body>
+                      <exp-multiselect id="category" name="category" ng-model-options="{allowInvalid: true}" ng-model="$ctrl.category" select-all="Select all categories"
+                        exp-required-multi-select>
+                      </exp-multiselect>
+                    </exp-validation-body>
+                    <exp-validation-message exp-for="expRequiredMultiSelect">
+                      Please select at least one category.
+                    </exp-validation-message>
+                  </exp-validation>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-title>Select a benchmark:</exp-field-title>
+                <exp-field-body>
+                  <exp-select name="benchmark" exp-model="$ctrl.selectedBenchmark" exp-list="$ctrl.benchmarks" exp-text="label" exp-required></exp-select>
+                </exp-field-body>
+              </exp-field>
+
+              <exp-field>
+                <exp-field-body>
+                  <exp-button exp-type="submit" exp-style="exportmodalprimary">Export</exp-button>
+                  <!-- <exp-button exp-style="link" exp-click="$ctrl.cancel()">Cancel</exp-button> -->
+                   <exp-button exp-style="btn btn-link" exp-click="$ctrl.cancel()">Cancel</exp-button>
+                </exp-field-body>
+              </exp-field>
+
+
+            </fieldset>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div footer-feature></div>

@@ -1,0 +1,9 @@
+<div ng-if="row.entity.scoreChange == 0" class="ui-grid-cell-contents">{{row.entity.scoreChange | number:2 | metricValue:grid.appScope.getMetric()}}</div>
+<div ng-if="row.entity.scoreChange > 0" class="ui-grid-cell-contents right" style="width:60%">
+  <div class="arrow-up left"></div>
+  <div class="change-up right">{{row.entity.scoreChange | number:2 | metricValue:grid.appScope.getMetric()}}</div>
+</div>
+<div ng-if="row.entity.scoreChange < 0" class="ui-grid-cell-contents right" style="width:60%">
+  <div class="arrow-down left"></div>
+  <div class="change-down right">{{row.entity.scoreChange | number:2 | metricValue:grid.appScope.getMetric()}}</div>
+</div>

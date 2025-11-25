@@ -1,0 +1,119 @@
+
+
+<div ng-if="$ctrl.modalData.dashboard == 'px'">
+<div style='height: 300px'>
+        <div style="text-align: right; position:absolute; top: 0; right:3px;">
+            <button class="btn btn-secondary btn-sm" type="button" ng-click="$ctrl.handleClose()">X</button>
+        </div>
+        <div ng-class="{'chevron-row' : true }" style="margin-left:3px; margin-right: 3px;padding-bottom:1px;">Unit/Site Performance Summary</div>
+        <div ng-class="{'chevron-row' : true}">{{ $ctrl.benchmarkHeaderLabel }}</div>
+        <div ng-class="{'chevron-row' : true}">{{ $ctrl.modalData.magnetCategory.name }} - {{ $ctrl.surveyItemName }}</div>
+        <table class="tableSection" style="border-collapse: collapse; border: 1px;">
+            <thead>
+                <tr>
+                    <th style="width: 15%;">Service</th>
+                    <th style="width: 51%;">Unit / Site</th>
+                    <th style="border-right:none;"> {{$ctrl.modalData.surveyItem.id===0 ? 'Question' : 'Quarterly'}} Outperformance</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr  ng-repeat="unit in $ctrl.units" ng-class="{'outperform': unit.isOutperforming, 'underperform' : !unit.isOutperforming,
+                    'even':$index%2===0, 'first-row': $index===0}">
+                    <td style="width: 15%;">{{unit.serviceAbbreviation}}</td>
+                    <td style="width: 51%;">{{unit.displayName}}</td>
+                    <td>{{unit.outperformance}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div> 
+  </div>
+
+
+
+
+  <div ng-if="$ctrl.modalData.dashboard == 'nsci'">
+  <div style="height: 305px">
+      <div style="text-align: right; position:absolute; top: 0; right:3px;">
+          <button class="btn btn-secondary btn-sm" type="button" ng-click="$ctrl.handleClose()">X</button>
+      </div>
+      <div ng-class="{'chevron-row' : true }" style="margin-left:3px; margin-right: 3px;padding-bottom:1px;">Unit Performance Summary</div>
+      <div ng-class="{'chevron-row' : true}">Benchmark - {{$ctrl.modalData.nsciBenchmark.name}}</div>
+      <div ng-class="{'chevron-row' : true}">{{ $ctrl.modalData.magnetCategory.name }} - {{ $ctrl.modalData.metric.name}}</div>
+      <table class="tableSection" style="border-collapse: collapse; border: 1px;">
+          <thead>
+              <tr>
+                  <th style="width: 75%;">Unit</th>
+                  <th style="border-right:none;"> {{$ctrl.modalData.surveyItem.id===0 ? 'Question' : 'Quarterly'}} Outperformance</th>
+              </tr>
+          </thead>
+           <tbody>
+              <tr ng-repeat="unit in $ctrl.units" 
+               ng-class="{
+                'outperform': unit.quartersAboveThreshold >= unit.minQuartersToThreshold,
+                'underperform' : unit.quartersAboveThreshold < unit.minQuartersToThreshold,
+                'even':$index%2===0, 'first-row': $index===0}">
+                  <td style="width: auto; word-wrap: break-word;">{{unit.unitName}}</td>
+                  <td style="width: 25%">{{unit.quartersAboveThreshold}}/{{unit.minQuarters}}</td> 
+              </tr>
+          </tbody> 
+      </table>
+  </div>
+</div>
+
+
+<div ng-if="$ctrl.modalData.dashboard == 'ndnqi'">
+  <div style="height: 305px">
+      <div style="text-align: right; position:absolute; top: 0; right:3px;">
+          <button class="btn btn-secondary btn-sm" type="button" ng-click="$ctrl.handleClose()">X</button>
+      </div>
+      <div ng-class="{'chevron-row' : true }" style="margin-left:3px; margin-right: 3px;padding-bottom:1px;">Unit Performance Summary</div>
+      <div ng-class="{'chevron-row' : true}">Benchmark - {{$ctrl.modalData.nsatBenchmark.name}}</div>
+      <div ng-class="{'chevron-row' : true}">{{ $ctrl.modalData.nsatCategory }} - {{ $ctrl.modalData.metric.name}}</div>
+      <table class="tableSection" style="border-collapse: collapse; border: 1px;">
+          <thead>
+              <tr>
+                  <th style="width: 75%;">Unit</th>
+                  <th style="border-right:none; padding-left: 10px;">{{$ctrl.surveyYear}} Survey Outperformance</th>
+              </tr>
+          </thead>
+           <tbody>
+               <tr ng-repeat="unit in $ctrl.units"
+                  ng-class="{'outperform': unit.isOutperforme,
+                             'underperform': !unit.isOutperforme,
+                              'first-row': $index===0}"> 
+                  <td style="width: auto; word-wrap: break-word;">{{unit.unitName}}</td>
+                  <td style="width: 25%">{{unit.surveyOutperformance}}</td> 
+              </tr> 
+          </tbody> 
+      </table>
+  </div>
+</div>
+
+<div ng-if="$ctrl.modalData.dashboard == 'nsatEng'">
+  <div style="height: 310px">
+    <div style="text-align: right; position:absolute; top: 0; right:3px;">
+        <button class="btn btn-secondary btn-sm" type="button" ng-click="$ctrl.handleClose()">X</button>
+    </div>
+    <div ng-class="{'chevron-row' : true }" style="margin-left:3px; margin-right: 3px;padding-bottom:1px;">Unit Performance Summary</div>
+    <div ng-class="{'chevron-row' : true}"> Benchmark - {{$ctrl.modalData.Norm.name}} </div>
+    <div ng-class="{'chevron-row' : true}"> {{$ctrl.modalData.magnetCategory.name}} </div>
+    <table class="tableSection" style="border-collapse: collapse; border: 1px;">
+        <thead>
+            <tr>
+                <th style="width: 75%">Unit</th>
+                <th style="border-right:none; padding-left: 10px;">{{$ctrl.surveyYear}} Survey Outperformance</th>
+            </tr>
+        </thead>
+         <tbody>
+             <tr ng-repeat="unit in $ctrl.units"
+                ng-class="{'outperform': unit.isOutperforme,
+                           'underperform': !unit.isOutperforme,
+                            'first-row': $index===0}"> 
+                <td style="width: auto; word-wrap: break-word;">{{unit.unitName}}
+                  </td>
+                <td style="width: 25%">{{unit.surveyOutperformance}}</td> 
+            </tr> 
+        </tbody> 
+    </table>
+  </div>
+</div>

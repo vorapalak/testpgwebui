@@ -1,0 +1,432 @@
+{
+    "status": {
+        "internalStatusCode": 200,
+        "message": "Success"
+    },
+    "response": [
+        {
+            "order": 1,
+            "surveyItems": [
+                {
+                    "surveyItemOrder": 168,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "F163    ",
+                    "id": 17160,
+                    "name": "Staff effort: include you in trtmnt"
+                },
+                {
+                    "surveyItemOrder": 56,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "F51     ",
+                    "id": 16531,
+                    "name": "Staff sensitivity to your needs    "
+                }
+            ],
+            "id": 22,
+            "name": "Patient Engagement/patient-centered care"
+        },
+        {
+            "order": 2,
+            "surveyItems": [
+                {
+                    "surveyItemOrder": 2,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "F59     ",
+                    "id": 16570,
+                    "name": "Degree staff worked together       "
+                }
+            ],
+            "id": 17,
+            "name": "Care Coordination"
+        },
+        {
+            "order": 3,
+            "surveyItems": [
+                {
+                    "surveyItemOrder": 2,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "SF2     ",
+                    "id": 17148,
+                    "name": "Extent staff washed their hands    "
+                },
+                {
+                    "surveyItemOrder": 1,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "SF1     ",
+                    "id": 17147,
+                    "name": "Extent to which staff wore ID badge"
+                },
+                {
+                    "surveyItemOrder": 1631,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_21  ",
+                    "id": 106865,
+                    "name": "Info on response to infection      "
+                },
+                {
+                    "surveyItemOrder": 1629,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_19  ",
+                    "id": 106863,
+                    "name": "Information re subsequent bleeding "
+                },
+                {
+                    "surveyItemOrder": 1627,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_17  ",
+                    "id": 106861,
+                    "name": "Information re subsequent nausea   "
+                },
+                {
+                    "surveyItemOrder": 159,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C156    ",
+                    "id": 17236,
+                    "name": "Nurses check ID before giving meds "
+                },
+                {
+                    "surveyItemOrder": 102,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "F97     ",
+                    "id": 16696,
+                    "name": "Precautions taken for your safety  "
+                },
+                {
+                    "surveyItemOrder": 142,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C139    ",
+                    "id": 17092,
+                    "name": "Staff ID patient/proc before surg  "
+                }
+            ],
+            "id": 24,
+            "name": "Safety"
+        },
+        {
+            "order": 4,
+            "surveyItems": [
+                {
+                    "surveyItemOrder": 5,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "F115    ",
+                    "id": 16783,
+                    "name": "Response to concerns/complaints    "
+                }
+            ],
+            "id": 25,
+            "name": "Service Recovery"
+        },
+        {
+            "order": 5,
+            "surveyItems": [
+                {
+                    "surveyItemOrder": 17,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C14     ",
+                    "id": 16378,
+                    "name": "Courtesy of pre-admit nurse        "
+                },
+                {
+                    "surveyItemOrder": 39,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C36     ",
+                    "id": 16529,
+                    "name": "Courtesy of recovery room nurses   "
+                },
+                {
+                    "surveyItemOrder": 36,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C33     ",
+                    "id": 16513,
+                    "name": "Courtesy of the nurses             "
+                },
+                {
+                    "surveyItemOrder": 1,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "C1      ",
+                    "id": 16365,
+                    "name": "Friendliness of nurses             "
+                },
+                {
+                    "surveyItemOrder": 42,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C39     ",
+                    "id": 16547,
+                    "name": "Friendliness of nurses in recovery "
+                },
+                {
+                    "surveyItemOrder": 16,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C13     ",
+                    "id": 16377,
+                    "name": "Friendliness of surgery nurses     "
+                },
+                {
+                    "surveyItemOrder": 5,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "C4      ",
+                    "id": 16368,
+                    "name": "Nurses courtesy toward family      "
+                },
+                {
+                    "surveyItemOrder": 3,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "F2      ",
+                    "id": 16436,
+                    "name": "Our concern for privacy            "
+                },
+                {
+                    "surveyItemOrder": 1617,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_7   ",
+                    "id": 106851,
+                    "name": "Staff treat w/ courtesy, respect   "
+                }
+            ],
+            "id": 19,
+            "name": "Courtesy and respect"
+        },
+        {
+            "order": 6,
+            "surveyItems": [
+                {
+                    "surveyItemOrder": 2,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "F35     ",
+                    "id": 16489,
+                    "name": "Information about delays           "
+                },
+                {
+                    "surveyItemOrder": 2026,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "C186    ",
+                    "id": 111517,
+                    "name": "Nurse response to questions        "
+                },
+                {
+                    "surveyItemOrder": 98,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C95     ",
+                    "id": 16724,
+                    "name": "Nurses sensitivity/respond to pain "
+                },
+                {
+                    "surveyItemOrder": 3,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "H3      ",
+                    "id": 16815,
+                    "name": "Promptness in responding to needs  "
+                },
+                {
+                    "surveyItemOrder": 123,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "F118    ",
+                    "id": 16817,
+                    "name": "Promptness in responding to needs  "
+                }
+            ],
+            "id": 23,
+            "name": "Responsiveness"
+        },
+        {
+            "order": 7,
+            "surveyItems": [
+                {
+                    "surveyItemOrder": 1622,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_12  ",
+                    "id": 106856,
+                    "name": "Anes side effect easy to understand"
+                },
+                {
+                    "surveyItemOrder": 1621,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_11  ",
+                    "id": 106855,
+                    "name": "Anesthesia info easy to understand "
+                },
+                {
+                    "surveyItemOrder": 2025,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "C185    ",
+                    "id": 111516,
+                    "name": "Info N gave to prepare for proc    "
+                },
+                {
+                    "surveyItemOrder": 1631,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_21  ",
+                    "id": 106865,
+                    "name": "Info on response to infection      "
+                },
+                {
+                    "surveyItemOrder": 1629,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_19  ",
+                    "id": 106863,
+                    "name": "Information re subsequent bleeding "
+                },
+                {
+                    "surveyItemOrder": 1627,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_17  ",
+                    "id": 106861,
+                    "name": "Information re subsequent nausea   "
+                },
+                {
+                    "surveyItemOrder": 1612,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_2   ",
+                    "id": 106846,
+                    "name": "Instructions good re preparation   "
+                },
+                {
+                    "surveyItemOrder": 7,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "C6      ",
+                    "id": 16370,
+                    "name": "Instructions re home care          "
+                },
+                {
+                    "surveyItemOrder": 9,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C5      ",
+                    "id": 16369,
+                    "name": "Instructions re preparation        "
+                },
+                {
+                    "surveyItemOrder": 1624,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_14  ",
+                    "id": 106858,
+                    "name": "Instructions regarding recovery    "
+                },
+                {
+                    "surveyItemOrder": 1619,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_9   ",
+                    "id": 106853,
+                    "name": "Procedure info easy to understand  "
+                },
+                {
+                    "surveyItemOrder": 1611,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_1   ",
+                    "id": 106845,
+                    "name": "Provided needed info re procedure  "
+                },
+                {
+                    "surveyItemOrder": 1623,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_13  ",
+                    "id": 106857,
+                    "name": "Written discharge instructions     "
+                }
+            ],
+            "id": 21,
+            "name": "Patient Education"
+        },
+        {
+            "order": 8,
+            "surveyItems": [
+                {
+                    "surveyItemOrder": 4,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "F27     ",
+                    "id": 16461,
+                    "name": "Degree pain was controlled         "
+                },
+                {
+                    "surveyItemOrder": 120,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "C117    ",
+                    "id": 16801,
+                    "name": "Info about pain control options    "
+                },
+                {
+                    "surveyItemOrder": 1625,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_15  ",
+                    "id": 106859,
+                    "name": "Information re subsequent pain     "
+                },
+                {
+                    "surveyItemOrder": 1618,
+                    "surveyItemTypeId": 7,
+                    "serviceId": 3,
+                    "variableName": "OSC_8   ",
+                    "id": 106852,
+                    "name": "Staff ensure you were comfortable  "
+                }
+            ],
+            "id": 20,
+            "name": "Pain"
+        },
+        {
+            "order": 9,
+            "surveyItems": [
+                {
+                    "surveyItemOrder": 2026,
+                    "surveyItemTypeId": 3,
+                    "serviceId": 3,
+                    "variableName": "C186    ",
+                    "id": 111517,
+                    "name": "Nurse response to questions        "
+                },
+                {
+                    "surveyItemOrder": 56,
+                    "surveyItemTypeId": 4,
+                    "serviceId": 3,
+                    "variableName": "F51     ",
+                    "id": 16531,
+                    "name": "Staff sensitivity to your needs    "
+                }
+            ],
+            "id": 18,
+            "name": "Careful Listening"
+        }
+    ],
+    "links": null
+}

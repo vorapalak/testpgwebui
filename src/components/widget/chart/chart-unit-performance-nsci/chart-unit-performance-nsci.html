@@ -1,0 +1,13 @@
+<!-- Loading Spinner during resolving promise from api -->
+<div class="unit-perf-chart-spinner" ng-show="vm.chartLoading">
+  <div class="spinner"></div>
+</div>
+
+<!-- Unit Performance Chart for NSCI -->
+<div ng-show="vm.unitPerformanceResultAvailable">
+  <highchart id="chart" config="chartConfig" style=" margin: 0 auto; margin-top:5px; height:100%;">
+  </highchart>
+</div>
+<div ng-if="!vm.unitPerformanceResultAvailable" style="text-align: center">
+  <h2 class="no-data-message"><strong>{{vm.noDataMessage}}</strong></h2>
+</div>

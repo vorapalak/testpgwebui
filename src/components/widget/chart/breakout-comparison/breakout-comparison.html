@@ -1,0 +1,42 @@
+<div class="row-fluid">
+  <div id="widget-container-wrapper" class="widget-container-wrapper">
+    <widget-scent result-data="vm.resultData" widget-detail="vm.widgetDetail" benchmark-period="vm.benchmarkPeriod" class="col-md-4"></widget-scent>
+    <div id="chart-meta-wrapper" class="col-md-12 chart-meta-wrapper widget-scent-sibling">
+      <div class="row">
+        <div class="col-md-12">
+          <div id="chart-meta" class="chart-meta">
+            <div id="widget-metadata-wrapper" class="widget-metadata-wrapper row">
+              <div id="widget-metadata" class="container-fluid widget-metadata">
+                <div class="row">
+                  <div class=" col-md-3">
+                    <div class="widget-label">Service</div>
+                    <div>{{vm.serviceName | titleCase}}</div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="widget-label">Received Date</div>
+                    <div class="widget-data">{{vm.timeFrameLabel}}</div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="widget-label">Site(s)</div>
+                    <div ng-attr-title="{{vm.siteLabel}}">{{vm.siteLabel | characters:45:false}}</div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="widget-label">{{vm.surveyItemType}}</div>
+                    <div>{{vm.surveyItemName}}</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div ng-if="vm.errorMessage" style="margin-top: 15px;margin-left: 10px;">
+                <hr />
+                <span class="no-data-message"><strong>{{vm.errorMessage}}</strong></span>
+              </div>
+              <highchart id="chart" ng-show="!vm.errorMessage" config="breakoutComparisonConfig" style=" margin: 0 auto; margin-top:5px;height:100%;"></highchart>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

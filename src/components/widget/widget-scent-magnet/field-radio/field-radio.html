@@ -1,0 +1,54 @@
+<div class="col-xs-12 label-box">
+    <div class="widget-scent-magnet-label">{{vm.label}}:</div>
+
+    <div>
+        <input id="magnet"
+               type="radio"
+               name="timeframeSelection"
+               value="magnet"
+               ng-model="magnetCustom"
+               ng-change="showMagnetCustom('N')">
+       <label>Magnet Standard</label>
+    </div>
+    <div>
+        <input id="custom"
+               type="radio"
+               name="timeframeSelection"
+               value="custom"
+               ng-model="magnetCustom"
+               ng-change="showMagnetCustom('Y')">
+       <label>Custom (> 50% outperforming)</label>
+    </div>
+    <div ng-show="isVisible">
+        
+      <exp-field>
+        <label>Select starting and ending quarters:</label>
+        <exp-field-body>
+              <exp-field-group>
+                <label>Starting quarter and year</label>
+                <exp-timeframe 
+                  ng-class="{'tf-invalid':IsClassApply}"
+                  ng-model="vm.selectedTimeframeStart"
+                  timeframe="::vm.timeframe"></exp-timeframe>
+              </exp-field-group>
+              <exp-field-group>
+                <label>Ending quarter and year</label>
+                <exp-timeframe name="timeframeEnd"
+                  ng-class="{'tf-invalid':IsClassApply}"
+                  ng-model="vm.selectedTimeframeEnd"
+                  ng-model-options="::{allowInvalid: true}"
+                  timeframe="::vm.timeframe"
+                  exp-timeframe-after="{{vm.selectedTimeframeStart}}"></exp-timeframe>
+              </exp-field-group>
+        </exp-field-body>
+      </exp-field>
+      <div ng-show="notValid_">
+        <label class="invalidMessage">
+            {{vm.errorMessage}}
+      </label>
+      </div>
+      
+      </div>
+    </div>
+    
+</div>

@@ -1,0 +1,6 @@
+<div class="ui-grid-cell-contents" ng-if="!row.entity.nValue">
+	<span>N/A</span>
+</div>
+<div class="ui-grid-cell-contents" ng-if="row.entity.previousValue">
+	<span>{{row.entity.previousValue | metricValue:grid.appScope.getMetric()}}</span>
+</div>

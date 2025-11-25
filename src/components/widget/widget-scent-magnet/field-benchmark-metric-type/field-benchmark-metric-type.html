@@ -1,0 +1,30 @@
+<div class="col-md-12">
+    <div class="widget-scent-magnet-label">
+        Compare by:
+    </div>
+    <form id="metricForm">
+    <label class="radio-inline"> 
+        <input 
+            id="Mean"
+            type="radio"
+            name="Metric"
+            ng-value="fieldVm.metrics[0]"
+            ng-model="fieldVm.metricSelected"
+            ng-change="fieldVm.setMetricType(fieldVm.npsWidgetTypeId)"> 
+            Mean
+    </label>
+    <label class="radio-inline">
+        <input 
+            id="Median"
+            type="radio"
+            name="Metric" 
+            ng-value="fieldVm.metrics[1]" 
+            ng-model="fieldVm.metricSelected"
+            ng-change="fieldVm.setMetricType(fieldVm.npsWidgetTypeId)"> 
+            Median
+    </label>
+    </form>
+</div>
+
+
+

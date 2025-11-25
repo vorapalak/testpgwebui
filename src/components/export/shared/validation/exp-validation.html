@@ -1,0 +1,4 @@
+<div ng-class="{'has-error': $ctrl.displayError()}">
+  <div ng-transclude="body"></div>
+  <div ng-transclude="messages" ng-if="$ctrl.displayError()"></div>
+</div>

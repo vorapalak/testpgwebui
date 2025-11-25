@@ -1,0 +1,10 @@
+<div class="unit-perf-chart-spinner" ng-show="vm.chartLoading">
+  <div class="spinner"></div>
+</div>
+<div ng-show="vm.unitPerformanceResultAvailable">
+  <highchart id="chart" config="chartConfig" class="chart-unit-performance-px-container">
+  </highchart>
+</div>
+<div ng-show="!vm.unitPerformanceResultAvailable" style="text-align: center">
+  <h2 class="no-data-message"><strong>{{vm.errorMessage}}</strong></h2>
+</div>

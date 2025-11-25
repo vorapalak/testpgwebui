@@ -1,0 +1,74 @@
+.screen{
+  padding: 20px;
+}
+
+#screen-type{
+
+  .row-10{
+    margin-right:  -10px;
+    margin-left:   -10px;
+    height: 400px;
+  }
+
+  // UX Pattern
+  h4.widget-type-title{
+    margin: 10px 0 15px 0;
+    font-size: 22px;
+    font-weight: 300;
+  }
+
+  // UX Pattern
+  p.widget-type-description{
+    font-size: 14px;
+  }
+
+  .box-container{
+    padding-right:  10px;
+    padding-left:   10px;
+  }
+
+  .box{
+    position: relative;
+    height: 103px;
+    margin-bottom: 20px;
+    padding: 20px 20px;
+    color: #fff;
+    background-color: $darkBlueColor;
+    border-radius: $border-radius-base;
+    &:hover{
+      background-color: $freshBlueColor;
+    }
+
+    .content{
+      width: 92%;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      -webkit-transform: translateY(-50%);
+
+      .icon-box{
+        height: 40px;
+        width: 41px;
+
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        -webkit-transform: translateY(-50%);
+      }
+
+      .text-content{
+        display: table;
+        margin-left: 60px;
+      }
+    }
+
+    h4{
+      margin: 0px;
+    }
+
+    p{
+      margin: 6px 0 0 0;
+    }
+
+  }
+}

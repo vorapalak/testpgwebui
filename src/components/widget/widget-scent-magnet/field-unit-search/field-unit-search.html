@@ -1,0 +1,30 @@
+<div class="col-xs-12 label-box">
+  <div class="widget-scent-magnet-clear-all">Units: (Select up to 4 units)
+      <a class="btn-link-clear clear-all" ng-click="fieldVm.deSelectAllCta(fieldVm.units)">Clear all</a>
+  </div>
+  <div class="inner-addon right-addon">
+      <i class="glyphicon glyphicon-search"></i>
+      <input class="form-control" ng-model="fieldVm.unitSearch">
+  </div>
+  <div class="widget-data" style="font-size: 13px;">
+	    <div  class="tree-list-control control-box-scroll-chkbox-magnet" 
+	          ivh-treeview="fieldVm.units"
+	          ivh-treeview-label-attribute="'name'"
+	          ivh-treeview-on-cb-change="fieldVm.checkChanged()"
+	          ivh-treeview-filter="fieldVm.searchUnit">
+	            <script type="text/ng-template">
+			        <div title="{{trvw.label(node)}}" class="list">
+			          <div class="info control-option-magnet">
+			            <span ivh-treeview-toggle>
+			              <span ivh-treeview-twistie></span>
+			            </span>
+			            <span ng-if="trvw.useCheckboxes()" ivh-treeview-checkbox></span>
+			            <span class="ivh-treeview-node-label" ivh-treeview-toggle>
+			              {{trvw.label(node)}}
+			            </span>
+			          </div>			          
+			        </div>
+			    </script>
+	    </div>
+  </div>
+</div>

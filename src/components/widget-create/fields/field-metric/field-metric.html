@@ -1,0 +1,6 @@
+<div class="wizard-label">Metrics</div>
+<select class="form-control control-box-scroll ng-pristine ng-untouched ng-valid"
+        ng-model="fieldVm.metric"
+        ng-change="fieldVm.saveMetric()"
+        ng-options="metric.label for metric in fieldVm.metrics">
+</select>

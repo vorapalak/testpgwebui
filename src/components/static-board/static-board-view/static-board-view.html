@@ -1,0 +1,33 @@
+<div header-feature></div>
+
+<div class="container-fluid">
+  <div class="row board-body-container">
+    <div left-bar-feature></div>
+    <div id="board-area" class="col-md-10">
+      <div id="board-header" class="row">
+        <div id="board-name" class="col-md-6 col-lg-7">
+          <h1 class="board-title">
+            <span>{{staticBoardVm.currentStaticBoard.label}}</span>            
+          </h1>
+        </div>       
+      </div>
+
+      <div id="static-board-body" class="row">
+        <div ng-repeat="widgetItem in staticBoardVm.currentStaticBoard.widgets">
+            <div static-widget
+                  widget-configuration="widgetItem.configuration"
+                  widget-detail="widgetItem.widgetDetail"
+                  widget-layout="widgetItem.layout"
+                  nps-dashboard-type-id="{{staticBoardVm.currentStaticBoard.dashboardTypeId}}"
+                  nps-dashboard-id="{{widgetItem.layout.npsDashboardId}}"
+                  nps-widget-type-id="{{widgetItem.configuration.npsWidgetTypeId}}"
+                  nps-widget-id="{{widgetItem.configuration.npsWidgetId}}">
+            </div>
+        </div>        
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<pgo-footer></pgo-footer>

@@ -1,0 +1,20 @@
+  <div class="pull-left">
+ <span ng-if="staticWidgetHeaderVm.npsWidgetTypeId == 6
+            || staticWidgetHeaderVm.npsWidgetTypeId == 7
+            || staticWidgetHeaderVm.npsWidgetTypeId == 12
+            || staticWidgetHeaderVm.npsWidgetTypeId == 13" 
+        class="title"> {{ staticWidgetHeaderVm.computeWidgetName(staticWidgetHeaderVm.widgetName, staticWidgetHeaderVm.widgetBenchmark, staticWidgetHeaderVm.widgetDate, staticWidgetHeaderVm.widgetRole) }} 
+  </span>  
+  <span ng-if="staticWidgetHeaderVm.npsWidgetTypeId == 8
+            || staticWidgetHeaderVm.npsWidgetTypeId == 9
+            || staticWidgetHeaderVm.npsWidgetTypeId == 10
+            || staticWidgetHeaderVm.npsWidgetTypeId == 11" 
+        class="title">
+        <span>
+          {{ staticWidgetHeaderVm.computeWidgetDomainName(staticWidgetHeaderVm.widgetName) }}
+        </span>
+        <span class="supportingHead">              
+           {{ staticWidgetHeaderVm.computeWidgetPeerGroup(staticWidgetHeaderVm.widgetPeergroup) }}
+        </span>  
+  </span>
+</div>

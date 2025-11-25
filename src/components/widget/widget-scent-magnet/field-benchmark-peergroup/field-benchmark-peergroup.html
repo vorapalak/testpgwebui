@@ -1,0 +1,11 @@
+<div class="col-xs-12 label-box">
+  <div class="widget-scent-magnet-label">Benchmark:</div>
+  <div class="widget-data">
+    <select id="selectBenchmarks" class="form-control control-box-scroll-magnet ng-pristine ng-untouched ng-valid"
+            style="padding: 1px;font-size: 13px;" 
+            ng-model="fieldVm.benchmarkSelected" 
+            ng-change="fieldVm.setBenchmark()" 
+            ng-options="benchmark.name for benchmark in fieldVm.benchmarkPeergroup">
+    </select>
+  </div>
+</div>

@@ -1,0 +1,54 @@
+<div class="wizard-footer container-fluid">
+  <div class="row">
+    <div class="col-md-12 buttons-container">
+      <div class="clearfix">
+        <div class="pull-left">
+          <button ng-if="wFooterVm.previous"
+              ng-click="wFooterVm.previousCta()"
+              class="
+                btn
+                btn-success
+                btn-icon-sm">
+            <i class="material-icons md-14">keyboard_arrow_left</i>
+              Previous
+          </button>
+        </div>
+
+        <div class="pull-right">
+          <button ng-if="wFooterVm.cancelConfirm"
+              ng-click="wFooterVm.cancelConfirmCta()"
+              class="btn btn-link text-right">Cancel</button>
+
+          <button ng-if="wFooterVm.cancel"
+              ng-click="wFooterVm.cancelCta()"
+              class="btn btn-link text-right">Cancel</button>
+
+          <button ng-if="wFooterVm.next"
+              ng-disabled="!wFooterVm.nextShow"
+              ng-click="wFooterVm.nextCta()"
+              class="
+                btn
+                btn-success 
+                btn-icon-sm
+                text-right">
+              Next
+              <i class="material-icons md-14">keyboard_arrow_right</i>
+            </button>
+
+          <button ng-if="wFooterVm.create"
+              ng-disabled="!wFooterVm.createShow"
+              ng-click="wFooterVm.createCta()"
+              class="btn btn-primary text-right widget-create-button">Create</button>
+
+          <button ng-if="wFooterVm.update"
+              ng-disabled="!wFooterVm.createShow"
+              ng-click="wFooterVm.updateCta()"
+              class="btn btn-primary text-right">Save</button>
+
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+<br>

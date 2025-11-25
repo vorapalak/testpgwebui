@@ -1,0 +1,24 @@
+<div class="row">
+
+  <div class="col-md-6 magnet-soi-padding"> 
+    <div ng-show="vm.showRolesDropdown()" class="col-xs-12 label-box">
+      <div class="widget-scent-magnet-label"> Roles: </div>
+      <div nurse-roles nps-widget-type-id="{{vm.npsWidgetTypeId}}"  nps-widget-id="{{vm.npsWidgetId}}" widget-detail="vm.widgetDetail"></div>
+    </div>
+
+    <div field-benchmark-peergroup nps-widget-type-id="{{vm.npsWidgetTypeId}}" nps-widget-id="{{vm.npsWidgetId}}" widget-detail="vm.widgetDetail"></div>
+    <div field-ancc-category nps-widget-type-id="{{vm.npsWidgetTypeId}}" nps-widget-id="{{vm.npsWidgetId}}" widget-detail="vm.widgetDetail"></div>
+  </div>
+
+  <div class="col-md-6 magnet-soi-padding">
+    <div field-unit-search nps-widget-type-id="{{vm.npsWidgetTypeId}}" nps-widget-id="{{vm.npsWidgetId}}" widget-detail="vm.widgetDetail"></div>
+  </div>
+</div>
+
+<div class="row magnet-soi-form" style="width: 50% !important;">
+	<div ng-if="vm.showNsatEngagementUnitPerfMagnetFooter" 
+       magnet-widget-scent-footer 
+	     nps-widget-id="{{vm.npsWidgetId}}" 
+	     nps-widget-type-id="{{vm.npsWidgetTypeId}}">
+	</div>
+</div>

@@ -1,0 +1,366 @@
+// // http://help.nitrous.io/setting-up-gulp-with-livereload-and-sass/
+
+// Vendor
+@import "./parts/variables";
+@import "./parts/bootstrap";
+@import "./parts/mixins";
+
+@import "./parts/font-icon";
+@import "./parts/placeholder";
+@import "./parts/button";
+
+@import "./parts/header";
+@import "./parts/footer";
+@import "./parts/left-bar";
+
+@import "./parts/board";
+@import "./parts/login-page";
+@import "./parts/logout-page";
+@import "./parts/widget";
+@import "./parts/widget-create";
+@import "./parts/global-messages";
+@import "./parts/screen";
+@import "./parts/date-picker";
+@import "./parts/account-select";
+@import "./parts/static-widget";
+
+@import "../../components/multi-service-window/multi-service-window.component";
+@import "../../components/export/shared/button/exp-button";
+@import "../../components/export/shared/multi-select/exp-multiselect";
+@import "../../components/export/shared/timeframe-after-validator/exp-timeframe-after-validator";
+@import "../../components/export/shared/timeframe-quarters-validator/exp-timeframe-quarters-validator";
+@import "../../components/export/shared/radio-group/exp-radio-group.component";
+@import "../../components/export/shared/radio-group-date/exp-radio-group-date.component";
+@import "../../components/export/shared/field-message/exp-field-message.component";
+@import "../../components/widget/chart/radial/radial-units/radial-units-component";
+@import "../../components/multi-service-window/multi-service-window.component";
+@import "../../components/widget/widget-scent-magnet/field-radio/field-radio.component";
+@import "../../components/widget/widget-scent-magnet/px-unit-admin/px-unit-admin.component";
+
+@import "./parts/px-export-form";
+@import "../../../src/components/license-agreement/license-agreement";
+@import "../../../src/components/license-agreement-error-page/license-agreement-error-page";
+
+
+*{
+  box-sizing: border-box;
+}
+
+a, button, .clickable{
+  cursor: pointer;
+}
+
+body{
+  -ms-overflow-style: scrollbar;
+  height: 100%;
+  font-weight: 400;
+}
+
+.caret-right {
+  border-bottom: 4px solid transparent;
+  border-top: 4px solid transparent;
+  border-left: 4px solid;
+  display: inline-block;
+  width: 0;
+  height: 0;
+  vertical-align: top;
+  position:relative;
+  top: 8px;
+}
+
+// Changed font-size because the placeholder was not working right with Roboto Font
+.input-group-addon {
+  font-size: 13px;
+}
+
+.btn-100{
+  width: 100%;
+}
+
+.hoverable{
+  position: relative;
+  float: left;
+  .on-hover{
+    display: none;
+    position: absolute;
+    top: 7px;
+    right: -28px;
+    float: right;
+    color: $gray999Color;
+  }
+  &:hover .on-hover{
+    display: block;
+  }
+}
+
+.background-gray-blue{
+  background-color: $grayBlueColor;
+  padding: 10px;
+}
+
+.text-white{
+  color: #fff;
+}
+
+.box-bottom-30{
+  padding: 0px 0px 30px 0px;
+}
+
+.control-option{
+  padding: 6px 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+.control-box-scroll{
+  border: 1px solid #ccc;
+  overflow-y: scroll;
+  max-height: 176px;
+  background-color: #fff;
+}
+
+.control-box-scroll-popover{
+position: relative;
+  border: 0px solid #ccc;
+  overflow-y: scroll;
+  -ms-overflow-style:scroll;
+  max-height: 60px;
+  background-color: #fff;
+  display: block;
+  margin-bottom:3px;
+
+}
+
+.popoverItem{
+  display: block;
+  margin-right:15px;
+
+}
+
+.help-block-widget-editmode {
+    position: absolute;
+    z-index: 9999;
+    padding: 4px;
+    top: 38px;
+    margin-left: 10px;
+    width: 292px;
+    background-color: #fff; }
+
+.alert-danger-widget-editmode-duplicate {
+    position: absolute;
+    z-index: 9999;
+    padding: 4px;
+    top: 38px;
+    margin-left: 12px;
+    width: 500px;
+    background-color: #f2dede;
+    border-color: #ebccd1;
+    color: #a94442; }
+
+.alert-danger-widget-editmode-empty {
+    position: absolute;
+    z-index: 9999;
+    padding: 4px;
+    top: 38px;
+    margin-left: 10px;
+    width: 290px;
+    background-color: #f2dede;
+    border-color: #ebccd1;
+    color: #a94442; }
+
+
+.tree-list-control{
+  ul {
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    > li{
+      .children .info{
+        padding-left: 40px !important;
+      }
+    }
+  }
+}
+
+label{
+  font-weight: normal;
+}
+
+.form-control[disabled], .form-control[readonly], fieldset[disabled] .form-control{
+  background-color: #fff;
+  opacity: 0.65;
+}
+
+/* enable absolute positioning */
+.inner-addon {
+    position: relative;
+}
+
+/* style icon */
+.inner-addon .glyphicon {
+  position: absolute;
+  padding: 10px;
+  pointer-events: none;
+}
+
+/* align icon */
+.left-addon .glyphicon  { left:  0px;}
+.right-addon .glyphicon { right: 0px;}
+
+/* add padding  */
+.left-addon input  { padding-left:  30px; }
+.right-addon input { padding-right: 30px; }
+
+.control-box-scroll-magnet{
+  border: 1px solid #ccc;
+  overflow-y: scroll;
+  max-height: 176px;
+  background-color: #fff;
+  height: 20px;
+}
+
+.control-box-scroll-chkbox-magnet{
+  border: 1px solid #ccc;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  background-color: #fff;
+  max-height: 100px;
+}
+
+.control-option-magnet{
+  padding: 0px 0px 0px 3px;
+}
+
+a.disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+a.disabled:hover {
+  text-decoration: none;
+}
+
+.radio-not-inline  {
+  position: relative;
+  display: block;
+  margin-top: 0px;
+  margin-right: 0px;
+  margin-bottom: 2px;
+  padding-left: 12px;
+  font-weight: normal;
+  cursor: pointer; 
+}
+
+.radio-date-inline  {
+  position: relative;
+  display: inline;
+  
+  margin-right: 0px;
+  
+  padding-left: 12px;
+  font-weight: normal;
+  cursor: pointer; 
+}
+
+.radio-date-margin {
+  margin-top: -2px;
+  margin-right: 0px;
+  margin-bottom: 10px;
+  margin-left: -12px;
+}
+
+.exp-radio-not-inline {
+  position: relative;
+  display: block;
+  margin-top: 0px;
+  margin-bottom: 5px;
+  padding-left: 12px;
+  font-weight: normal;
+  cursor: pointer; 
+}
+
+.no-disabled-pointer {
+  cursor: default !important;
+}
+.spinnerbg {
+  margin: 45px;
+  height: 25px;
+  width: 25px;
+  animation: rotate1 0.8s infinite linear;
+  border: 3px solid #43A047;
+  border-right-color: transparent;
+  border-radius: 50%;  
+  
+ }
+@keyframes rotate1 {
+  0% {
+    transform: rotate(0deg); }
+  100% {
+    transform: rotate(360deg); } }
+    .spinnertext {
+      font-family:Arial, Helvetica, sans-serif;
+      color: #43A047;
+      margin-left:235px;
+      margin-top:-75px;  
+      font-size: x-large;  
+      font-weight: bold;      
+    }
+    .bgfooter-font {
+      font-family: Open Sans,sans-serif;
+      font-size:12px;
+      float: left;
+      margin: 10px;
+      height:40px;
+      line-height: 30px;
+      margin-left: 200px;
+      margin-bottom: 500px;
+    }
+    .bgfooter {
+      color:#3F3F3F;
+      height: 45px;
+      text-align: center;
+      background-color: #f5f2f1;
+      position: fixed;
+      width: 100%;
+    }
+    .break{
+      border-right: 1px solid #3F3F3F;
+      margin-left: 15px;
+      margin-right: 15px;
+    }
+    .breakhdline{
+      border-right: 1px solid #FFFFFF;
+      //padding-left: 7px; 
+      padding-top: 7px; 
+      margin-left: 1px;
+      float: left;  
+      padding: 8px;
+      line-height: 7px;
+      height: 28px;
+      margin-top: 15px;
+      margin-bottom: 15px;
+    }
+
+    
+.btn-exportmodalprimary {
+  color: #fff;
+  background-color: #43A047;
+}
+  .btn-exportmodalprimary:focus, .btn-primary.focus {
+    color: #fff;
+  }
+  .btn-exportmodalprimary:hover {
+    color: #fff;
+    opacity: 0.8; 
+  }
+  .btn-exportmodalprimaryNo {
+    color: #3B8E3F;
+    background-color: #FFFFFF;
+    border-color: #3b8e3f; 
+  }
+  .btn-exportmodalprimaryNo:hover {
+    opacity: 0.8;
+  }
+  .btn-exportform {
+    color: #333;
+    background-color: #fff;
+    border-color: #ccc; 
+  }

@@ -1,0 +1,49 @@
+<div class="wizard-label">Y Axis Settings</div>
+<label>
+  <!-- // ADDED FOR NCC -->
+  <!-- DISAABLED ADDED FOR NCC -->
+  <input type="radio" name="y-axis-setting"
+          disabled="disabled"
+          value="auto"
+          ng-model="fieldVm.yaxisSetting"
+          ng-change="fieldVm.yaxisSettingChanged()">
+  Auto Generated
+</label>
+
+<br>
+
+<label>
+  <!-- // ADDED FOR NCC -->
+  <!-- DISAABLED ADDED FOR NCC -->
+  <input type="radio" name="y-axis-setting"
+          disabled="disabled"
+          value="fixed"
+          ng-model="fieldVm.yaxisSetting"
+          ng-change="fieldVm.yaxisSettingChanged()">
+  Fixed
+</label>
+
+
+<form class="form-horizontal col-sm-8 col-sm-offset-4"
+      ng-show="(fieldVm.yaxisSetting === 'fixed')">
+  <div class="form-group">
+    <label class="col-sm-8 text-right control-label">Y Axis Minimum</label>
+    <div class="col-sm-4">
+      <input type="number" class="form-control" size="10"
+              ng-model="fieldVm.fixedYmin"
+              ng-minlength="0"
+              ng-maxlength="100">
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label class="col-sm-8 text-right control-label">Y Axis Maximum</label>
+    <div class="col-sm-4">
+      <input type="number" class="form-control" size="10"
+              ng-model="fieldVm.fixedYmax"
+              ng-minlength="0"
+              ng-maxlength="100">
+    </div>
+  </div>
+
+</form>

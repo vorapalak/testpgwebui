@@ -1,0 +1,65 @@
+{
+    "status": {
+        "internalStatusCode": 200,
+        "message": "Success"
+    },
+    "response": [
+        {
+            "id": 1,
+            "label": "Teaching Status"
+        },
+        {
+            "id": 2,
+            "label": "Bed Size"
+        },
+        {
+            "id": 3,
+            "label": "Magnet"
+        },
+        {
+            "id": 4,
+            "label": "Hospital Type"
+        },
+        {
+            "id": 5,
+            "label": "Metropolitan Status"
+        },
+        {
+            "id": 6,
+            "label": "Census Division"
+        },
+        {
+            "id": 7,
+            "label": "Case Mix"
+        },
+        {
+            "id": 8,
+            "label": "State"
+        },
+        {
+            "id": 9,
+            "label": "NCI"
+        },
+        {
+            "id": 10,
+            "label": "Adult Specialties"
+        },
+        {
+            "id": 11,
+            "label": "All U.S. Facilites"
+        },
+        {
+            "id": 12,
+            "label": "Non Magnet"
+        },
+        {
+            "id": 13,
+            "label": "Bed Size by Teaching"
+        },
+        {
+            "id": 14,
+            "label": "International"
+        }
+    ],
+    "links": null
+}

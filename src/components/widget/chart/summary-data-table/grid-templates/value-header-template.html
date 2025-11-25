@@ -1,0 +1,23 @@
+<div role="columnheader">
+	<div class="ui-grid-cell-contents ui-grid-header-cell-primary-focus" col-index="renderIndex" title="TOOLTIP">
+		<span class="ui-grid-header-cell-label current-previous-label">
+			{{col.displayName}}
+			<span class="item-opaque">{{grid.appScope.getMetricTemplate()}}</span>
+			<span class="item-legend" title="{{grid.appScope.getPeerGroupName()}}">{{grid.appScope.getPeerGroupName()}}</span>
+			<span class="item-legend" title="{{grid.appScope.getPeerGroupN(col.field)}}">{{grid.appScope.getPeerGroupN(col.field)}}</span>
+		</span>
+		<span>
+			<div class="multi-font-icons">
+				<!-- no sorting option -->
+				<i ng-if="!col.sort.direction" class="material-icons item-opaque">arrow_upward</i>
+				<i ng-if="!col.sort.direction" class="material-icons item-opaque">arrow_downward</i>
+				<!-- sort ascending -->
+				<i ng-if="col.sort.direction == asc" class="material-icons">arrow_upward</i>
+				<i ng-if="col.sort.direction == asc" class="material-icons item-opaque">arrow_downward</i>
+				<!-- sort descending -->
+				<i ng-if="col.sort.direction == desc" class="material-icons item-opaque">arrow_upward</i>
+				<i ng-if="col.sort.direction == desc" class="material-icons">arrow_downward</i>
+			</div>
+		</span>
+			</div>
+</div>

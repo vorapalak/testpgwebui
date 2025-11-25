@@ -1,0 +1,12 @@
+<div class="ui-grid-cell-contents" ng-if="!row.entity.nValue">
+	<span>N/A</span>
+</div>
+<div class="ui-grid-cell-contents" ng-if="row.entity.delta > 0 && row.entity.currentValue">
+	<span style="color: #008C22">{{row.entity.currentValue | metricValue:grid.appScope.getMetric()}}</span>
+</div>
+<div class="ui-grid-cell-contents" ng-if="row.entity.delta < 0 && row.entity.currentValue">
+	<span style="color: #FF0000">{{row.entity.currentValue | metricValue:grid.appScope.getMetric()}}</span>
+</div>
+<div class="ui-grid-cell-contents" ng-if="row.entity.delta == 0 && row.entity.currentValue">
+	<span>{{row.entity.currentValue | metricValue:grid.appScope.getMetric()}}</span>
+</div>

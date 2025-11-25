@@ -1,0 +1,10 @@
+<div class="wizard-label">Visualization</div>
+<div ng-repeat="chartType in fieldVm.chartTypeList">
+  <label>
+    <input type="radio" name="chartTypeSelection"
+            ng-change="fieldVm.saveChartType()"
+            ng-model="fieldVm.chartTypeSelected"
+            ng-value="chartType" />
+    {{chartType.name}}
+  </label>
+</div>

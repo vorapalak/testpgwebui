@@ -1,0 +1,39 @@
+<chart-survey-item-trend ng-if="vm.widgetTypeId == 1"
+  widget-id="{{vm.widgetId}}"
+  widget-detail="vm.widgetDetail"
+  chart-colors="{{vm.defaultChartColors}}">
+</chart-survey-item-trend>
+
+<chart-survey-item-comparison
+  ng-if="vm.widgetTypeId == 2"
+  widget-id="{{vm.widgetId}}"
+  widget-detail="vm.widgetDetail"
+  chart-colors="{{vm.defaultChartColors}}">
+</chart-survey-item-comparison>
+
+<chart-scorecard-tile ng-if="vm.widgetTypeId == 3"
+  widget-id="{{vm.widgetId}}"
+  widget-detail="vm.widgetDetail"
+  chart-colors="{{vm.defaultChartColors}}">
+</chart-scorecard-tile>
+
+<chart-breakout-comparison ng-if="vm.widgetTypeId == 4"
+  widget-id="{{vm.widgetId}}"
+  widget-detail="vm.widgetDetail"
+  chart-colors="{{vm.defaultChartColors}}">
+</chart-breakout-comparison>
+
+<chart-summary-data-table ng-if="vm.widgetTypeId == 5"
+  widget-id="{{vm.widgetId}}"
+  widget-detail="vm.widgetDetail"
+  widget-layout="vm.widgetLayout"
+  chart-colors="{{vm.defaultChartColors}}">
+</chart-summary-data-table>
+
+<gid ng-if="vm.widgetTypeId == 14"
+  gid
+  widget-id="{{vm.widgetId}}"
+  widget-detail="vm.widgetDetail"
+  widget-layout="vm.widgetLayout"
+  chart-colors="{{vm.defaultChartColors}}">
+</gid>

@@ -1,0 +1,48 @@
+<div class="col-sm-4">
+  <div class="wizard-label">Service Line</div>
+  <select class="form-control"
+        ng-model="fieldVm.serviceSelected"
+        ng-change="fieldVm.serviceChange()"
+        ng-options="service.serviceName for service in fieldVm.serviceList">
+  </select>
+</div>
+
+<div class="col-sm-4">
+  <span class="wizard-label">Site</span>
+  <div class="pull-right" >
+    <span ng-if="fieldVm.serviceSelected">
+    <a ng-click="fieldVm.selectAllCta(fieldVm.serviceSelected.sites)">All Sites</a>
+    |
+    <a ng-click="fieldVm.deSelectAllCta(fieldVm.serviceSelected.sites)">Clear all</a>
+    </span>
+  </div>
+
+  <!-- DISABLED INPUT FIELD FOR NCC -->
+
+  <div class="inner-addon right-addon">
+    <i class="glyphicon glyphicon-search"></i>
+    <input class="form-control" ng-model="fieldVm.siteSearch" >
+  </div>
+  <div ng-if="fieldVm.serviceSelected"
+      class="tree-list-control control-box-scroll"
+
+    ivh-treeview="fieldVm.serviceSelected.sites"
+    ivh-treeview-label-attribute="'siteName'"
+    ivh-treeview-on-cb-change="fieldVm.checkChanged"
+    ivh-treeview-filter="fieldVm.search">
+      <script type="text/ng-template">
+        <div title="{{trvw.label(node)}}" class="list">
+          <div class="info control-option">
+            <span ivh-treeview-toggle>
+              <span ivh-treeview-twistie></span>
+            </span>
+            <span ng-if="trvw.useCheckboxes()" ivh-treeview-checkbox></span>
+            <span class="ivh-treeview-node-label" ivh-treeview-toggle>
+              {{trvw.label(node)}}
+            </span>
+          </div>
+          <div ivh-treeview-children class="children"></div>
+        </div>
+      </script>
+  </div>
+</div>

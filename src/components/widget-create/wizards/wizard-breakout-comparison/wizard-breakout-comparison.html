@@ -1,0 +1,28 @@
+<div id="wizard-breakout-comparison">
+  <div screen-name
+      ng-if="(wizardVm.activeScreen === 'screen-name')"></div>
+
+  <div screen-survey-items-single
+      ng-if="(wizardVm.activeScreen === 'screen-survey-items-single')"></div>
+
+  <screens-date-calendar ng-if="(wizardVm.activeScreen === 'screens-date-calendar')"></screens-date-calendar>
+
+  <div screen-filters
+      ng-if="(wizardVm.activeScreen === 'screen-filters')"></div>
+  
+  <div screen-breakouts
+      ng-if="(wizardVm.activeScreen === 'screen-breakouts')"></div>
+
+  <div screen-metrics
+      ng-if="(wizardVm.activeScreen === 'screen-metrics')"></div>
+
+  <!-- ADDED FOR NCC -->
+  <!-- <div screen-metrics-ncc
+      ng-if="(wizardVm.activeScreen === 'screen-metrics-ncc')"></div> -->
+
+  <!-- <div screen-adjustments
+      ng-if="(wizardVm.activeScreen === 'screen-adjustments')"></div>
+ -->
+  <div screen-visualizations-xaxis
+      ng-if="(wizardVm.activeScreen === 'screen-visualizations-xaxis')"></div>
+</div>

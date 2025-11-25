@@ -1,0 +1,34 @@
+<div class="col-xs-12 label-box">
+  <div class="widget-scent-magnet-clear-all">Units/Sites: (Select up to 4)
+    <a class="btn-link-clear clear-all"  ng-click="fieldVm.deSelectAllCta(fieldVm.units)">Clear all</a>
+</div>
+  <div class="widget-data" style="font-size: 13px;">
+	    <div  class="tree-list-control control-box-scroll-chkbox-magnet" 
+	          ivh-treeview="fieldVm.units"
+	          ivh-treeview-label-attribute="'name'"
+	          ivh-treeview-on-cb-change="fieldVm.checkChanged()">
+	            <script type="text/ng-template">
+			        <div title="{{trvw.label(node)}}" class="list">
+			          <div class="info control-option-magnet">
+			            <span ivh-treeview-toggle>
+			              <span ivh-treeview-twistie></span>
+			            </span>
+			            <span ng-if="trvw.useCheckboxes()" ivh-treeview-checkbox></span>
+			            <span class="ivh-treeview-node-label" ivh-treeview-toggle>
+			              {{trvw.label(node)}}
+			            </span>
+			          </div>			          
+			        </div>
+			    </script>
+	    </div>
+  </div>
+  <div style="font-size: 14px; color: #FF6600;" ng-if="(fieldVm.unitAlert) && (fieldVm.breakoutType =='Unit')">
+	<strong>No unit-level results available. Please select ‘Site’ from the Breakdown options or a different Service.</strong>
+  </div>
+  <div style="font-size: 14px; color: #FF6600;" ng-if="(fieldVm.siteAlert) && (fieldVm.breakoutType =='Site')">
+	<strong>No site-level results available. Please select ‘Unit’ from the Breakdown options or a different Service.</strong>
+  </div>
+  <div style="font-size: 14px; color: #FF6600;" ng-if="fieldVm.noDataAlert">
+	<strong>No unit or site level results available. Please select a different Service.</strong>
+  </div>
+</div>

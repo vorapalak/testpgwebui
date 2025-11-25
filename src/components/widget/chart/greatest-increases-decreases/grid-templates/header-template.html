@@ -1,0 +1,18 @@
+<div role="rowgroup" class="ui-grid-header">
+  <div class="ui-grid-top-panel" ng-style="{ 'height' : grid.options.incHeaderHeight }"><!--style="height: {{vm.incHeaderHeight}}px;">-->
+    <div class="ui-grid-header-viewport">
+      <div class="ui-grid-header-canvas">
+        <div class="ui-grid-header-cell-wrapper" ng-style="colContainer.headerCellWrapperStyle()">
+          <div role="row" class="ui-grid-header-cell-row">
+            <div class="ui-grid-header-cell" style="border-right: 0px;" ng-repeat="cat in grid.options.category">
+              <div class="gid-data-table-header-cell" style="text-align: center;">{{cat.visible ? cat.name : '&nbsp;'}}
+              </div>
+              <div class="ui-grid-header-cell" style="border-right: 0px;" ng-repeat="col in colContainer.renderedColumns | filter:{ colDef:{category: cat.name} }" ui-grid-header-cell col="col" render-index="$index">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

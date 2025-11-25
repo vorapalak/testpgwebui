@@ -1,0 +1,12 @@
+.px-export-form {
+  .help-block {
+    color: #ff6600;
+    display: none;
+  }
+
+  .has-error {
+    .help-block {
+      display: block;
+    }
+  }
+}

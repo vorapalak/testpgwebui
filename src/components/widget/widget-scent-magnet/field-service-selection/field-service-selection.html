@@ -1,0 +1,11 @@
+<div class="col-xs-12 label-box">
+  <div class="widget-scent-magnet-label">Service:</div>
+  <div class="widget-data">
+    <select class="form-control control-box-scroll-magnet ng-pristine ng-untouched ng-valid"
+            style="padding: 1px;font-size: 13px;" 
+            ng-model="fieldVm.serviceSelected" 
+            ng-change="fieldVm.setService()" 
+            ng-options="service.name for service in fieldVm.serviceList">
+    </select>
+  </div>
+</div>

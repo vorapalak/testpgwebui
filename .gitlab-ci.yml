@@ -1,0 +1,112 @@
+stages:
+  - install
+  - test
+  - build
+  - scan_job
+  - scan_rules
+
+variables:
+  DOTNET_SOLUTION: "IntegratedReporting.Webui.sln"
+  RAKEFILE: "Rakefile"
+
+install_pkgs:
+  stage: install
+  when: manual
+  image: node:6.17.1
+  cache:
+    key: 
+      files:
+        - package.json
+    paths:
+      - node_modules/
+    policy: pull-push
+  tags:
+    - pgforsta
+  script:
+    - node --version
+    - npm install
+    - echo "Installing node modules"
+
+run_tests:
+  stage: test
+  when: manual  
+  image: node:lts-alpine
+  cache:
+    key: 
+      files:
+        - package.json
+    paths:
+      - node_modules/
+    policy: pull  
+  tags:
+    - pgforsta
+  needs: [install_pkgs]
+  before_script:
+    # Download Chrome
+    - apk add chromium
+    - export CHROME_BIN=/usr/bin/chromium-browser
+    - export CHROME_PATH=/usr/lib/chromium/  
+    # X Server
+    - apk add xvfb
+    - export DISPLAY=:99
+    - Xvfb :99 -screen 0 1024x768x24 > /dev/null 2>&1 &    
+  script:
+    - npm run test -- --browsers=Headless_Chrome --no-watch --single-run
+
+build_app:
+  stage: build
+  when: manual  
+  image: node:6.17.1
+  cache:
+    key: 
+      files:
+        - package.json
+    paths:
+      - node_modules/
+    policy: pull  
+  tags:
+    - pgforsta
+  script:
+  - echo "Running build"
+  - npm run build
+
+build_sln:
+  stage: build
+  when: manual  
+  image: mcr.microsoft.com/dotnet/sdk:8.0
+  tags:
+  - pgforsta
+  script:
+    - dotnet restore $DOTNET_SOLUTION
+    - dotnet build $DOTNET_SOLUTION --no-restore
+
+run_rakefile:
+  stage: build
+  when: manual  
+  image: ruby:3.2
+  tags:
+    - pgforsta  
+  script:
+    - rake -f $RAKEFILE    
+
+security_scan_job:
+  stage: scan_job
+  allow_failure: true
+  trigger:
+    include:
+    - component: gitlab.com/pgforsta/devops/components/security-scans/gitlab-sast-component@~latest
+  rules: 
+    - !reference [.security_scan_rules, rules]
+
+.security_scan_rules:
+  stage: scan_rules
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_COMMIT_BRANCH
+      when: never
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"  
+# This set of rules will run security scans only on merge request pipelines and on the default branch     
+# For other rules options visit - https://gitlab.com/pgforsta/devops/components/security-scans/-/blob/main/templates/gitlab-sast-component/rules.yml?ref_type=heads
+# Follow the instructions for customization of rules
+
+

@@ -1,0 +1,29 @@
+<div id="screen-type" class="container-fluid screen">
+  <div class="row">
+    <div class="col-md-12">
+      <h4 class="wizard-screen-title">Select a Widget</h4>
+    </div>
+  </div>
+  <div class="row row-10">
+    <div class="col-sm-6 box-container" ng-repeat="wizard in screenVm.widgetTypeList">
+      <div class="box clearfix"
+          ng-click="screenVm.openWizardCta(wizard)">
+
+        <div class="content">
+          <div class="icon-box pull-left"
+              style="background: url('../img/icon_{{wizard.iconName}}.png') no-repeat;">
+          </div>
+          <div class="text-content">
+            <h4 class="widget-type-title">{{wizard.label}}</h4>
+            <p class="widget-type-description">{{wizard.description}}</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div wizard-footer
+      cancel="true"
+      class="row"></div>
+</div>

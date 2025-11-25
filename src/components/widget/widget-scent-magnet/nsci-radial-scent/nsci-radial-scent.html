@@ -1,0 +1,28 @@
+<div class="row magnet-soi-padding">
+	<div
+		field-benchmark-metric-type nps-widget-type-id="{{vm.npsWidgetTypeId}}"
+		nps-widget-id="{{vm.npsWidgetId}}"
+		widget-detail="vm.widgetDetail">
+	</div>
+</div>
+<div class="row">
+	<div
+		field-benchmark-peergroup nps-widget-type-id="{{vm.npsWidgetTypeId}}"
+		nps-widget-id="{{vm.npsWidgetId}}"
+		widget-detail="vm.widgetDetail">
+	</div>
+	<div>
+		<field-radio
+			label='Timeframe'
+			selected='vm.timeframeSelected'
+			on-change='vm.timeframeChange(selected)'
+			dashboard='nsci'>
+	</div>
+</div>
+<div class="row magnet-soi-form">
+	<div
+		ng-if="vm.showNsciRadialMagnetFooter"
+		magnet-widget-scent-footer nps-widget-id="{{vm.npsWidgetId}}"
+		nps-widget-type-id="{{vm.npsWidgetTypeId}}">
+	</div>
+</div>

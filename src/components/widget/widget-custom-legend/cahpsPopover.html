@@ -1,0 +1,13 @@
+<div class="row pull-left">
+    <div ng-class="{'control-box-scroll-popover': vm.cahpsQuestions.length >= 5}" class="col-md-12 col-sm-12 pull-left" >
+    <div 
+      class='pull-left popoverList'
+      ng-repeat="question in vm.cahpsQuestions" 
+      ng-click="toggleQuestion(question)">
+      <div ng-style="{color: question.color}" class="popoverItem">
+        <strong>&#10004</strong>
+        {{question.name}}
+      </div>
+    </div>
+  </div>
+</div>

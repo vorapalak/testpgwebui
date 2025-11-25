@@ -1,0 +1,265 @@
+.static-widget-container {
+    margin: 30px 15px 15px 15px;
+    .static-widget-body {
+        height: 100%;
+    }
+}
+
+.static-body-position {
+    position: relative;
+}
+
+.widget-container-position {
+    position: absolute;
+}
+
+.static-chart-body {
+    min-height: 295px;  
+}
+
+.static-height {
+    min-height: 274px !important;
+    padding-left: 7px;
+    padding-right: 7px;
+    z-index: 90 !important;
+}
+
+.magnet-widget-scent {
+    min-height: 274px !important;
+}
+
+.magnet-soi-form {
+    height: 60px;
+    bottom: 0px;
+    position: absolute;
+    width: 100%;
+}
+
+.magnet-soi-form-action {
+    line-height: 60px;
+}
+
+.magnet-height {
+    height: 100% !important;
+}
+
+.magnet-chevron {
+    top: 44%;
+    position: relative;
+}
+
+.magnet-chevron1
+{
+    top: -100px !important;
+}
+
+.btn-soi {
+    border-radius: 4px !important;
+}
+
+.btn-soi-link {
+    text-decoration: underline;
+    color: #000000
+}
+
+.magnet-soi-metric {
+    height: 60px;
+    bottom: 100px;
+    position: absolute;
+    width: 100%;
+}
+
+.magnet-soi-padding {
+    padding: 0px !important;
+}
+
+.magnet-field-category {
+    padding: 1px;
+    font-size: 13px;
+}
+
+.px-unit-performance-data-table {
+    div {
+
+        border: 1px solid #AFAFAF;	      
+        width: inherit;    
+    	text-align: center;
+    }
+}
+
+.vertical-line {
+    border-left: 1px solid #C0D0E0;
+    border-right: 1px solid #C0D0E0;
+    height: 100%;
+}
+
+.single-select {
+    width: 90%
+}
+
+.radials-container {
+    padding-bottom: 20px;
+}
+
+.radials-container-nsci {
+  padding-bottom: 170px;
+}
+
+.radials-height {
+    height: 265px;
+}
+
+.px-legend-label {
+    margin-top: 215px;
+    margin-left: 52px;
+    width: 20px;
+}
+
+.nsat-legend-label {
+    margin-top: 177px;
+    margin-left: 52px;
+    width: 20px;
+}
+
+.nsci-legend-label {
+    margin-top: 240px;
+    margin-left: -195px;
+    width: 20px;
+}
+
+.blue-box {
+    border: 1px solid #EEEEEE;
+    height: 30px;
+    float: left;
+    width: 29px;
+    background-color:#4A82B0;
+}
+
+.right-pane {
+    float: right;
+    width: 143px;
+    line-height: -1.7em;
+    height: -18em;
+    overflow: hidden;
+    margin-top: -12px;
+    font: roboto;
+    font-weight: 18px;
+    color: #5C5C5C;
+} 
+
+.submain-div-for-label {
+    vertical-align: bottom;
+    float: left;
+    height: 100%;
+    width: 181px;
+}
+
+.nsatUnitPerformanceDataTable div {border: solid 1px #AFAFAF; border-bottom: 0px none; line-height: 16px; height: 16px; width:95px !important; z-index: 1!important;overflow-wrap: break-word;white-space: normal;}
+.nsatUnitPerformanceDataTable div:first-child {background: transparent; border: 0px none; height: 60px !important; width:95px !important;text-align: center;}
+.nsatUnitPerformanceDataTable div:last-child {border-bottom: solid 1px #AFAFAF; }
+
+.radial-select {
+    min-height: 25px
+}
+
+.show-dropdown {
+    bottom: 24px; 
+    position:absolute; 
+    padding-right: 15px;
+}
+
+.radial-error {
+    text-align: center; 
+    margin-top: 70px; 
+    color: #797979;
+    font-size: 14px
+}
+
+.px-xaxis-labels span {
+    width: 95px;
+    top: 159px !important;
+}
+
+.category-title {
+  height:40px; 
+  text-align:center;
+  margin-top:20px;
+}
+
+.px-dropdown { 
+  margin-top:10px;
+}
+
+.chart-unit-performance-px-container {
+  margin: 0 auto;
+  margin-top:5px;
+  height:100%;
+}
+
+.px-unit-performance-chart-data-table div {
+    border: solid 1px #AFAFAF; 
+    border-bottom: 0px none; 
+    line-height: 16px; 
+    height: 16px;
+    width: inherit;
+    text-align: center; 
+}
+
+.px-unit-performance-chart-data-table div:first-child {
+    background: transparent; 
+    border: 0px none; 
+    height: 60px !important
+}
+
+.px-unit-performance-chart-data-table div:last-child {
+    border-bottom: solid 1px #AFAFAF; 
+}
+
+.px-chart-xaxis-labels span {
+    width: 95px;
+}
+
+
+  
+.radial-spinner {
+  position: absolute;
+  left: 23%;
+  top: 32%;
+  display: block;     
+}
+
+.unit-perf-chart-spinner {
+  position: absolute;
+  left: 45%;
+  top: 25%;
+  display: block;     
+}
+
+.spinner {
+    margin: 45px;
+    height: 45px;
+    width: 45px;
+    animation: rotate 0.8s infinite linear;
+    border: 5px solid rgb(4, 110, 184);
+    border-right-color: transparent;
+    border-radius: 50%;
+}
+
+@keyframes rotate {
+    0%    { transform: rotate(0deg); }
+    100%  { transform: rotate(360deg); }
+}
+
+.highcharts-tooltip span {
+    z-index: 99999 !important;
+}
+
+.highcharts-tooltip>span {
+    background: rgba(255,255,255,0.85);    
+    padding: 8px;
+}
+
+a.clear-all {
+  margin-left: 0px;
+  font-size: 14px;
+}

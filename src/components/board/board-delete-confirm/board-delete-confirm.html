@@ -1,0 +1,15 @@
+<div class="modal-header">
+  <h3 class="modal-title">Warning</h3>
+</div>
+
+<div class="modal-body">
+  <label>
+    You are deleting dashboard <strong>{{vm.boardName}}</strong> and all of its widgets.<br>
+    
+  </label>
+</div>
+
+<div class="modal-footer">
+  <button class="btn btn-default" ng-click="vm.dismissCta()">Cancel</button>
+  <button class="btn btn-primary" ng-click="vm.deleteCta()">Delete</button>
+</div>

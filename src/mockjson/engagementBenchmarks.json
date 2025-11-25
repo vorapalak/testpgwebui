@@ -1,0 +1,61 @@
+   {
+        "status": {
+            "internalStatusCode": 200,
+            "message": "Success"
+        },
+            "response": [
+                {
+                    "id": 304,
+                    "label": "Nat'l Nursing Excellence Apr Academic Avg 2016"
+                },
+                {
+                    "id": 310,
+                    "label": "Nat'l Nursing Excellence Apr Avg 2016"
+                },
+                {
+                    "id": 288,
+                    "label": "Nat'l Nursing Excellence Apr Behavioral Avg 2016"
+                },
+                {
+                    "id": 287,
+                    "label": "Nat'l Nursing Excellence Apr Clinic Avg 2016"
+                },
+                {
+                    "id": 290,
+                    "label": "Nat'l Nursing Excellence Apr Emergency Avg 2016"
+                },
+                {
+                    "id": 295,
+                    "label": "Nat'l Nursing Excellence Apr ICU Avg 2016"
+                },
+                {
+                    "id": 298,
+                    "label": "Nat'l Nursing Excellence Apr Med-Surg Avg 2016"
+                },
+                {
+                    "id": 306,
+                    "label": "Nat'l Nursing Excellence Apr Non-Teaching Avg 2016"
+                },
+                {
+                    "id": 309,
+                    "label": "Nat'l Nursing Excellence Apr Pediatrics Avg 2016"
+                },
+                {
+                    "id": 289,
+                    "label": "Nat'l Nursing Excellence Apr Surgery Avg 2016"
+                },
+                {
+                    "id": 311,
+                    "label": "Nat'l Nursing Excellence Jan Avg 2016"
+                },
+                {
+                    "id": 352,
+                    "label": "Nat'l Nursing Excellence Jul Avg 2016"
+                },
+                {
+                    "id": 355,
+                    "label": "Nat'l Nursing Excellence Jul Manager Avg 2016"
+                }
+            ],
+       "links": null
+   }

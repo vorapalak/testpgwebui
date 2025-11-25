@@ -1,0 +1,99 @@
+<div header-feature></div>
+
+<div class="container-fluid">
+  <div class="row board-body-container">
+    <div left-bar-feature></div>
+    <div id="board-area" class="col-md-10">
+
+      <div ng-if="!isAdmin">
+        <div class="container-fluid">
+          <div class="row board-body-container">
+            <div class="NoAccessError" style="font-size: 20px; text-align: center; margin-top: 13%;">
+              <div class="NoAccessHeader" style="color: rgb(192,0,0)">
+                <b> Contact Your Administrator <br> </b>
+              </div>
+              <div class="NoAccessMessage" style="color: #5C5C5C">
+                You have requested a resource that <br>
+                you are not authorized to access. If you <br>
+                feel you have received this in error, please <br>
+                contact your facility administrator.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div ng-if="isAdmin" >
+        <div class="widget-container static-widget-container">
+          <div class="widget-head clearfix" style="height: 50px !important;" >
+            <span class="title" style="font-size: 22px !important;margin-bottom: -10px !important;margin-top: -10px !important;">Patient Experience Unit Admin</span>
+          </div>
+
+                    <div style="max-width: 50%; min-height: 100px;" class="center-block" ng-if="units == null">
+                      <div class="spinnerbg" style="margin-left: 200px;"></div>
+                      <div class="spinnertext">
+                        Loading...
+                      </div>
+                    </div>
+
+          <div class="widget-body" ng-if="loaded">
+
+            <div style="padding-bottom: 2vh; padding-top: 2vh; padding-left: 4vw;">
+              <p style="color: #3f3f3f; font-size: 18px; "> {{parentClientName}} ({{ parentClientId }})</p>
+              <div style="padding-left: 2vw; margin-top: -1vh;" >
+                <a class="btn-link-clear clear-all smaller-font" ng-click="foldHierarchy(true);callHierarchy()">Expand all</a>
+                <span> | </span>
+                <a class="btn-link-clear clear-all smaller-font" ng-click="foldHierarchy(false)">Collapse all</a>
+              </div>
+            </div>
+
+            <div style="color: #3f3f3f; font-size: 12px; padding-left: 6vw; padding-bottom: 1vh;" ng-repeat="service in units.response.services">
+              <div ng-init="service.show=false">
+                <span ng-if="!service.show" class="glyphicon glyphicon-triangle-right" ng-click="service.show = !service.show;callHierarchy()" style="color: #3f3f3f;font-size: 12px;"  ></span> 
+                <span ng-if="service.show"  class="glyphicon glyphicon-triangle-bottom" ng-click="service.show = !service.show;" style="color: #3f3f3f;font-size: 12px;"  ></span> 
+                <label class="font" for="service">
+                  {{service.serviceLineLabel}}</label>
+
+                <div ng-init="service.show=false" style="padding-left: 31px; padding-top: 1vh; padding-bottom: 1vh;" class="font" ng-show="service.show" ng-repeat="client in service.serviceClients">
+                  <span ng-if="!client.show" class="glyphicon glyphicon-triangle-right" ng-click="client.show = !client.show;" style="color: #3f3f3f; font-size: 12px;" ></span>
+                  <span ng-if="client.show"  class="glyphicon glyphicon-triangle-bottom" ng-click="client.show = !client.show;" style="color: #3f3f3f; font-size: 12px;" ></span>
+                  <label class="font" for="client">
+                  {{client.clientLabel}} ({{client.clientID}})</label>
+
+                    <div ng-init="client.show=false;" ng-show="client.show" style="padding-left: 31px; padding-top: 1vh; padding-bottom: 1vh;" class="font" ng-repeat="site in client.sites">
+                    <span ng-if="!site.show && site.count>0 && site.units.length>0" class="glyphicon glyphicon-triangle-right" ng-click="site.show = !site.show;" style="color: #3f3f3f; font-size: 12px;" ></span> 
+                    <span ng-if="site.show && site.count>0 && site.units.length>0" class="glyphicon glyphicon-triangle-bottom" ng-click="site.show = !site.show;" style="color: #3f3f3f; font-size: 12px;" ></span> 
+                    <span ng-if="site.count==0" class="glyphicon glyphicon-triangle-bottom" style="color: transparent; font-size: 12px;" ></span> 
+                    <input id="check{{site.cssID}}" type="checkbox" ng-model="site.checked" ng-checked="site.checked" ng-change="updateHierarchy(site.checked, service.serviceLineID, client.clientID, site.cssID, 1)" >
+                    <label class="font" for="site">
+                    {{site.siteLabel}}</label>
+
+                      <div ng-init="site.show=false" ng-show="site.show" style="padding-left: 44px;" class="font" ng-repeat="unit in site.units">
+                        <div style="padding-top: 1.5vh; padding-bottom: 0;" ng-if="unit.unitID != -1">
+                        <input type="checkbox" ng-model="unit.isIncluded" ng-click="updateHierarchy(unit.isIncluded, service.serviceLineID, client.clientID, site.cssID, 2)" > 
+                        <label class="font" for="unit">
+                        {{unit.unitLabel}}</label>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+              </div>
+            </div>
+
+
+            <div style="padding-left: 19px; padding-bottom: 19px;">
+              <exp-field>
+                <exp-field-body>
+                  <button ng-disabled="buttonDisabled" class="btn btn-exportmodalprimary" ng-click="confirmButton()">Confirm</button>
+                  <button class="btn btn-link" ng-click="cancelButton()">Cancel</button>
+                </exp-field-body>
+              </exp-field>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<pgo-footer></pgo-footer>

@@ -1,0 +1,48 @@
+.eula {
+    .modal-title {
+        color: #555 !important;
+        font-family: 'Roboto';
+        font-weight: normal;
+        font-size: 24px;
+    }
+    .modal-header{
+        padding-left: 15px;
+        padding-right: 15px;
+        height: 60px;
+    }
+
+    .modal-body {  
+        color: #555;
+        font-family: 'Cambria';
+        font-size: 14px;   
+        font-weight: normal;
+        line-height: 17px;
+        padding-left: 15px;
+        padding-right: 15px;
+        max-height: calc(100vh - 200px);
+        overflow-y: auto;
+    }
+
+    .label-accept-license {
+        color: #555;
+        font-family: 'Roboto';
+        font-size: 14px;   
+        font-weight: bold;
+        float: left;
+        margin-top: 10px;
+    }
+
+    .label-accept-license-checkbox span{
+        color: #555;
+        font-family: 'Roboto';
+        font-size: 14px; 
+    }
+
+    .modal-footer{
+        height: 72px;   
+    }
+
+    .modal-dialog {
+        width: 600px;
+    }
+}

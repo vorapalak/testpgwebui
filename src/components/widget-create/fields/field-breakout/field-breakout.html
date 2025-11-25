@@ -1,0 +1,5 @@
+<div class="wizard-label">Breakouts</div>
+<select class="form-control control-box-scroll"
+  ng-model="fieldVm.breakoutSelected"
+  ng-change="fieldVm.saveBreakout()"
+  ng-options="breakout.label for breakout in fieldVm.breakoutList"></select>

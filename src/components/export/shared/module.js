@@ -1,0 +1,20 @@
+angular.module('export.shared', [
+  'export.shared.button',
+  'export.shared.cancelableDialog',
+  'export.shared.dialog',
+  'export.shared.field',
+  'export.shared.fieldGroup',
+  'export.shared.fieldMessage',
+  'export.shared.radio',
+  'export.shared.radioGroup',
+  'export.shared.radioDate',
+  'export.shared.validation',
+  'export.shared.validationMessage',
+  'export.shared.select',
+  'export.shared.number-units',
+  'export.shared.multiselect',
+  'export.shared.requiredMultiSelect',
+  'export.shared.timeframe',
+  'export.shared.timeframe.after',
+  'export.shared.timeframe.quarters'
+])

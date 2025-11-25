@@ -1,0 +1,423 @@
+{
+    "status": {
+        "internalStatusCode": 200,
+        "message": "Success"
+    },
+    "response": [
+        {
+            "clientUnitTypeId": 26328,
+            "units": [
+                {
+                    "id": 50255,
+                    "name": "Adolescent Psychiatric"
+                }
+            ],
+            "id": 25,
+            "name": "Adolescent Psychiatric"
+        },
+        {
+            "clientUnitTypeId": 31598,
+            "units": [
+                {
+                    "id": 52593,
+                    "name": "Blended Acuity-Adult"
+                }
+            ],
+            "id": 67,
+            "name": "Adult Blended Acuity"
+        },
+        {
+            "clientUnitTypeId": 28343,
+            "units": [
+                {
+                    "id": 51518,
+                    "name": "BMT"
+                }
+            ],
+            "id": 60,
+            "name": "Adult Bone Marrow Transplant"
+        },
+        {
+            "clientUnitTypeId": 26632,
+            "units": [
+                {
+                    "id": 52594,
+                    "name": "Burn Unit-Adult"
+                }
+            ],
+            "id": 68,
+            "name": "Adult Burn Unit"
+        },
+        {
+            "clientUnitTypeId": 19071,
+            "units": [
+                {
+                    "id": 50246,
+                    "name": "Surgical ICU"
+                },
+                {
+                    "id": 55365,
+                    "name": "Medical ICU"
+                },
+                {
+                    "id": 69361,
+                    "name": "Brandon's Unit"
+                },
+                {
+                    "id": 71690,
+                    "name": "Cardiovascular ICU 1"
+                }
+            ],
+            "id": 1,
+            "name": "Adult Critical Care"
+        },
+        {
+            "clientUnitTypeId": 27060,
+            "units": [
+                {
+                    "id": 52595,
+                    "name": "High Acuity-Adult"
+                }
+            ],
+            "id": 65,
+            "name": "Adult High Acuity"
+        },
+        {
+            "clientUnitTypeId": 19988,
+            "units": [
+                {
+                    "id": 50253,
+                    "name": "Med-Surg A"
+                },
+                {
+                    "id": 55465,
+                    "name": "Med-Surg B"
+                },
+                {
+                    "id": 55466,
+                    "name": "Med-Surg C"
+                },
+                {
+                    "id": 65432,
+                    "name": "7 West"
+                },
+                {
+                    "id": 71680,
+                    "name": "Med Oncology A"
+                }
+            ],
+            "id": 5,
+            "name": "Adult Med-Surg Combined"
+        },
+        {
+            "clientUnitTypeId": 16400,
+            "units": [
+                {
+                    "id": 50256,
+                    "name": "Medical-Adult"
+                },
+                {
+                    "id": 71677,
+                    "name": "Neuro Unit A"
+                },
+                {
+                    "id": 71682,
+                    "name": "Adult Med V"
+                }
+            ],
+            "id": 3,
+            "name": "Adult Medical"
+        },
+        {
+            "clientUnitTypeId": 26469,
+            "units": [
+                {
+                    "id": 50251,
+                    "name": "Adult Psychiatric"
+                }
+            ],
+            "id": 42,
+            "name": "Adult Psychiatric"
+        },
+        {
+            "clientUnitTypeId": 29251,
+            "units": [
+                {
+                    "id": 51141,
+                    "name": "Adult Rehab"
+                }
+            ],
+            "id": 31,
+            "name": "Adult Rehab"
+        },
+        {
+            "clientUnitTypeId": 4390,
+            "units": [
+                {
+                    "id": 50273,
+                    "name": "Progressive Care Unit"
+                },
+                {
+                    "id": 55378,
+                    "name": "Intermediate Care Unit"
+                },
+                {
+                    "id": 69376,
+                    "name": "Jessica's Unit"
+                },
+                {
+                    "id": 71681,
+                    "name": "CV Step Down"
+                }
+            ],
+            "id": 2,
+            "name": "Adult Step Down"
+        },
+        {
+            "clientUnitTypeId": 18587,
+            "units": [
+                {
+                    "id": 50247,
+                    "name": "Surgical"
+                },
+                {
+                    "id": 71679,
+                    "name": "Gen Surg A"
+                }
+            ],
+            "id": 4,
+            "name": "Adult Surgical"
+        },
+        {
+            "clientUnitTypeId": 28817,
+            "units": [
+                {
+                    "id": 51144,
+                    "name": "Ambulatory Care"
+                }
+            ],
+            "id": 94,
+            "name": "Cancer Care"
+        },
+        {
+            "clientUnitTypeId": 30564,
+            "units": [
+                {
+                    "id": 71675,
+                    "name": "Child Psych"
+                }
+            ],
+            "id": 26,
+            "name": "Child Psychiatric"
+        },
+        {
+            "clientUnitTypeId": 4385,
+            "units": [
+                {
+                    "id": 58806,
+                    "name": "Emergency Dept"
+                }
+            ],
+            "id": 85,
+            "name": "ED-30,000-49,999 Annual Visits"
+        },
+        {
+            "clientUnitTypeId": 27759,
+            "units": [
+                {
+                    "id": 51143,
+                    "name": "Emergency Department"
+                }
+            ],
+            "id": 16,
+            "name": "Emergency Department"
+        },
+        {
+            "clientUnitTypeId": 31077,
+            "units": [
+                {
+                    "id": 50378,
+                    "name": "Geripsych"
+                }
+            ],
+            "id": 27,
+            "name": "Geripsych"
+        },
+        {
+            "clientUnitTypeId": 20400,
+            "units": [],
+            "id": 79,
+            "name": "Labor and Delivery"
+        },
+        {
+            "clientUnitTypeId": 28714,
+            "units": [
+                {
+                    "id": 51140,
+                    "name": "Obstetrics"
+                }
+            ],
+            "id": 74,
+            "name": "LDRP"
+        },
+        {
+            "clientUnitTypeId": 3227,
+            "units": [
+                {
+                    "id": 50249,
+                    "name": "Neonatal ICU"
+                }
+            ],
+            "id": 22,
+            "name": "Level III Neonatal - Critical Care"
+        },
+        {
+            "clientUnitTypeId": 28506,
+            "units": [
+                {
+                    "id": 52596,
+                    "name": "LTAC Unit"
+                }
+            ],
+            "id": 63,
+            "name": "LTAC Unit"
+        },
+        {
+            "clientUnitTypeId": 28062,
+            "units": [
+                {
+                    "id": 71692,
+                    "name": "Mother Baby"
+                }
+            ],
+            "id": 77,
+            "name": "Mother/Baby"
+        },
+        {
+            "clientUnitTypeId": 31661,
+            "units": [
+                {
+                    "id": 71676,
+                    "name": "Multi Disorder Psych"
+                },
+                {
+                    "id": 71678,
+                    "name": "Neuropsych A"
+                }
+            ],
+            "id": 50,
+            "name": "Multiple Psychiatric Unit Types"
+        },
+        {
+            "clientUnitTypeId": 29097,
+            "units": [
+                {
+                    "id": 52599,
+                    "name": "Blended Acuity-Pediatric"
+                }
+            ],
+            "id": 71,
+            "name": "Pediatric Blended Acuity"
+        },
+        {
+            "clientUnitTypeId": 31437,
+            "units": [
+                {
+                    "id": 52600,
+                    "name": "Pediatric BMT"
+                }
+            ],
+            "id": 73,
+            "name": "Pediatric Bone Marrow Transplant"
+        },
+        {
+            "clientUnitTypeId": 29425,
+            "units": [
+                {
+                    "id": 52601,
+                    "name": "Pediatric Burn Unit"
+                }
+            ],
+            "id": 72,
+            "name": "Pediatric Burn Unit"
+        },
+        {
+            "clientUnitTypeId": 27465,
+            "units": [
+                {
+                    "id": 50275,
+                    "name": "Pediatric ICU"
+                }
+            ],
+            "id": 19,
+            "name": "Pediatric Critical Care"
+        },
+        {
+            "clientUnitTypeId": 30583,
+            "units": [
+                {
+                    "id": 52602,
+                    "name": "High Acuity-Pediatric"
+                }
+            ],
+            "id": 69,
+            "name": "Pediatric High Acuity"
+        },
+        {
+            "clientUnitTypeId": 27307,
+            "units": [
+                {
+                    "id": 50271,
+                    "name": "Peds Med-Surg"
+                }
+            ],
+            "id": 59,
+            "name": "Pediatric Med-Surg Combined"
+        },
+        {
+            "clientUnitTypeId": 30798,
+            "units": [
+                {
+                    "id": 50252,
+                    "name": "Pediatric-Rehab"
+                }
+            ],
+            "id": 46,
+            "name": "Pediatric Rehab"
+        },
+        {
+            "clientUnitTypeId": 27530,
+            "units": [
+                {
+                    "id": 50272,
+                    "name": "Pediatric Step Down"
+                }
+            ],
+            "id": 56,
+            "name": "Pediatric Step Down"
+        },
+        {
+            "clientUnitTypeId": 32064,
+            "units": [
+                {
+                    "id": 51142,
+                    "name": "Peri-operative"
+                }
+            ],
+            "id": 101,
+            "name": "Surgery Center"
+        },
+        {
+            "clientUnitTypeId": 31892,
+            "units": [
+                {
+                    "id": 52598,
+                    "name": "Cardiovascular Unit"
+                }
+            ],
+            "id": 64,
+            "name": "Universal Bed"
+        }
+    ],
+    "links": null
+}

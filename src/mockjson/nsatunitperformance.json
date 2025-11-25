@@ -1,0 +1,417 @@
+{
+        "response":{
+      "categories": [{
+        "measureScores": [{
+          "measure": {
+            "measureId": 538,
+            "description": "PES-Adequate support services allow me to spend time with my patients"
+          },
+          "peerGroupScore": {
+            "peerGroup": {
+              "peerGroupId": 1003,
+              "peerGroupName": "Non-Teaching Facilities"
+            },
+            "value": 2.7
+          },
+          "unitScores": [{
+            "unit": {
+              "unitId": 3126,
+              "description": "4A-Orthopedics",
+              "unitTypeId": 0
+            },
+            "value": 2.3
+          }, {
+            "unit": {
+              "unitId": 3127,
+              "description": "5W-Surgical",
+              "unitTypeId": 0
+            },
+            "value": 2.2
+          }, {
+            "unit": {
+              "unitId": 52908,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          },{
+            "unit": {
+              "unitId": 52909,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }]
+        }, {
+          "measure": {
+            "measureId": 539,
+            "description": "PES-Enough time and opportunity to discuss patient care problems with other nurses"
+          },
+          "peerGroupScore": {
+            "peerGroup": {
+              "peerGroupId": 1003,
+              "peerGroupName": "Non-Teaching Facilities"
+            },
+            "value": 2.8
+          },
+          "unitScores": [{
+            "unit": {
+              "unitId": 3126,
+              "description": "4A-Orthopedics",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }, {
+            "unit": {
+              "unitId": 3127,
+              "description": "5W-Surgical",
+              "unitTypeId": 0
+            },
+            "value": 2.3
+          }, {
+            "unit": {
+              "unitId": 52908,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.8
+          },{
+            "unit": {
+              "unitId": 52909,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }]
+        }, {
+          "measure": {
+            "measureId": 540,
+            "description": "PES-Enough registered nurses to provide quality patient care"
+          },
+          "peerGroupScore": {
+            "peerGroup": {
+              "peerGroupId": 1003,
+              "peerGroupName": "Non-Teaching Facilities"
+            },
+            "value": 2.6
+          },
+          "unitScores": [{
+            "unit": {
+              "unitId": 3126,
+              "description": "4A-Orthopedics",
+              "unitTypeId": 0
+            },
+            "value": 2.7
+          }, {
+            "unit": {
+              "unitId": 3127,
+              "description": "5W-Surgical",
+              "unitTypeId": 0
+            },
+            "value": 2.4
+          }, {
+            "unit": {
+              "unitId": 52908,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.4
+          },{
+            "unit": {
+              "unitId": 52909,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }]
+        }, {
+          "measure": {
+            "measureId": 541,
+            "description": "PES-Enough staff to get the work done"
+          },
+          "peerGroupScore": {
+            "peerGroup": {
+              "peerGroupId": 1003,
+              "peerGroupName": "Non-Teaching Facilities"
+            },
+            "value": 2.5
+          },
+          "unitScores": [{
+            "unit": {
+              "unitId": 3126,
+              "description": "4A-Orthopedics",
+              "unitTypeId": 0
+            },
+            "value": 2.1
+          }, {
+            "unit": {
+              "unitId": 3127,
+              "description": "5W-Surgical",
+              "unitTypeId": 0
+            },
+            "value": 1.9
+          }, {
+            "unit": {
+              "unitId": 52908,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.1
+          },{
+            "unit": {
+              "unitId": 52909,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }]
+        }],
+        "measure": {
+          "measureId": 210,
+          "description": "Staffing and Resource Adequacy"
+        },
+        "peerGroupScore": {
+          "peerGroup": {
+            "peerGroupId": 1003,
+            "peerGroupName": "Non-Teaching Facilities"
+          },
+          "value": 2.7
+        },
+        "unitScores": [{
+          "unit": {
+            "unitId": 3126,
+            "description": "4A-Orthopedics",
+            "unitTypeId": 0
+          },
+          "value": 2.4
+        }, {
+          "unit": {
+            "unitId": 3127,
+            "description": "5W-Surgical",
+            "unitTypeId": 0
+          },
+          "value": 2.2
+        }, {
+          "unit": {
+            "unitId": 52908,
+            "description": "4W-Med-Surg Trauma",
+            "unitTypeId": 0
+          },
+          "value": 2.4
+        }, {
+          "unit": {
+            "unitId": 52909,
+            "description": "4W-Med-Surg Trauma",
+            "unitTypeId": 0
+          },
+          "value": 2.4
+        }]
+      },{
+        "measureScores": [{
+          "measure": {
+            "measureId": 1038,
+            "description": "PES-Adequate support services allow me to spend time with my patients2"
+          },
+          "peerGroupScore": {
+            "peerGroup": {
+              "peerGroupId": 1003,
+              "peerGroupName": "Non-Teaching Facilities"
+            },
+            "value": 2.7
+          },
+          "unitScores": [{
+            "unit": {
+              "unitId": 3126,
+              "description": "4A-Orthopedics",
+              "unitTypeId": 0
+            },
+            "value": 2.3
+          }, {
+            "unit": {
+              "unitId": 3127,
+              "description": "5W-Surgical",
+              "unitTypeId": 0
+            },
+            "value": 2.2
+          }, {
+            "unit": {
+              "unitId": 52908,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          },{
+            "unit": {
+              "unitId": 52909,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }]
+        }, {
+          "measure": {
+            "measureId": 1039,
+            "description": "Professional Development"
+          },
+          "peerGroupScore": {
+            "peerGroup": {
+              "peerGroupId": 1003,
+              "peerGroupName": "Non-Teaching Facilities"
+            },
+            "value": 2.8
+          },
+          "unitScores": [{
+            "unit": {
+              "unitId": 3126,
+              "description": "4A-Orthopedics",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }, {
+            "unit": {
+              "unitId": 3127,
+              "description": "5W-Surgical",
+              "unitTypeId": 0
+            },
+            "value": 2.3
+          }, {
+            "unit": {
+              "unitId": 52908,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.8
+          },{
+            "unit": {
+              "unitId": 52909,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }]
+        }, {
+          "measure": {
+            "measureId": 1040,
+            "description": "PES-Enough registered nurses to provide quality patient care2"
+          },
+          "peerGroupScore": {
+            "peerGroup": {
+              "peerGroupId": 1003,
+              "peerGroupName": "Non-Teaching Facilities"
+            },
+            "value": 2.6
+          },
+          "unitScores": [{
+            "unit": {
+              "unitId": 3126,
+              "description": "4A-Orthopedics",
+              "unitTypeId": 0
+            },
+            "value": 2.7
+          }, {
+            "unit": {
+              "unitId": 3127,
+              "description": "5W-Surgical",
+              "unitTypeId": 0
+            },
+            "value": 2.4
+          }, {
+            "unit": {
+              "unitId": 52908,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.4
+          },{
+            "unit": {
+              "unitId": 52909,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }]
+        }, {
+          "measure": {
+            "measureId": 1041,
+            "description": "PES-Enough staff to get the work done2"
+          },
+          "peerGroupScore": {
+            "peerGroup": {
+              "peerGroupId": 1003,
+              "peerGroupName": "Non-Teaching Facilities"
+            },
+            "value": 2.5
+          },
+          "unitScores": [{
+            "unit": {
+              "unitId": 3126,
+              "description": "4A-Orthopedics",
+              "unitTypeId": 0
+            },
+            "value": 2.1
+          }, {
+            "unit": {
+              "unitId": 3127,
+              "description": "5W-Surgical",
+              "unitTypeId": 0
+            },
+            "value": 1.9
+          }, {
+            "unit": {
+              "unitId": 52908,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.1
+          },{
+            "unit": {
+              "unitId": 52909,
+              "description": "4W-Med-Surg Trauma",
+              "unitTypeId": 0
+            },
+            "value": 2.5
+          }]
+        }],
+        "measure": {
+          "measureId": 1010,
+          "description": "Staffing and Resource Adequacy2"
+        },
+        "peerGroupScore": {
+          "peerGroup": {
+            "peerGroupId": 1003,
+            "peerGroupName": "Non-Teaching Facilities"
+          },
+          "value": 2.7
+        },
+        "unitScores": [{
+          "unit": {
+            "unitId": 3126,
+            "description": "4A-Orthopedics",
+            "unitTypeId": 0
+          },
+          "value": 2.4
+        }, {
+          "unit": {
+            "unitId": 3127,
+            "description": "5W-Surgical",
+            "unitTypeId": 0
+          },
+          "value": 2.2
+        }, {
+          "unit": {
+            "unitId": 52908,
+            "description": "4W-Med-Surg Trauma",
+            "unitTypeId": 0
+          },
+          "value": 2.4
+        }, {
+          "unit": {
+            "unitId": 52909,
+            "description": "4W-Med-Surg Trauma",
+            "unitTypeId": 0
+          },
+          "value": 2.4
+        }]
+      }]
+    }
+}

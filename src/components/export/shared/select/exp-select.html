@@ -1,0 +1,8 @@
+<select id="::$ctrl.expId"
+  class="form-control"
+  ng-options="{{::$ctrl.expression()}}"
+  ng-model="$ctrl.expModel"
+  ng-class="{{$ctrl.createSelectClass()}}"
+  ng-required="{{::$ctrl.isRequired()}}"
+  ng-transclude>
+</select>

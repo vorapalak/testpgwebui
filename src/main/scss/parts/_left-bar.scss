@@ -1,0 +1,125 @@
+#side-nav {
+  font-size: 12px;
+  // z-index: 1000;
+  // position: fixed;
+  // top: 50px;
+  // left: 0px;
+  // left: 250px;
+  // height: 101%;
+  // margin-left: -250px;
+  // overflow-y: auto;
+  height: 100vh;
+  background-color: #fff;
+  padding: 0px;
+  border-right: 1px solid $grayBlueColor;
+  // For full length of leftbar
+  // And the container will be overflow:hidden
+  // margin-bottom: -5000px; /* any large number will do */
+  // padding-bottom: 5000px; 
+  ul {
+    color: $gray666Color;
+    li {
+      // width: 231px;
+      width: 100%;
+      display: table;
+      a {
+        display: table-cell;
+        width: 100%;
+        padding: 10px;
+        color: $gray666Color;
+        &:hover,
+        &:focus {
+          color: $gray666Color;
+          background-color: #fff;
+          opacity: 0.8;
+        }
+      }
+      // the sub menu
+      > ul {
+        background-color: #fff;
+        li {
+          width: 230px;
+        }
+      }
+    }
+    li.sub-nav-container {
+      position: relative;
+      cursor: pointer;
+      ul.sub-nav {
+        margin-bottom: 50px;
+        position: absolute;
+        top: 0;
+        z-index: 101;
+        border: 1px solid #ccc;
+        // border-left:0px;
+      }
+    }
+  }
+  li > a.item {
+    color: #333;
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+    width: 230px;
+    &:hover {
+      background-color: #8493A8;
+      color: #fff;
+    }
+    span {
+      white-space: pre-wrap;
+    }
+  }
+  li:last-child > a.item {
+    border-bottom: 0;
+  }
+  li > a.item-lead {
+    color: #fff;
+    background-color: $brand-primary;
+    &:hover {
+      color: #fff;
+      background-color: $brand-primary;
+    }
+  }
+  li > a.item-secondary {
+    color: #333;
+    background-color: #ccc;
+  }
+  li > a.nounderline {
+    text-decoration: none;
+  }
+}
+
+.spacer {
+  height: 50px;
+  margin: 0 0 -50px 0;
+  /* margin: 20px 0 -50px 0; use this if you want #container to have a 'bottom padding', in this case of 20px */
+  background: transparent;
+  /* you'll need this if #container's parent element has a different background from #container itself */
+}
+
+.nps-text{
+    position: absolute;
+    font-size: 13px;
+    background:#ccc;
+    opacity: .9;
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    color: black;
+} 
+ 
+.nps-magnets{
+  position:relative;
+}
+
+.nps-icon-ops{
+  opacity:0.1;
+}
+
+.nps-cursor-hide{
+  pointer-events:none;
+  cursor:text;
+}
+
+.nps-cursor-text{
+  cursor:text;
+}

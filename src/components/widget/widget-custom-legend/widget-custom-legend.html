@@ -1,0 +1,20 @@
+<div id="widget-custom-legend" class="container-fluid widget-custom-legend">
+  <div class="col-md-4"></div>
+  <div class="col-md-4">
+    <div ng-show="vm.cahpsQuestions.length > 0">
+      <div uib-popover-template="cahpsPopover.templateUrl" popover-placement="top" class="pointer" id="cahpsPopover">
+        CAHPS Survey Item(s)
+        <span class="glyphicon glyphicon-th-list"></span>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div ng-show="vm.pgQuestions.length > 0">
+      <div uib-popover-template="pgPopover.templateUrl" popover-placement="top" class="pointer" id="pgPopover">
+        Press Ganey Survey Item(s)
+        <span class="glyphicon glyphicon-th-list"></span>
+      </div>
+      <!--  <button ng-click="reflow()">reflow</button> -->
+    </div>
+  </div>
+</div>

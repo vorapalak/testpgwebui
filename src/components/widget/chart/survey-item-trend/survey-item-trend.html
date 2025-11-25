@@ -1,0 +1,58 @@
+<div class="row-fluid">
+  <div id="widget-container-wrapper" class="widget-container-wrapper">
+    <widget-scent widget-detail="vm.widgetDetail" result-data="vm.resultData" class="col-md-4"></widget-scent>
+    <div id="chart-meta-wrapper" class="col-md-12 chart-meta-wrapper widget-scent-sibling">
+      <div class="row">
+        <div class="col-md-12">
+          <div id="chart-meta" class="chart-meta">
+            <div id="widget-metadata-wrapper" class="widget-metadata-wrapper row">
+              <div id="widget-metadata" class="container-fluid widget-metadata">
+                <div class="row">
+                  <div class=" col-md-4">
+                    <div class="widget-label">Service</div>
+                    <div class="widget-data">{{vm.serviceName | titleCase}}</div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="widget-label">Received Date</div>
+                    <div class="widget-data">{{vm.timeFrameLabel}}</div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="widget-label">Site(s)</div>
+                    <div class="widget-data" ng-attr-title="{{vm.siteLabel}}">{{vm.siteLabel}}</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="custom-legend-wrapper" class="custom-legend-wrapper row">
+              <div id="custom-legend" class="container-fluid custom-legend">
+                <div class="row">
+                  <div class="col-md-offset-4 col-md-4">
+                    <div ng-show="vm.cahpsQuestions.length > 0">
+                      <div uib-popover-template="cahpsPopover.templateUrl" popover-placement="top" class="pointer" id="cahpsPopover">
+                        CAHPS Survey Item(s) <span class="glyphicon glyphicon-th-list"></span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div ng-show="vm.pgQuestions.length > 0">
+                      <div uib-popover-template="pgPopover.templateUrl" popover-placement="top" class="pointer" id="pgPopover">
+                        Press Ganey Survey Item(s) <span class="glyphicon glyphicon-th-list"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div ng-if="vm.errorMessage" style="margin-top: 15px;margin-left: 10px;">
+                <hr />
+                <span class="no-data-message"><strong>{{vm.errorMessage}}</strong></span>
+              </div>
+              <highchart ng-show="!vm.errorMessage" id="chart" config="vm.chartConfiguration" style="margin:0 auto; margin-top:5px; height:100%;"></highchart>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,42 @@
+<div class="row-fluid">
+   <div  id="widget-container-wrapper" style="overflow-x: hidden;" class="widget-container-wrapper">
+      <div id="summary-data-table-wrapper" class="summary-data-table-wrapper">
+        <div ng-if="!vm.requestTimeout" class="summary-data-table-header">
+          <span ng-if="vm.serviceName"><strong>{{vm.serviceName | uppercase}}</strong> |</span>
+          <span ng-if="vm.siteLabel"><strong>{{vm.siteLabel}}</strong> |</span>
+          <span ng-if="vm.dateType"><strong>{{vm.dateType}}:</strong> </span>
+          <span ng-if="vm.timeFrameLabel"><strong>{{vm.timeFrameLabel}}</strong></span>
+          </span>
+        </div>
+
+        <div ng-if="vm.error" style="margin-top: 25px;margin-left: 10px;line-height: 142%;margin-bottom: 35px;">
+          <span class="no-data-message"><strong>{{vm.errorMessage}}</strong></span>
+        </div>
+
+        <div ng-show="vm.incGridOptions.data.length && !vm.error">
+          <div 
+            ui-grid-tree-view
+            ng-show="vm.incGridOptions.data.length"
+            ui-grid-auto-resize
+            ui-grid="vm.incGridOptions"
+            class="grid"
+            ui-grid-empty-base-layer
+            style="font-weight: bold"
+            ng-style="{ 'height' : vm.incTableHeightSet }">
+          </div>
+        </div>
+         <div ng-show="vm.decGridOptions.data.length && !vm.error">
+          <div 
+            ui-grid-tree-view
+            ng-show="vm.decGridOptions.data.length"
+            ui-grid-auto-resize
+            ui-grid="vm.decGridOptions"
+            class="grid"
+            ui-grid-empty-base-layer
+            style="font-weight: bold"
+            ng-style="{ 'height' : vm.decTableHeightSet }">
+          </div>
+        </div>
+      </div>
+   </div>
+</div>

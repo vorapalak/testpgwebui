@@ -1,0 +1,27 @@
+<div id="board-name" class="  col-md-6
+                              col-lg-7">
+  <form id="board-form" name="boardForm" ng-submit="bnaming.setBoardNameCta(boardForm, bnaming.boardName)" novalidate>
+    <div class="input-group">
+      <input 
+        type="text"
+        name="boardName"
+        class="form-control"
+        placeholder="Please name your Dashboard"
+        ng-model="bnaming.boardName"
+        maxlength="40"
+        ng-change="(bnaming.errorMessage.duplicateBoard = false)"
+        required>
+      
+      <span class="help-block">
+        Please hit enter to save your Dashboard
+      </span>
+
+      <div class="alert-danger" ng-if="boardForm.boardName.$dirty" ng-messages="boardForm.boardName.$error">
+        <div ng-message="required">Dashboard name cannot be blank</div>
+      </div>
+      <div class="alert-danger" ng-if="bnaming.errorMessage.duplicateBoard">
+        Dashboard with this name already exists. Please choose a different name.
+      </div>
+    </div>
+  </form>
+</div>

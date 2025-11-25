@@ -1,0 +1,21 @@
+<div class="col-xs-12 label-box">
+    <div class="widget-scent-magnet-label">{{vm.label}}:</div>
+    <div>
+        <input id="receivedDate"
+               type="radio"
+               name="dateTypeSelection"
+               value="recDate"
+               ng-model="dateTypeSelected"
+               ng-change="DateTypeChanged('recDate')">
+        <label>{{vm.recDateLabel}}</label>
+    </div>
+    <div>
+        <input id="dischargeDate"
+               type="radio"
+               name="dateTypeSelection"
+               value="disDate"
+               ng-model="dateTypeSelected"
+               ng-change="DateTypeChanged('disDate')">
+        <label>{{vm.disDateLabel}}</label>
+    </div>
+</div>

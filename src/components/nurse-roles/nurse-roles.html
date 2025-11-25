@@ -1,0 +1,13 @@
+<div ng-if="vm.isExport != 'true'" class="widget-data">
+  <select class="form-control control-box-scroll-magnet ng-pristine ng-untouched ng-valid"
+    style="padding: 1px; font-size: 13px;" ng-model="vm.nurseRoleSelected" ng-change="vm.setRole()"
+    ng-options="role.roleName for role in vm.engagementRoles">
+  </select>
+</div>
+
+<div ng-if="vm.isExport == 'true'" class="widget-data">
+  <select class="form-control exp-select"
+    ng-model="vm.nurseRoleSelected" ng-change="vm.setRole()"
+    ng-options="role.roleName for role in vm.engagementRoles">
+  </select>
+</div>

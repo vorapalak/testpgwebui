@@ -1,0 +1,29 @@
+<div id="wizard-scorecard-title">
+  <div screen-name
+      ng-if="(wizardVm.activeScreen === 'screen-name')"></div>
+
+  <div screen-survey-items-single
+      ng-if="(wizardVm.activeScreen === 'screen-survey-items-single')"></div>
+
+<screens-date-calendar ng-if="(wizardVm.activeScreen === 'screens-date-calendar')"></screens-date-calendar>
+  
+  <!-- <div screen-filters
+      ng-if="(wizardVm.activeScreen === 'screen-filters')"></div> -->
+  
+<!--   <div screen-breakouts
+      ng-if="(wizardVm.activeScreen === 'screen-breakouts')"></div> -->
+
+  <div screen-metrics-scorecard-title
+      ng-if="(wizardVm.activeScreen === 'screen-metrics-scorecard-title')"></div>
+
+  <!-- ADDED FOR NCC -->
+  <!-- <div screen-metrics-last-ncc
+      ng-if="(wizardVm.activeScreen === 'screen-metrics-last-ncc')"></div> -->
+
+  <!-- <div screen-adjustments-last
+      ng-if="(wizardVm.activeScreen === 'screen-adjustments-last')"></div> -->
+
+  <!-- <div screen-visualizations
+      ng-if="(wizardVm.activeScreen === 'screen-visualizations')"></div> -->
+
+</div>

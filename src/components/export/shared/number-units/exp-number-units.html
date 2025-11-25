@@ -1,0 +1,7 @@
+<select id="exp-number-units"
+  class="form-control"
+  ng-options="{{::$ctrl.expression()}}"
+  ng-model="$ctrl.expModel"
+  ng-class="{{$ctrl.createNumberClass()}}"
+  ng-transclude>
+</select>

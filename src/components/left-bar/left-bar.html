@@ -1,0 +1,26 @@
+<div id="side-nav" class="col-md-2">
+  <ul class="nav navbar-nav">
+    <li>
+      <a>
+        <i class="material-icons">&#xE88A;</i>Home
+      </a>
+    </li>
+    <li class="sub-nav-container">
+      <a>
+        <i class="material-icons">&#xE871;</i> My Dashboards
+        <i class="material-icons pull-right">keyboard_arrow_right</i>
+      </a>
+      <ul class="nav sub-nav">
+        <static-board-menu/>       
+        <li>
+          <!--
+              In Safari and Firefox, for a long menu, margin-bottom:50px was not working
+              So used this technique to solve the spacing problem such that the last menu item shows
+              And is not blocked by the Static Always on top Footer
+           -->
+          <div class="spacer"></div>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>

@@ -1,0 +1,86 @@
+<div class="">
+  <div class="widget-container">
+    <div class="widget-head clearfix">
+      <div
+        class="pull-left"
+        ng-init="(widgetVm.widgetNameEditable = false)">
+        
+        <span
+          class="widget-title title hoverable"
+          ng-show="!widgetVm.widgetNameEditable"
+          ng-click="(widgetVm.widgetNameEditable = true)"
+          ng-if="widgetVm.detail.name.length>30"
+          ng-attr-title="{{widgetVm.detail.name}}">
+          {{widgetVm.detail.name | characters:27 : true}}
+          <i class="material-icons on-hover">&#xE3C9;</i>
+        </span>
+        <span
+          class="widget-title title hoverable"
+          ng-show="!widgetVm.widgetNameEditable"
+          ng-click="(widgetVm.widgetNameEditable = true)"
+          ng-if="widgetVm.detail.name.length<=30">
+          {{widgetVm.detail.name}}
+          <i class="material-icons on-hover">&#xE3C9;</i>
+        </span>
+        
+        <span ng-show="widgetVm.widgetNameEditable">
+          <form
+            name="widgetNameForm"
+            ng-submit="widgetVm.nameSubmit()"
+            novalidate>
+            <input
+              name="widgetName"
+              type="text"
+              class="form-control"
+              ng-init="widgetVm.nameField = widgetVm.detail.name"
+              ng-model="widgetVm.nameField"
+              ng-change="(widgetVm.errorMessage.duplicate = false)"
+              required
+              size="35"
+              height="15"
+              maxlength="40">
+              <div class="alert-danger-widget-editmode-empty" ng-messages="widgetNameForm.widgetName.$error">
+                  <div ng-message="required">Widget name cannot be blank</div>
+              </div>
+              <div class="alert-danger-widget-editmode-duplicate" ng-if="widgetVm.errorMessage.duplicate">A widget in this Dashboard already has this name. Please select another name</div>
+              <span class="help-block-widget-editmode" ng-show="!widgetVm.errorMessage.duplicate && widgetVm.nameField != null && widgetVm.widgetNameEditable">
+                  Please hit enter to save your Widget
+              </span>
+          </form>
+        </span>
+
+      </div>
+
+      <div class="toolbar pull-right">
+        <div class="dropdown pull-left">
+          <a class="btn dropdown-toggle" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+            <i class="material-icons">&#xE8B8;</i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenu1">
+            <li><a ng-click="widgetVm.editWidgetCta()">Edit Widget</a></li>
+            <!-- <li><a href="#">Clone Widget</a></li> -->
+            <li><a ng-click="widgetVm.deleteConfirmCta()">Delete</a></li>
+          </ul>
+        </div>
+        <!-- <div class="pull-left">
+          <a class="btn drag-control">
+            <i class="material-icons">&#xE5D1;</i>
+          </a>
+        </div> -->
+        
+      </div>
+    </div>
+
+    <div class="widget-body clearfix">
+     <div chart 
+           widget-id="{{widgetVm.property.widgetId}}"
+           widget-type-id="{{widgetVm.property.widgetTypeId}}"
+           widget-detail="widgetVm.widgetDetail"
+           widget-layout="widgetVm.widgetLayout"
+           chart-type-id="{{widgetVm.property.chartTypeId}}">
+     </div> 
+    </div>
+
+    <!-- <div class="widget-footer text-right"></div> -->
+  </div>
+</div>

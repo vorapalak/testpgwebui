@@ -1,0 +1,6 @@
+[submodule "survey-solutions-builds"]
+	path = survey-solutions-builds
+	url = git://gitweb.pressganey.com/survey-solutions-builds.git
+[submodule "survey-solutions-deployment"]
+	path = survey-solutions-deployment
+	url = git://gitweb.pressganey.com/survey-solutions-deployment.git

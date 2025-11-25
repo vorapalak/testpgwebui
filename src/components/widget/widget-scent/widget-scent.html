@@ -1,0 +1,63 @@
+<div class="row">
+  <div class="widget-scent-parent col-md-12">
+    <div id="widget-scent" class="col-md-8 animate widget-scent" ng-init="showScent=false" ng-class="{ 'show-scent' : showScent, 'benchmark-period' : $ctrl.isBenchmarkPeriodAvailable }">
+      <div class="chevron-column" id="chevron-column" ng-click="showScent=!showScent">
+        <span ng-if="showScent" class="chevron"><i class="material-icons">keyboard_arrow_left</i></span>
+        <span ng-if="!showScent" class="chevron"><i class="material-icons">keyboard_arrow_right</i></span>
+      </div>
+      <div class="row scent-peergroup">
+        <div class="col-xs-12 label-box">
+          <div class="widget-label" ng-show="$ctrl.isPeerGroupSelected">Peer Group</div>
+          <div class="widget-data">
+            <span ng-show="!$ctrl.isPeerGroupSelected">Not Selected</span>
+            <span ng-show="$ctrl.isPeerGroupSelected" title='{{ $ctrl.pgSelected }}'>{{$ctrl.pgSelected}}</span>
+            <span class="center-block">{{$ctrl.getPeerGroupN($ctrl.resultData)}}</span>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-xs-12 label-box">
+          <div class="widget-label">Benchmark</div>
+          <div class="widget-data">
+            <span ng-show="!$ctrl.isBenchmarkSelected">Not Selected</span>
+            <span ng-show="$ctrl.isBenchmarkSelected">{{$ctrl.bgSelected}}</span>
+          </div>
+        </div>
+      </div>
+  <div ng-show="$ctrl.isBenchmarkPeriodAvailable" class="row">
+    <div class="col-xs-12 label-box">
+      <div class="widget-label">Benchmarking Period</div>
+      <div class="widget-data">
+        <span ng-if="$ctrl.benchmarkPeriod.showBP">{{$ctrl.benchmarkPeriod.benchmarkPeriodBegin}} - {{$ctrl.benchmarkPeriod.benchmarkPeriodEnd}}</span>
+        <span ng-if="!$ctrl.benchmarkPeriod.showBP">N/A</span>
+      </div>
+    </div>
+  </div>
+      <div class="row">
+        <div class="col-xs-12 label-box">
+          <div class="widget-label">Adjustment</div>
+          <div class="widget-data">
+            <span ng-show="$ctrl.isCalibrated">Adjusted</span>
+            <span ng-show="!$ctrl.isCalibrated">Unadjusted</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-xs-12 label-box">
+          <div class="widget-label">CMS View</div>
+          <div class="widget-data">
+            <span ng-show="$ctrl.isCmsView">Applied</span>
+            <span ng-show="!$ctrl.isCmsView">Not Applied</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-xs-12 label-box">
+          <div class="widget-data">{{$ctrl.widgetType}}</div>      
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

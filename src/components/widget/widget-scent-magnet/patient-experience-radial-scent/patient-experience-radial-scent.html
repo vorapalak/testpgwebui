@@ -1,0 +1,26 @@
+<div class="c1 col-sm-7">
+  <multiservicewindowcomponent></multiservicewindowcomponent>
+</div>
+
+<div class="c2 col-sm-5">
+  <div>
+    <field-date-type-radio
+      api="vm.dateTypeRadioApi"
+      label='Date Type'
+      selected='vm.dateTypeSelected'
+      on-change='vm.dateTypeChange(selected)'>
+  </div>
+  <div>
+    <field-radio
+      label='Timeframe'
+      selected='vm.timeframeSelected'
+      on-change='vm.timeframeChange(selected)'
+      dashboard="px">
+  </div>
+</div>
+<div class="row magnet-soi-form">
+  <div
+    magnet-widget-scent-footer nps-widget-id="{{vm.npsWidgetId}}"
+    nps-widget-type-id="{{vm.npsWidgetTypeId}}">
+  </div>
+</div>

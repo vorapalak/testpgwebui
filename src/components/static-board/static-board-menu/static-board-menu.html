@@ -1,0 +1,13 @@
+<span ng-if="sbmVm.showMagnet">
+  <li>
+    <a class="item item-lead nounderline">Nursing Excellence Solution</a>
+  </li>
+  <div class="nps-magnets">
+    <li class="nps-cursor-text" ng-repeat="staticBoard in sbmVm.staticBoards">
+      <a class="item nounderline" ng-click="sbmVm.goToStaticBoard(staticBoard.dashboardTypeId, staticBoard.label)">
+        <i class="material-icons" >&#xE1C8;</i>
+        <span> {{ staticBoard.label }} </span> 
+      </a>
+    </li>
+  </div>
+</span>

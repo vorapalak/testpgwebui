@@ -1,0 +1,24 @@
+<div class="col-xs-12 label-box">
+  <div class="widget-scent-magnet-label">Category:</div>
+  <div class="widget-data">
+    <select class="form-control magnet-field-category control-box-scroll-magnet ng-pristine ng-untouched ng-valid" 
+            ng-model="fieldVm.categorySelected" 
+            ng-change="fieldVm.saveCategory()" 
+            ng-options="category.name for category in fieldVm.categoryList">
+    </select>
+  </div>
+</div>
+
+<div class="col-xs-12 label-box">
+  <div class="widget-scent-magnet-label">Patient Question:</div>
+  <div class="widget-data">
+    <select class="form-control magnet-field-category control-box-scroll-magnet ng-pristine ng-untouched ng-valid"
+            ng-model="fieldVm.categorySelected.surveyItemSelected"
+            ng-change="fieldVm.saveSurveyItem()" 
+            ng-options="surveyItem.name for surveyItem in fieldVm.categorySelected.surveyItemList">
+    </select>
+  </div>
+</div>
+
+  
+  

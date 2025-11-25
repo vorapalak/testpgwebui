@@ -1,0 +1,8 @@
+<div class="wizard-label">X Axis Settings</div>
+<!-- // ADDED FOR NCC -->
+<!-- DISAABLED ADDED FOR NCC -->
+<select class="form-control control-box-scroll"
+  disabled="disabled"
+  ng-model="fieldVm.xaxisSelected"
+  ng-change="fieldVm.xAxisSettingChanged()"
+  ng-options="xaxis.name for xaxis in fieldVm.xaxisList"></select>

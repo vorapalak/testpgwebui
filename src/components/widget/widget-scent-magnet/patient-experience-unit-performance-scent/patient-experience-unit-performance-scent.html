@@ -1,0 +1,76 @@
+<div class="row">
+  <div class="col-md-6 magnet-soi-padding">
+    <div>
+      <field-section-widget 
+      label='Service'
+      ng-model='vm.services'
+      selected='vm.serviceSelected'
+      on-change='vm.serviceChange(selected)'
+      >
+    </div>
+
+<div>
+  <div class="col-xs-12 label-box">
+    <div class="widget-scent-magnet-label"><label>Breakdown:</label></div>
+    <breakout-Type component="pxunitperformance" vertical="false"></breakout-Type>
+    </div>
+</div>
+
+
+    <div>
+      <div class="col-xs-12 label-box">
+        <div class="widget-scent-magnet-label" ><label>Date Type:</label></div>
+        <exp-radio-group-date class="radio-date-margin">
+          <exp-radio-date class="radio-date-inline"
+          ng-repeat="dateType in vm.dateTypes"
+          ng-model="vm.dateType"
+          selected="vm.dateTypeSelected"
+          exp-value="dateType.id"
+          >
+        {{dateType.label}} 
+      </exp-radio-date>
+      <exp-radio-group-date>
+    </div>
+    </div>
+
+    <div>
+      <field-section-widget label='Benchmark'
+      ng-model='vm.benchmarks'
+      selected='vm.benchmarkSelected'
+      on-change='vm.benchmarkChange(selected)'
+      >
+    </div>
+
+    
+    </div>
+  <div class="col-md-6 magnet-soi-padding">
+    
+      <div 
+      field-unit
+      selected = 'vm.serviceSelected' 
+      nps-widget-type-id="{{vm.npsWidgetTypeId}}"
+      nps-widget-id="{{vm.npsWidgetId}}"></div>
+    
+    <div>
+      <field-section-widget label='Category'
+      ng-model='vm.categories'
+      selected='vm.categorySelected'
+      on-change='vm.categoryChange(selected)'
+      >
+    </div>
+        <div>
+    <field-section-widget label='Patient Question'
+      ng-model='vm.surveyItems'
+      selected='vm.surveyItemSelected'
+      on-change='vm.surveyItemChange(selected)'
+      >
+    </div>
+  </div>
+</div>
+
+<div class="row magnet-soi-form">
+   <div magnet-widget-scent-footer ng-if="vm.loaded"
+          nps-widget-id="{{vm.npsWidgetId}}"
+          nps-widget-type-id="{{vm.npsWidgetTypeId}}">
+      </div>
+</div>

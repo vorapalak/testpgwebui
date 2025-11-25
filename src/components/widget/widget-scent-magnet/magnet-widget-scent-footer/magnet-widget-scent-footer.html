@@ -1,0 +1,19 @@
+
+<div class="col-md-12">
+    <div class="magnet-soi-form-action">
+        <button id="btnConfirm"
+                nps-widget-type-id="{{soiFooterVm.npsWidgetTypeId}}" 
+                ng-click="soiFooterVm.confirm(soiFooterVm.npsWidgetTypeId); soiFooterVm.hideScent(soiFooterVm.npsWidgetTypeId); soiFooterVm.disableEnabledButtons(soiFooterVm.npsWidgetTypeId)"
+                ng-disabled="soiFooterVm.confirmState"
+                class="btn btn-success btn-icon-sm btn-soi text-center">
+            Confirm
+        </button>
+        <button id="btnCancel" 
+                nps-widget-type-id="{{soiFooterVm.npsWidgetTypeId}}" 
+                ng-click="soiFooterVm.cancel(soiFooterVm.npsWidgetTypeId); soiFooterVm.disableEnabledButtons(soiFooterVm.npsWidgetTypeId)"
+                ng-disabled="soiFooterVm.cancelState"
+                class="btn btn-link text-right btn-soi-cancel">
+            Cancel
+        </button>
+    </div>
+</div>

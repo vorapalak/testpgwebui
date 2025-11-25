@@ -1,0 +1,53 @@
+[
+  {
+    "year": 2016,
+    "quarters": [
+      {
+        "id": 1,
+        "label": "1st Quarter Jan-Mar"
+      },
+      {
+        "id": 2,
+        "label": "2nd Quarter Apr-Jun"
+      },
+      {
+        "id": 3,
+        "label": "3rd Quarter Jul-Sep"
+      }
+    ]
+  },
+  {
+    "year": 2015,
+    "quarters": [
+      {
+        "id": 1,
+        "label": "1st Quarter Jan-Mar"
+      },
+      {
+        "id": 2,
+        "label": "2nd Quarter Apr-Jun"
+      },
+      {
+        "id": 3,
+        "label": "3rd Quarter Jul-Sep"
+      },
+      {
+        "id": 4,
+        "label": "4th Quarter Oct-Dec"
+      }
+    ]
+  },
+  {
+    "year": 2014,
+    "quarters": [
+      {
+        "id": 3,
+        "label": "3rd Quarter Jul-Sep"
+      },
+      {
+        "id": 4,
+        "label": "4th Quarter Oct-Dec"
+      }
+    ]
+  }
+]

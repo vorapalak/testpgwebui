@@ -1,0 +1,13 @@
+<div class="wizard-label">Date Type</div>
+<div ng-repeat="dateType in fieldVm.dateTypeList">
+  <label>
+    <!-- // ADDED FOR NCC -->
+    <!-- DISAABLED ADDED FOR NCC -->
+    <input type="radio"
+      disabled="disabled" 
+      ng-value="dateType"
+      ng-model="fieldVm.dateTypeSelected"
+      ng-change="fieldVm.saveDateType()"> {{dateType.label}}
+  </label>
+  <br>
+</div>

@@ -1,0 +1,37 @@
+.btn-white{
+  background-color: #fff;
+}
+
+.btn-link{
+  color: #797979;
+  &:hover, &:focus {
+    text-decoration: underline;
+    color: #797979;
+  }
+}
+
+.btn-link-clear {
+  color: #0287d2;
+  }
+
+.btn-link-clear:hover {
+ color: #0287d2;
+ text-decoration: none;
+}
+
+.btn{
+	padding-right:20px;
+	padding-left:20px;
+	padding-top:10px;
+	padding-bottom:10px;
+}
+
+.btn-font-md{
+  font-size: 14px;
+}
+
+.btn-default {
+  color: #FFFFFF;
+  background-color: #43A047;
+  border-color: #ccc; 
+}

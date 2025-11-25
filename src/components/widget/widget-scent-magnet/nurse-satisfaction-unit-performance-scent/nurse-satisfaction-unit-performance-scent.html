@@ -1,0 +1,19 @@
+<div class="row magnet-soi-padding">
+  <div 
+    field-benchmark-metric-type nps-widget-type-id="{{vm.npsWidgetTypeId}}" nps-widget-id="{{vm.npsWidgetId}}" widget-detail="vm.widgetDetail">
+  </div>
+</div>
+<div class="row">
+  <div class="col-md-6 magnet-soi-padding"> 
+    <div field-benchmark-peergroup nps-widget-type-id="{{vm.npsWidgetTypeId}}" nps-widget-id="{{vm.npsWidgetId}}" widget-detail="vm.widgetDetail"></div>
+    <div field-ancc-category nps-widget-type-id="{{vm.npsWidgetTypeId}}" nps-widget-id="{{vm.npsWidgetId}}" widget-detail="vm.widgetDetail"></div>
+  </div>
+  <div class="col-md-6 magnet-soi-padding" field-unit-type-unit nps-widget-type-id="{{vm.npsWidgetTypeId}}" nps-widget-id="{{vm.npsWidgetId}}" widget-detail="vm.widgetDetail"></div>  
+</div>
+<div class="row magnet-soi-form">
+	<div ng-if="vm.showNsatUnitPerfMagnetFooter" 
+       magnet-widget-scent-footer 
+	     nps-widget-id="{{vm.npsWidgetId}}" 
+	     nps-widget-type-id="{{vm.npsWidgetTypeId}}">
+	</div>
+</div>

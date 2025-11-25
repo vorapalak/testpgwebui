@@ -1,0 +1,28 @@
+<exp-dialog>
+  <exp-dialog-header>
+    <div ng-transclude='header'></div>
+  </exp-dialog-header>
+  <exp-dialog-body>
+    <div
+      ng-transclude='body'
+      ng-if="!$ctrl.displayConfirmation"></div>
+    <div
+      ng-transclude='confirmation'
+      ng-if="$ctrl.displayConfirmation"></div>
+  </exp-dialog-body>
+  <exp-dialog-footer>
+    <div ng-if="!$ctrl.displayConfirmation">
+      <exp-button
+        exp-style="btn btn-link"
+        ng-click="::$ctrl.cancel()">Cancel</exp-button>
+    </div>
+    <div ng-if="$ctrl.displayConfirmation">
+      <exp-button
+        exp-style="exportmodalprimary"
+        ng-click="::$ctrl.confirm()">Yes</exp-button>
+      <exp-button
+        exp-style="exportmodalprimaryNo"
+        ng-click="::$ctrl.abort()">No</exp-button>
+    </div>
+  </exp-dialog-footer>
+</exp-dialog>

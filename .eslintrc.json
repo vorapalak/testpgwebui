@@ -1,0 +1,14 @@
+{
+    "extends": "standard",
+    "plugins": [
+        "standard",
+        "promise"
+    ],
+    "env": {
+        "jasmine": true
+    },
+    "globals": {
+    	"angular": true,
+        "inject": true
+    }
+}

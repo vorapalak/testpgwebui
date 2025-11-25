@@ -1,0 +1,17 @@
+<div id="widget-create-container" class="row">
+    <div screen-type ng-show="(wizardVm.activeWizard.current.id === 0)"></div>
+
+    <div wizard-survey-item-trend ng-if="(wizardVm.activeWizard.current.id === 1)"></div>
+
+    <div wizard-survey-item-comparison ng-if="(wizardVm.activeWizard.current.id === 2)"></div>
+
+    <div wizard-breakout-comparison ng-if="(wizardVm.activeWizard.current.id === 4)"></div>
+
+    <div wizard-scorecard-title ng-if="(wizardVm.activeWizard.current.id === 3)"></div>
+
+    <div wizard-summary-data-table ng-if="(wizardVm.activeWizard.current.id === 5)"></div>
+
+    <div wizard-patient-satisfaction-export ng-if="(wizardVm.activeWizard.current.id === 6)"></div>
+
+    <wizards-greatest-increases-decreases ng-if="(wizardVm.activeWizard.current.id === 14)"></wizards-greatest-increases-decreases>
+</div>

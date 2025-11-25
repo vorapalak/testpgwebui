@@ -1,0 +1,74 @@
+<div header-feature></div>
+
+<div class="container-fluid">
+  <div class="row board-body-container">
+    <div left-bar-feature></div>
+    <div id="board-area" class="col-md-10">
+      <div id="board-header" class="row">
+        <div id="board-name" class="col-md-6 col-lg-7"
+          ng-if="!boardVm.boardNameEditable">
+          <h1 
+            class="board-title hoverable clickable"
+            ng-click="(boardVm.boardNameEditable = true)"
+            ng-if="!boardVm.errorMessage.boardNotFound">
+            <span>{{boardVm.currentBoard.name}}</span>
+            <i class="material-icons on-hover">&#xE3C9;</i>
+          </h1>
+        </div>
+        <div board-naming
+          name="boardVm.currentBoard.name"
+          new-or-change="change"
+          editable="boardVm.boardNameEditable"
+          ng-if="boardVm.boardNameEditable"></div>
+        <div board-toolbar></div>
+      </div>
+
+      <div wizard-container
+          ng-if="boardVm.widgetCreateShow"></div>
+
+      <div id="board-body" class="row"
+        gridster="gridsterOpts">
+
+        <div  ng-repeat="widgetItem in boardVm.currentBoard.widgets"
+              gridster-item
+                row="widgetItem.layout.rowStart" 
+                col="widgetItem.layout.columnStart"
+                size-x="widgetItem.layout.columnSpan"
+                size-y="widgetItem.layout.rowSpan">
+         
+          <div class="pull-right">
+          <a class="btn drag-control" uib-tooltip="Drag and Drop Widget" tooltip-trigger tooltip-placement="bottom-right" ng-attr-title="Drag and Drop Widget">
+          <i class="material-icons">&#xE5D1;</i>
+          </a>
+          </div>
+
+          <div ng-if="boardVm.toolbar"
+                widget
+                property="widgetItem.configuration"
+                widget-detail="widgetItem.widgetDetail"
+                widget-layout="widgetItem.layout"
+                detail="widgetItem.widgetDetail"
+                board-id="{{boardVm.currentBoard.dashboardId}}"
+                widget-id="widgetItem.configuration.widgetId">
+          </div>
+
+        </div>
+
+        <div
+          ng-if="(boardVm.toolbar && !boardVm.widgetCreateShow && !boardVm.currentBoard.widgets.length)"
+          class="col-xs-3 add-widget text-center">
+          <a
+            ng-click="boardVm.widgetCreateToggleView()">
+            <i class="material-icons">add</i>
+            <br>Add a Widget
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<pgo-footer></pgo-footer>
